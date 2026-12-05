@@ -1,0 +1,264 @@
+{
+  "scenario": "linear",
+  "n_records": 1200,
+  "seed": 42,
+  "quick": false,
+  "best_model": "Linear Regression",
+  "best_test_metrics": {
+    "Test_MAE": 13.492630773541872,
+    "Test_RMSE": 17.39466675216489,
+    "Test_R2": 0.9194928453539306
+  },
+  "cv_table": [
+    {
+      "Model": "Linear Regression",
+      "CV_MAE": 12.7665,
+      "CV_MAE_std": 0.2048,
+      "CV_RMSE": 16.5481,
+      "CV_RMSE_std": 0.4594,
+      "CV_R2": 0.9434,
+      "CV_R2_std": 0.0104
+    },
+    {
+      "Model": "Ridge",
+      "CV_MAE": 12.767,
+      "CV_MAE_std": 0.193,
+      "CV_RMSE": 16.5464,
+      "CV_RMSE_std": 0.4509,
+      "CV_R2": 0.9435,
+      "CV_R2_std": 0.0104
+    },
+    {
+      "Model": "Random Forest (Tuned)",
+      "CV_MAE": 14.4628,
+      "CV_MAE_std": 0.561,
+      "CV_RMSE": 18.5235,
+      "CV_RMSE_std": 0.6763,
+      "CV_R2": 0.9293,
+      "CV_R2_std": 0.0126
+    },
+    {
+      "Model": "Gradient Boosting (Tuned)",
+      "CV_MAE": 14.5218,
+      "CV_MAE_std": 0.3795,
+      "CV_RMSE": 18.7491,
+      "CV_RMSE_std": 0.3528,
+      "CV_R2": 0.9272,
+      "CV_R2_std": 0.0146
+    },
+    {
+      "Model": "Random Forest",
+      "CV_MAE": 14.898,
+      "CV_MAE_std": 0.5735,
+      "CV_RMSE": 18.8744,
+      "CV_RMSE_std": 0.6845,
+      "CV_R2": 0.9262,
+      "CV_R2_std": 0.0152
+    },
+    {
+      "Model": "Gradient Boosting",
+      "CV_MAE": 15.0016,
+      "CV_MAE_std": 0.5248,
+      "CV_RMSE": 19.271,
+      "CV_RMSE_std": 0.4534,
+      "CV_R2": 0.923,
+      "CV_R2_std": 0.0165
+    },
+    {
+      "Model": "Decision Tree",
+      "CV_MAE": 16.9455,
+      "CV_MAE_std": 0.8987,
+      "CV_RMSE": 21.5264,
+      "CV_RMSE_std": 1.1602,
+      "CV_R2": 0.9044,
+      "CV_R2_std": 0.0187
+    }
+  ],
+  "leakage": [
+    {
+      "Model": "Linear Regression",
+      "Test_MAE": 13.4926,
+      "Test_RMSE": 17.3947,
+      "Test_R2": 0.9195,
+      "feature_set": "dispatch"
+    },
+    {
+      "Model": "Ridge",
+      "Test_MAE": 13.4844,
+      "Test_RMSE": 17.3966,
+      "Test_R2": 0.9195,
+      "feature_set": "dispatch"
+    },
+    {
+      "Model": "Decision Tree",
+      "Test_MAE": 16.4763,
+      "Test_RMSE": 20.9487,
+      "Test_R2": 0.8832,
+      "feature_set": "dispatch"
+    },
+    {
+      "Model": "Random Forest",
+      "Test_MAE": 15.1625,
+      "Test_RMSE": 19.2573,
+      "Test_R2": 0.9013,
+      "feature_set": "dispatch"
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Test_MAE": 15.0795,
+      "Test_RMSE": 19.1957,
+      "Test_R2": 0.902,
+      "feature_set": "dispatch"
+    },
+    {
+      "Model": "Linear Regression",
+      "Test_MAE": 8.2486,
+      "Test_RMSE": 10.3759,
+      "Test_R2": 0.9714,
+      "feature_set": "full_leaky"
+    },
+    {
+      "Model": "Ridge",
+      "Test_MAE": 8.2952,
+      "Test_RMSE": 10.4385,
+      "Test_R2": 0.971,
+      "feature_set": "full_leaky"
+    },
+    {
+      "Model": "Decision Tree",
+      "Test_MAE": 13.7308,
+      "Test_RMSE": 17.4865,
+      "Test_R2": 0.9186,
+      "feature_set": "full_leaky"
+    },
+    {
+      "Model": "Random Forest",
+      "Test_MAE": 10.993,
+      "Test_RMSE": 13.9143,
+      "Test_R2": 0.9485,
+      "feature_set": "full_leaky"
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Test_MAE": 10.0675,
+      "Test_RMSE": 12.8451,
+      "Test_R2": 0.9561,
+      "feature_set": "full_leaky"
+    }
+  ],
+  "interval": {
+    "half_width_min": 25.962181267033817,
+    "test_coverage": 0.8916666666666667
+  },
+  "top_features": [
+    {
+      "feature": "distance_km",
+      "mae_increase_minutes": 48.495,
+      "std": 1.614
+    },
+    {
+      "feature": "number_of_stops",
+      "mae_increase_minutes": 4.593,
+      "std": 0.23
+    },
+    {
+      "feature": "route_type",
+      "mae_increase_minutes": 3.008,
+      "std": 0.098
+    },
+    {
+      "feature": "is_peak_hour",
+      "mae_increase_minutes": 1.601,
+      "std": 0.153
+    },
+    {
+      "feature": "traffic_index",
+      "mae_increase_minutes": 0.851,
+      "std": 0.119
+    },
+    {
+      "feature": "shipment_volume",
+      "mae_increase_minutes": 0.806,
+      "std": 0.113
+    }
+  ],
+  "classifier": {
+    "name": "Logistic Regression",
+    "cv_auc": {
+      "Logistic Regression": 0.8054545377953021,
+      "Gradient Boosting": 0.7303629951082179
+    },
+    "ROC_AUC": 0.7652959982361371,
+    "PR_AUC": 0.4244263636504447,
+    "late_rate": 0.19583333333333333
+  },
+  "risk_threshold": 0.33,
+  "costs_assumed": {
+    "cost_late": 100.0,
+    "cost_intervention": 15.0,
+    "success_rate": 0.5
+  },
+  "tier_validation": [
+    {
+      "tier": "High Risk",
+      "shipments": 46,
+      "late_rate": 0.4348
+    },
+    {
+      "tier": "Medium Risk",
+      "shipments": 55,
+      "late_rate": 0.2727
+    },
+    {
+      "tier": "Low Risk",
+      "shipments": 139,
+      "late_rate": 0.0863
+    },
+    {
+      "tier": "All shipments",
+      "shipments": 240,
+      "late_rate": 0.1958
+    }
+  ],
+  "impact": [
+    {
+      "strategy": "Do nothing",
+      "shipments_flagged": 0,
+      "late_caught": 0,
+      "late_total": 47,
+      "net_benefit": 0.0
+    },
+    {
+      "strategy": "Act on every shipment",
+      "shipments_flagged": 240,
+      "late_caught": 47,
+      "late_total": 47,
+      "net_benefit": -1250.0
+    },
+    {
+      "strategy": "Act on a random sample (same size as model)",
+      "shipments_flagged": 46,
+      "late_caught": 11,
+      "late_total": 47,
+      "net_benefit": -140.0
+    },
+    {
+      "strategy": "Act on model's High Risk shipments",
+      "shipments_flagged": 46,
+      "late_caught": 20,
+      "late_total": 47,
+      "net_benefit": 310.0
+    }
+  ],
+  "kpis": {
+    "total_shipments": 1200,
+    "avg_delivery_time_min": 163.30291666666668,
+    "median_delivery_time_min": 142.45,
+    "avg_distance_km": 36.98820833333333,
+    "avg_transportation_cost": 353.382625,
+    "avg_delay_min": 16.246166666666667,
+    "on_time_rate_pct": 81.25,
+    "high_risk_shipments": 235
+  },
+  "runtime_seconds": 18.9
+}

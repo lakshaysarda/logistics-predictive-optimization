@@ -1,0 +1,5 @@
+dataset,Model,seeds_won
+"linear (1,200)",Linear Regression,5
+"linear (10,000)",Linear Regression,1
+"linear (10,000)",Ridge,4
+"nonlinear (10,000)",Gradient Boosting,5

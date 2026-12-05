@@ -1,0 +1,236 @@
+shipment_id,route_type,weather,distance_km,shipment_volume,number_of_stops,traffic_index,is_peak_hour,predicted_delivery_time,p_late,risk_level,actually_late,recommended_action
+SHP000005,Urban,Clear,20.22,5.28,2,8.2,1,148.2,0.4042,High Risk,1,shift departure away from peak traffic
+SHP000008,Suburban,Storm,18.43,19.34,1,7.0,1,146.1,0.5598,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000015,Urban,Clear,20.53,7.76,1,7.0,1,144.8,0.4688,High Risk,0,shift departure away from peak traffic
+SHP000026,Urban,Clear,9.59,13.05,2,5.7,1,129.1,0.4766,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000027,Suburban,Clear,17.68,11.65,1,4.8,1,123.4,0.3339,High Risk,0,shift departure away from peak traffic
+SHP000028,Urban,Clear,23.43,13.11,1,7.4,1,152.4,0.4172,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000029,Urban,Clear,17.68,10.91,1,6.9,1,139.8,0.5075,High Risk,1,shift departure away from peak traffic
+SHP000034,Urban,Clear,11.59,23.88,4,6.2,1,152.1,0.3912,High Risk,0,consolidate or re-sequence stops; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000036,Urban,Rain,14.36,23.66,1,3.7,0,127.9,0.3725,High Risk,0,split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000041,Urban,Clear,7.44,28.48,1,7.0,1,134.6,0.6089,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000050,Urban,Clear,4.85,9.67,1,7.6,1,117.5,0.5353,High Risk,1,shift departure away from peak traffic
+SHP000051,Urban,Rain,6.55,14.01,1,2.3,0,103.3,0.3852,High Risk,0,split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000068,Urban,Rain,18.69,9.26,1,6.2,1,136.7,0.4285,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000070,Urban,Clear,17.91,13.07,1,7.0,1,142.7,0.4398,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000086,Urban,Rain,17.28,10.38,2,7.7,1,149.2,0.4792,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000094,Urban,Storm,5.69,5.38,3,4.9,0,120.0,0.4115,High Risk,1,plan for storm (buffer time or alternate route)
+SHP000097,Urban,Rain,14.41,12.3,4,6.7,1,153.7,0.4198,High Risk,0,consolidate or re-sequence stops; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000103,Urban,Rain,3.13,10.46,1,7.3,1,117.3,0.6846,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000107,Urban,Clear,11.3,12.52,1,6.1,1,126.9,0.4624,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000108,Urban,Clear,15.41,10.27,1,8.2,1,138.7,0.4906,High Risk,0,shift departure away from peak traffic
+SHP000115,Urban,Clear,16.76,12.51,1,6.7,1,138.9,0.4769,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000123,Urban,Rain,16.37,11.11,2,7.2,1,148.6,0.5263,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000131,Urban,Clear,22.08,15.62,2,6.4,1,156.4,0.4177,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000134,Urban,Clear,17.62,10.98,3,7.1,1,151.3,0.4252,High Risk,1,shift departure away from peak traffic
+SHP000136,Urban,Rain,4.08,7.49,2,4.8,1,116.0,0.5471,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000140,Urban,Rain,15.62,3.73,3,8.6,1,150.7,0.519,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000149,Urban,Rain,21.03,7.6,3,6.3,1,152.5,0.3564,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000153,Urban,Rain,15.6,19.34,1,4.4,0,128.4,0.3695,High Risk,0,split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000161,Urban,Clear,21.87,18.26,2,7.1,1,158.9,0.3661,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000169,Urban,Rain,3.16,12.26,1,6.4,1,116.9,0.6238,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000176,Urban,Rain,23.72,11.22,2,6.6,1,159.3,0.4947,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000187,Urban,Clear,4.43,7.14,1,7.3,1,114.7,0.529,High Risk,0,shift departure away from peak traffic
+SHP000192,Urban,Rain,10.82,12.7,1,6.5,1,131.3,0.5548,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000193,Urban,Rain,19.77,7.92,2,5.1,1,145.7,0.5524,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000195,Urban,Clear,20.46,4.89,3,6.5,1,150.7,0.4112,High Risk,1,shift departure away from peak traffic
+SHP000206,Urban,Clear,23.24,5.84,2,5.5,1,150.0,0.4372,High Risk,1,shift departure away from peak traffic
+SHP000218,Urban,Clear,20.85,8.68,1,7.4,1,144.8,0.4626,High Risk,0,shift departure away from peak traffic
+SHP000220,Urban,Storm,13.47,5.82,1,8.7,1,143.9,0.7727,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000221,Urban,Clear,2.78,6.3,1,6.2,1,107.3,0.511,High Risk,1,shift departure away from peak traffic
+SHP000230,Urban,Clear,21.07,10.63,1,7.2,1,146.0,0.4287,High Risk,1,shift departure away from peak traffic
+SHP000231,Urban,Clear,8.38,13.23,1,6.9,1,126.4,0.553,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000232,Urban,Clear,3.23,10.71,2,3.3,1,104.3,0.3736,High Risk,1,shift departure away from peak traffic
+SHP000249,Urban,Rain,12.64,9.87,1,7.0,1,134.5,0.6051,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000250,Urban,Rain,11.65,18.9,2,7.3,1,144.5,0.4979,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000263,Urban,Rain,7.21,8.85,1,6.8,1,123.1,0.5429,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000266,Urban,Clear,6.95,8.16,1,6.2,1,116.8,0.5527,High Risk,1,shift departure away from peak traffic
+SHP000268,Urban,Clear,14.96,11.12,2,8.1,1,143.9,0.4601,High Risk,1,shift departure away from peak traffic
+SHP000269,Urban,Clear,10.47,12.14,1,5.5,1,124.8,0.5272,High Risk,0,shift departure away from peak traffic
+SHP000270,Urban,Clear,16.4,14.04,1,7.3,1,142.1,0.4737,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000273,Urban,Rain,23.01,6.21,3,6.5,1,161.2,0.4862,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000276,Urban,Storm,22.76,8.55,3,4.5,0,152.9,0.3416,High Risk,1,plan for storm (buffer time or alternate route)
+SHP000277,Urban,Clear,21.07,7.97,1,6.0,1,143.3,0.4663,High Risk,0,shift departure away from peak traffic
+SHP000281,Urban,Clear,16.52,7.21,1,7.0,1,135.5,0.4897,High Risk,0,shift departure away from peak traffic
+SHP000292,Urban,Rain,10.68,12.1,1,6.3,1,124.9,0.4575,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000294,Urban,Rain,2.29,7.4,2,7.3,1,119.7,0.5352,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000307,Urban,Clear,13.67,15.09,3,7.2,1,147.0,0.3985,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000309,Urban,Rain,12.05,4.87,1,8.0,1,131.4,0.6096,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000310,Urban,Rain,9.81,17.87,1,5.1,1,124.8,0.562,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000313,Urban,Clear,14.13,8.01,1,5.3,1,127.1,0.4626,High Risk,0,shift departure away from peak traffic
+SHP000315,Urban,Clear,24.31,2.95,1,8.8,1,151.3,0.406,High Risk,1,shift departure away from peak traffic
+SHP000316,Urban,Storm,5.98,23.29,2,2.8,0,118.8,0.3912,High Risk,1,split the load or add vehicle capacity; plan for storm (buffer time or alternate route)
+SHP000330,Urban,Clear,13.48,6.75,1,8.0,1,132.2,0.504,High Risk,1,shift departure away from peak traffic
+SHP000335,Urban,Clear,23.85,11.03,1,6.2,1,148.8,0.3977,High Risk,1,shift departure away from peak traffic
+SHP000337,Urban,Storm,8.56,24.55,2,4.9,0,132.3,0.4077,High Risk,1,split the load or add vehicle capacity; plan for storm (buffer time or alternate route)
+SHP000341,Urban,Storm,2.58,3.36,1,2.8,0,92.2,0.3722,High Risk,0,plan for storm (buffer time or alternate route)
+SHP000350,Urban,Clear,12.67,9.25,1,7.0,1,129.3,0.4642,High Risk,0,shift departure away from peak traffic
+SHP000352,Urban,Clear,2.71,20.72,2,5.5,1,120.8,0.4403,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000353,Suburban,Rain,32.3,19.88,2,3.3,1,161.6,0.3896,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000362,Urban,Rain,16.21,8.62,1,6.5,1,133.0,0.4009,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000366,Urban,Clear,13.88,10.14,1,6.5,1,131.2,0.5211,High Risk,1,shift departure away from peak traffic
+SHP000372,Urban,Clear,11.11,3.15,2,6.9,1,128.0,0.465,High Risk,0,shift departure away from peak traffic
+SHP000374,Urban,Clear,4.3,10.52,1,8.2,1,119.2,0.4998,High Risk,0,shift departure away from peak traffic
+SHP000376,Urban,Rain,24.9,6.14,3,3.1,1,155.2,0.5014,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000378,Urban,Rain,2.36,16.12,1,4.7,0,102.1,0.336,High Risk,1,split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000387,Suburban,Clear,15.7,5.99,1,6.0,1,117.9,0.3346,High Risk,1,shift departure away from peak traffic
+SHP000392,Urban,Clear,14.54,7.79,2,7.2,1,139.7,0.4487,High Risk,0,shift departure away from peak traffic
+SHP000398,Urban,Rain,18.02,10.76,1,6.4,1,138.8,0.4705,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000399,Suburban,Rain,20.26,10.71,1,4.8,1,131.8,0.4297,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000407,Urban,Clear,2.6,15.29,1,6.2,1,114.2,0.5532,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000409,Urban,Rain,21.23,21.79,3,7.4,1,172.7,0.4108,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000413,Urban,Clear,3.77,9.14,3,7.5,1,125.9,0.483,High Risk,0,shift departure away from peak traffic
+SHP000415,Urban,Rain,6.48,8.61,3,7.6,1,134.2,0.5052,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000416,Urban,Rain,2.09,6.56,1,8.6,1,115.9,0.6654,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000417,Urban,Rain,12.24,5.37,3,8.0,1,145.6,0.4471,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000419,Urban,Clear,9.69,8.06,1,8.9,1,123.5,0.3345,High Risk,0,shift departure away from peak traffic
+SHP000424,Urban,Clear,11.25,10.85,2,6.9,1,133.1,0.4503,High Risk,0,shift departure away from peak traffic
+SHP000445,Urban,Rain,11.36,6.09,1,2.1,0,104.8,0.3493,High Risk,0,plan for rain (buffer time or alternate route)
+SHP000469,Urban,Clear,5.32,9.03,1,6.5,1,114.8,0.5532,High Risk,1,shift departure away from peak traffic
+SHP000473,Urban,Rain,7.35,7.76,2,6.2,1,122.1,0.4064,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000480,Urban,Clear,13.34,5.86,2,8.0,1,136.6,0.4816,High Risk,0,shift departure away from peak traffic
+SHP000481,Urban,Clear,19.78,14.18,1,7.3,1,147.1,0.4999,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000482,Urban,Storm,8.24,11.78,1,7.6,1,137.6,0.721,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000484,Urban,Clear,13.37,11.06,1,6.7,1,126.1,0.3844,High Risk,0,shift departure away from peak traffic
+SHP000488,Urban,Clear,20.93,4.88,2,5.4,1,143.7,0.4552,High Risk,0,shift departure away from peak traffic
+SHP000515,Urban,Rain,9.88,12.88,1,8.3,1,134.3,0.5725,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000519,Urban,Storm,3.9,7.6,1,6.2,1,121.7,0.7493,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000525,Urban,Clear,16.49,13.54,3,5.7,1,148.4,0.4635,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000530,Urban,Rain,11.86,12.58,1,4.6,0,115.9,0.3432,High Risk,0,split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000533,Urban,Clear,12.68,10.62,1,5.9,1,123.1,0.364,High Risk,1,shift departure away from peak traffic
+SHP000539,Urban,Clear,18.48,7.64,3,7.8,1,152.3,0.4428,High Risk,1,shift departure away from peak traffic
+SHP000545,Urban,Clear,19.48,10.92,1,6.9,1,143.8,0.4293,High Risk,0,shift departure away from peak traffic
+SHP000546,Urban,Rain,15.22,14.06,2,6.3,1,139.4,0.3588,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000548,Urban,Clear,8.69,22.29,2,6.4,1,136.0,0.4722,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000553,Urban,Clear,20.37,7.06,4,8.0,1,161.2,0.4059,High Risk,0,consolidate or re-sequence stops; shift departure away from peak traffic
+SHP000556,Urban,Storm,21.47,20.19,3,8.6,1,180.9,0.6128,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000568,Urban,Clear,19.13,6.39,3,5.6,1,146.7,0.3793,High Risk,1,shift departure away from peak traffic
+SHP000584,Urban,Clear,4.44,8.51,1,7.7,1,116.1,0.5417,High Risk,0,shift departure away from peak traffic
+SHP000587,Urban,Clear,7.19,11.02,1,6.0,1,119.3,0.5429,High Risk,0,shift departure away from peak traffic
+SHP000590,Urban,Rain,11.06,6.32,1,4.4,1,122.5,0.6198,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000593,Urban,Clear,13.31,8.08,2,7.4,1,138.0,0.4755,High Risk,1,shift departure away from peak traffic
+SHP000596,Urban,Storm,22.59,8.42,2,2.5,0,139.2,0.408,High Risk,1,plan for storm (buffer time or alternate route)
+SHP000608,Urban,Clear,3.61,10.49,3,6.0,1,123.8,0.5125,High Risk,1,shift departure away from peak traffic
+SHP000620,Urban,Storm,11.17,8.5,3,7.1,1,149.7,0.6945,High Risk,0,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000634,Urban,Clear,12.86,10.02,1,7.4,1,131.2,0.4665,High Risk,0,shift departure away from peak traffic
+SHP000635,Urban,Clear,20.81,21.81,1,7.2,1,153.0,0.3832,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000643,Urban,Clear,9.85,9.06,1,7.3,1,127.2,0.547,High Risk,0,shift departure away from peak traffic
+SHP000647,Urban,Storm,21.63,5.41,2,9.5,1,164.4,0.6497,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000661,Urban,Clear,7.87,18.58,2,6.5,1,132.6,0.5007,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000663,Urban,Clear,13.76,6.98,3,7.5,1,141.9,0.3986,High Risk,0,shift departure away from peak traffic
+SHP000671,Urban,Rain,22.12,3.59,3,7.1,1,157.7,0.4965,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000676,Urban,Clear,5.81,23.7,2,7.1,1,133.8,0.557,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000679,Urban,Clear,20.85,6.68,2,6.9,1,148.1,0.4249,High Risk,0,shift departure away from peak traffic
+SHP000680,Urban,Clear,2.74,3.45,1,7.7,1,109.2,0.5032,High Risk,0,shift departure away from peak traffic
+SHP000682,Urban,Clear,22.03,5.45,1,7.0,1,146.3,0.4612,High Risk,1,shift departure away from peak traffic
+SHP000686,Urban,Storm,14.25,4.04,1,8.2,1,142.8,0.8067,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000687,Urban,Rain,10.92,4.91,1,6.1,1,121.1,0.4242,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000690,Suburban,Rain,19.75,6.63,2,3.2,1,128.8,0.3452,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000701,Urban,Clear,7.29,9.13,1,8.0,1,122.0,0.5028,High Risk,1,shift departure away from peak traffic
+SHP000703,Urban,Clear,16.78,13.5,2,7.5,1,147.0,0.4183,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000706,Suburban,Rain,29.4,10.88,1,5.2,1,148.2,0.3616,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000709,Urban,Clear,7.69,10.46,4,8.2,1,140.9,0.4035,High Risk,1,consolidate or re-sequence stops; shift departure away from peak traffic
+SHP000716,Urban,Rain,7.74,20.83,2,5.3,1,134.0,0.6245,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000727,Urban,Rain,2.28,15.86,1,8.4,1,122.6,0.625,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000731,Urban,Rain,13.78,10.31,2,7.3,1,136.6,0.3619,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000733,Urban,Clear,10.17,7.16,2,6.9,1,123.3,0.3392,High Risk,0,shift departure away from peak traffic
+SHP000734,Urban,Clear,11.44,7.48,1,6.4,1,125.0,0.5464,High Risk,0,shift departure away from peak traffic
+SHP000735,Urban,Rain,5.86,8.16,1,7.1,1,120.4,0.6951,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000737,Urban,Storm,19.04,7.01,1,6.4,1,148.9,0.7588,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000739,Urban,Clear,5.14,15.89,2,5.2,1,115.7,0.3325,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000740,Urban,Storm,11.05,12.23,2,4.9,0,129.8,0.4689,High Risk,0,plan for storm (buffer time or alternate route)
+SHP000744,Urban,Rain,8.87,6.81,1,5.6,1,115.9,0.3833,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000756,Urban,Clear,14.18,3.89,1,7.0,1,129.0,0.494,High Risk,0,shift departure away from peak traffic
+SHP000759,Urban,Storm,15.23,6.75,2,3.9,0,130.8,0.4386,High Risk,0,plan for storm (buffer time or alternate route)
+SHP000762,Urban,Rain,4.14,4.9,1,7.4,1,116.8,0.6551,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000766,Urban,Rain,19.59,,3,6.7,1,156.0,0.4889,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000767,Urban,Rain,10.29,3.74,4,7.2,1,141.8,0.421,High Risk,0,consolidate or re-sequence stops; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000768,Urban,Clear,20.0,5.79,2,5.2,1,141.1,0.4091,High Risk,0,shift departure away from peak traffic
+SHP000769,Urban,Rain,6.74,4.66,1,4.2,1,113.7,0.6497,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000773,Suburban,Storm,27.74,5.0,1,3.5,1,140.2,0.363,High Risk,0,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000775,Urban,Clear,13.43,11.23,2,6.8,1,137.1,0.4463,High Risk,0,shift departure away from peak traffic
+SHP000778,Urban,Clear,2.76,7.74,1,5.7,1,101.9,0.3847,High Risk,0,shift departure away from peak traffic
+SHP000791,Urban,Clear,3.86,9.5,1,8.4,1,116.4,0.4958,High Risk,1,shift departure away from peak traffic
+SHP000792,Urban,Storm,22.29,13.01,3,6.3,1,163.4,0.5718,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000797,Urban,Clear,14.08,11.76,1,6.5,1,133.0,0.4897,High Risk,1,shift departure away from peak traffic
+SHP000798,Urban,Rain,17.01,15.51,4,6.9,1,162.6,0.3869,High Risk,0,consolidate or re-sequence stops; split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000805,Urban,Clear,4.31,8.11,1,5.1,1,104.4,0.3639,High Risk,1,shift departure away from peak traffic
+SHP000806,Urban,Storm,9.26,9.05,4,8.6,1,153.7,0.6882,High Risk,1,consolidate or re-sequence stops; shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000808,Urban,Storm,3.67,13.62,1,5.2,1,117.5,0.6813,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000819,Suburban,Clear,15.61,6.48,1,6.1,1,118.4,0.3755,High Risk,1,shift departure away from peak traffic
+SHP000821,Urban,Storm,24.79,6.85,3,5.0,1,163.7,0.529,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000823,Urban,Clear,5.72,19.55,2,5.5,1,119.9,0.3568,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000826,Urban,Clear,20.39,9.23,1,7.7,1,145.8,0.4645,High Risk,1,shift departure away from peak traffic
+SHP000830,Urban,Clear,3.12,8.74,2,5.6,1,107.9,0.3953,High Risk,0,shift departure away from peak traffic
+SHP000831,Suburban,Rain,16.63,19.82,1,5.7,1,132.5,0.3921,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000845,Urban,Clear,7.97,4.9,1,5.0,1,113.2,0.5439,High Risk,0,shift departure away from peak traffic
+SHP000847,Urban,Clear,5.11,12.13,1,6.6,1,117.3,0.5053,High Risk,0,shift departure away from peak traffic
+SHP000848,Suburban,Storm,15.74,14.52,2,5.6,1,135.7,0.3915,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000851,Urban,Clear,4.38,6.88,1,5.4,1,104.2,0.4015,High Risk,0,shift departure away from peak traffic
+SHP000852,Urban,Clear,16.67,4.48,1,6.2,1,132.7,0.4706,High Risk,0,shift departure away from peak traffic
+SHP000855,Urban,Storm,10.08,4.08,1,3.7,0,111.7,0.539,High Risk,0,plan for storm (buffer time or alternate route)
+SHP000869,Urban,Clear,17.8,10.76,3,7.3,1,151.9,0.4192,High Risk,1,shift departure away from peak traffic
+SHP000874,Urban,Rain,10.86,7.92,2,5.9,1,133.7,0.5083,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000891,Urban,Clear,17.63,3.61,1,8.1,1,138.2,0.4391,High Risk,0,shift departure away from peak traffic
+SHP000893,Urban,Clear,19.72,10.55,1,5.6,1,140.6,0.4829,High Risk,1,shift departure away from peak traffic
+SHP000894,Urban,Clear,24.96,5.21,2,4.6,1,148.3,0.4083,High Risk,0,shift departure away from peak traffic
+SHP000899,Urban,Rain,15.7,5.89,3,5.6,1,143.4,0.5134,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000901,Suburban,Rain,13.59,5.8,2,7.2,1,127.7,0.4076,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000909,Urban,Clear,18.81,13.32,3,5.8,1,151.2,0.3715,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000910,Urban,Storm,6.23,2.78,1,4.4,0,108.2,0.5973,High Risk,0,plan for storm (buffer time or alternate route)
+SHP000919,Urban,Clear,22.08,13.57,2,6.9,1,155.5,0.4244,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000932,Urban,Clear,15.72,7.52,2,5.8,1,136.9,0.4223,High Risk,1,shift departure away from peak traffic
+SHP000933,Urban,Clear,12.0,23.29,1,7.3,1,138.6,0.4659,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000938,Urban,Clear,8.62,14.25,2,7.1,1,127.0,0.3416,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000940,Urban,Clear,17.62,14.91,1,9.7,1,148.4,0.4811,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000943,Urban,Clear,23.98,16.03,1,7.9,1,157.8,0.4507,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000950,Urban,Rain,7.06,12.22,2,6.9,1,131.3,0.6543,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000954,Urban,Storm,7.1,10.21,2,5.1,0,121.7,0.463,High Risk,0,plan for storm (buffer time or alternate route)
+SHP000964,Urban,Clear,21.01,13.04,2,7.4,1,155.0,0.3947,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000968,Urban,Clear,17.73,4.77,1,7.3,1,136.7,0.4647,High Risk,1,shift departure away from peak traffic
+SHP000970,Urban,Clear,16.79,6.45,2,6.7,1,140.4,0.4068,High Risk,1,shift departure away from peak traffic
+SHP000975,Urban,Rain,3.05,3.44,2,5.9,1,114.5,0.603,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000976,Suburban,Rain,14.71,,3,6.7,1,135.0,0.3557,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000987,Urban,Rain,7.64,7.63,1,6.7,1,122.8,0.5837,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000988,Urban,Storm,6.82,11.55,1,7.5,1,131.3,0.7594,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000990,Suburban,Rain,14.51,5.41,1,4.4,1,114.9,0.4105,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000994,Urban,Clear,7.35,13.64,1,6.2,1,121.2,0.5365,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP001000,Urban,Clear,10.66,6.4,1,4.0,1,110.2,0.3829,High Risk,0,shift departure away from peak traffic
+SHP001004,Urban,Clear,20.75,,1,7.3,1,145.3,0.4743,High Risk,0,shift departure away from peak traffic
+SHP001015,Urban,Storm,23.61,11.44,2,5.1,0,150.5,0.3836,High Risk,1,plan for storm (buffer time or alternate route)
+SHP001028,Urban,Rain,11.53,12.07,1,7.7,1,135.2,0.5523,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001037,Urban,Clear,4.4,14.03,2,7.1,1,123.8,0.5381,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP001038,Urban,Storm,11.54,3.52,1,3.9,0,116.7,0.4855,High Risk,0,plan for storm (buffer time or alternate route)
+SHP001040,Urban,Clear,11.44,11.15,1,6.0,1,126.7,0.5465,High Risk,0,shift departure away from peak traffic
+SHP001041,Urban,Clear,14.81,5.53,1,6.9,1,125.1,0.3924,High Risk,0,shift departure away from peak traffic
+SHP001050,Urban,Rain,12.53,8.11,1,7.3,1,133.5,0.5676,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001054,Urban,Clear,4.73,8.58,1,6.2,1,113.0,0.5131,High Risk,1,shift departure away from peak traffic
+SHP001063,Urban,Clear,11.23,12.7,1,4.9,1,125.4,0.4627,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP001067,Urban,Rain,2.02,12.78,1,6.2,1,114.2,0.5957,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001069,Urban,Rain,5.72,8.96,1,8.4,1,123.2,0.6788,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001072,Suburban,Storm,10.62,7.15,1,4.9,1,116.3,0.65,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP001073,Urban,Clear,14.64,12.89,1,7.1,1,135.9,0.4511,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP001094,Urban,Clear,4.49,5.05,1,7.3,1,112.3,0.5511,High Risk,1,shift departure away from peak traffic
+SHP001096,Urban,Clear,4.92,12.32,1,7.9,1,121.9,0.5382,High Risk,0,shift departure away from peak traffic
+SHP001101,Urban,Clear,16.21,6.36,1,8.3,1,137.5,0.506,High Risk,1,shift departure away from peak traffic
+SHP001105,Urban,Clear,24.69,15.06,3,7.8,1,169.5,0.363,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP001106,Suburban,Clear,11.31,9.84,1,4.6,1,109.8,0.3391,High Risk,0,shift departure away from peak traffic
+SHP001110,Urban,Storm,6.69,8.96,3,6.1,0,124.8,0.4004,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP001112,Urban,Rain,11.66,9.77,3,8.7,1,146.5,0.5503,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001117,Urban,Rain,23.42,2.4,5,6.6,1,168.7,0.4152,High Risk,0,consolidate or re-sequence stops; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001122,Urban,Clear,24.93,13.37,1,5.7,1,151.6,0.4527,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP001125,Urban,Clear,16.92,2.99,2,6.0,1,136.8,0.4169,High Risk,0,shift departure away from peak traffic
+SHP001133,Urban,Clear,24.26,6.42,1,6.4,1,147.2,0.4764,High Risk,1,shift departure away from peak traffic
+SHP001141,Urban,Rain,18.2,17.29,3,9.2,1,168.7,0.4493,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001145,Urban,Clear,5.43,11.92,1,6.9,1,119.8,0.5399,High Risk,1,shift departure away from peak traffic
+SHP001146,Urban,Clear,14.27,5.94,3,6.5,1,140.4,0.3929,High Risk,0,shift departure away from peak traffic
+SHP001154,Urban,Rain,5.56,7.57,3,9.3,1,135.0,0.5464,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001158,Urban,Clear,2.79,12.14,1,7.7,1,115.0,0.5056,High Risk,0,shift departure away from peak traffic
+SHP001164,Urban,Rain,2.17,2.85,1,5.6,1,100.9,0.4166,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001171,Urban,Storm,3.38,8.83,1,5.4,1,112.6,0.667,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP001173,Urban,Clear,15.57,8.94,4,7.1,1,150.7,0.3339,High Risk,1,consolidate or re-sequence stops; shift departure away from peak traffic
+SHP001184,Urban,Clear,6.78,6.92,1,6.6,1,118.3,0.5242,High Risk,1,shift departure away from peak traffic
+SHP001185,Urban,Clear,14.95,6.38,3,6.9,1,142.7,0.4622,High Risk,1,shift departure away from peak traffic
+SHP001189,Urban,Clear,17.34,9.9,1,6.1,1,137.2,0.4789,High Risk,1,shift departure away from peak traffic
+SHP001191,Urban,Clear,12.85,6.78,1,8.4,1,131.6,0.4753,High Risk,1,shift departure away from peak traffic
+SHP001196,Urban,Clear,3.98,10.94,4,8.8,1,137.2,0.3602,High Risk,0,consolidate or re-sequence stops; shift departure away from peak traffic

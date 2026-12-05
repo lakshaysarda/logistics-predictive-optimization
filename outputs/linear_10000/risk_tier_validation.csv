@@ -1,0 +1,5 @@
+tier,shipments,late_rate
+High Risk,231,0.46320346320346323
+Medium Risk,415,0.25783132530120484
+Low Risk,1354,0.07533234859675036
+All shipments,2000,0.158

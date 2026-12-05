@@ -1,0 +1,4 @@
+route_type,transportation_cost,distance_km,fuel_cost,number_of_stops
+Rural,752.31,90.21,541.68,5.49
+Suburban,349.4,35.15,263.91,2.84
+Urban,169.89,13.56,128.85,1.87

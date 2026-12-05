@@ -1,0 +1,1201 @@
+shipment_id,route_type,weather,distance_km,shipment_volume,number_of_stops,traffic_index,is_peak_hour,predicted_delivery_time,p_late,risk_level,actually_late,recommended_action
+SHP000001,Suburban,Clear,59.33,11.39,2,3.2,0,187.1,0.0351,Low Risk,0,Standard scheduling
+SHP000002,Urban,Rain,15.72,9.06,3,1.1,0,118.4,0.1406,Low Risk,0,Standard scheduling
+SHP000003,Rural,Clear,68.17,5.94,2,5.9,1,208.0,0.0987,Low Risk,0,Standard scheduling
+SHP000004,Suburban,Rain,21.12,7.57,2,2.3,0,117.7,0.1439,Low Risk,0,Standard scheduling
+SHP000005,Urban,Clear,20.22,5.28,2,8.2,1,148.2,0.4042,High Risk,1,shift departure away from peak traffic
+SHP000006,Rural,Clear,71.55,11.04,1,6.0,1,213.8,0.1156,Low Risk,0,Standard scheduling
+SHP000007,Suburban,Rain,50.74,3.58,5,2.4,0,185.1,0.0641,Low Risk,0,Standard scheduling
+SHP000008,Suburban,Storm,18.43,19.34,1,7.0,1,146.1,0.5598,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000009,Urban,Rain,19.32,17.26,2,5.4,0,141.4,0.2737,Medium Risk,1,Monitor; split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000010,Suburban,Clear,24.18,11.54,1,2.2,0,114.5,0.1139,Low Risk,0,Standard scheduling
+SHP000011,Urban,Rain,22.53,14.53,1,3.1,0,128.3,0.1576,Low Risk,0,Standard scheduling
+SHP000012,Rural,Fog,100.22,14.02,1,2.3,0,241.9,0.0042,Low Risk,0,Standard scheduling
+SHP000013,Suburban,Rain,30.91,9.9,4,1.4,0,139.7,0.0505,Low Risk,0,Standard scheduling
+SHP000014,Rural,Rain,101.57,8.27,4,2.7,0,265.9,0.0168,Low Risk,0,Standard scheduling
+SHP000015,Urban,Clear,20.53,7.76,1,7.0,1,144.8,0.4688,High Risk,0,shift departure away from peak traffic
+SHP000016,Urban,Rain,7.69,19.72,2,3.4,0,117.9,0.2487,Medium Risk,0,Monitor; split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000017,Suburban,Clear,26.22,5.82,2,0.8,0,118.4,0.0738,Low Risk,0,Standard scheduling
+SHP000018,Urban,Clear,14.79,5.89,1,3.5,0,105.4,0.1323,Low Risk,0,Standard scheduling
+SHP000019,Rural,Clear,67.76,15.21,4,1.0,0,200.2,0.0257,Low Risk,0,Standard scheduling
+SHP000020,Suburban,Clear,49.92,14.45,3,2.0,0,176.0,0.0585,Low Risk,0,Standard scheduling
+SHP000021,Suburban,Clear,57.88,8.01,6,0.0,0,191.1,0.0176,Low Risk,0,Standard scheduling
+SHP000022,Urban,Clear,8.84,12.2,1,4.2,1,112.9,0.3126,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000023,Rural,Rain,69.64,13.06,2,3.4,0,201.2,0.0343,Low Risk,0,Standard scheduling
+SHP000024,Rural,Clear,113.29,4.29,6,2.8,0,292.6,0.0027,Low Risk,1,Standard scheduling
+SHP000025,Suburban,Clear,53.76,17.85,1,5.2,1,193.6,0.244,Medium Risk,0,Monitor; start earlier or use a relay/hub for the long leg; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000026,Urban,Clear,9.59,13.05,2,5.7,1,129.1,0.4766,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000027,Suburban,Clear,17.68,11.65,1,4.8,1,123.4,0.3339,High Risk,0,shift departure away from peak traffic
+SHP000028,Urban,Clear,23.43,13.11,1,7.4,1,152.4,0.4172,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000029,Urban,Clear,17.68,10.91,1,6.9,1,139.8,0.5075,High Risk,1,shift departure away from peak traffic
+SHP000030,Suburban,Clear,48.83,8.78,4,6.3,1,198.1,0.1038,Low Risk,0,Standard scheduling
+SHP000031,Suburban,Fog,17.4,2.84,2,4.0,0,108.4,0.0435,Low Risk,0,Standard scheduling
+SHP000032,Rural,Rain,107.69,9.95,4,2.7,0,279.2,0.0152,Low Risk,0,Standard scheduling
+SHP000033,Urban,Clear,24.42,4.07,4,1.4,0,134.0,0.0527,Low Risk,0,Standard scheduling
+SHP000034,Urban,Clear,11.59,23.88,4,6.2,1,152.1,0.3912,High Risk,0,consolidate or re-sequence stops; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000035,Suburban,Clear,55.67,8.7,2,1.7,0,171.0,0.04,Low Risk,0,Standard scheduling
+SHP000036,Urban,Rain,14.36,23.66,1,3.7,0,127.9,0.3725,High Risk,0,split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000037,Urban,Rain,13.2,10.04,1,3.4,0,115.1,0.3043,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000038,Suburban,Clear,35.89,6.61,6,3.1,0,163.9,0.0408,Low Risk,0,Standard scheduling
+SHP000039,Urban,Clear,4.47,17.58,1,6.9,0,107.8,0.2082,Medium Risk,1,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000040,Suburban,Clear,26.82,11.4,4,1.3,0,128.7,0.0386,Low Risk,0,Standard scheduling
+SHP000041,Urban,Clear,7.44,28.48,1,7.0,1,134.6,0.6089,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000042,Rural,Storm,46.21,6.52,5,4.2,1,191.3,0.3056,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000043,Suburban,Fog,17.85,17.97,3,5.5,1,136.2,0.075,Low Risk,0,Standard scheduling
+SHP000044,Urban,Clear,14.14,,2,5.4,0,121.6,0.1967,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000045,Rural,Rain,82.93,13.63,5,3.8,0,245.2,0.0273,Low Risk,0,Standard scheduling
+SHP000046,Rural,Clear,137.12,18.56,7,3.2,0,346.4,0.0018,Low Risk,0,Standard scheduling
+SHP000047,Urban,Clear,3.55,8.81,1,4.1,0,94.0,0.2533,Medium Risk,1,Monitor; assign an experienced driver and monitor progress
+SHP000048,Urban,Clear,23.42,5.81,1,3.0,0,118.2,0.1228,Low Risk,0,Standard scheduling
+SHP000049,Suburban,Rain,10.59,6.94,1,3.5,0,89.7,0.1266,Low Risk,0,Standard scheduling
+SHP000050,Urban,Clear,4.85,9.67,1,7.6,1,117.5,0.5353,High Risk,1,shift departure away from peak traffic
+SHP000051,Urban,Rain,6.55,14.01,1,2.3,0,103.3,0.3852,High Risk,0,split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000052,Urban,Clear,19.6,6.03,3,5.0,0,133.4,0.1205,Low Risk,0,Standard scheduling
+SHP000053,Suburban,Clear,22.4,7.77,1,2.4,0,110.7,0.1007,Low Risk,0,Standard scheduling
+SHP000054,Suburban,Clear,55.7,6.3,4,2.7,0,181.5,0.0262,Low Risk,0,Standard scheduling
+SHP000055,Suburban,Clear,49.86,15.34,3,3.4,0,179.0,0.0612,Low Risk,0,Standard scheduling
+SHP000056,Suburban,Clear,58.49,23.56,5,1.3,0,205.6,0.0249,Low Risk,1,Standard scheduling
+SHP000057,Suburban,Storm,15.04,5.27,2,3.3,0,115.5,0.2632,Medium Risk,1,Monitor; plan for storm (buffer time or alternate route)
+SHP000058,Suburban,Fog,39.61,12.51,1,5.7,1,165.6,0.1266,Low Risk,0,Standard scheduling
+SHP000059,Urban,Clear,4.23,16.37,3,4.9,0,112.7,0.1967,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP000060,Urban,Clear,22.71,8.39,1,5.1,0,130.7,0.1959,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000061,Suburban,Rain,22.86,4.2,2,4.5,0,123.8,0.1425,Low Risk,0,Standard scheduling
+SHP000062,Suburban,Clear,37.15,17.5,5,3.4,0,168.1,0.0542,Low Risk,0,Standard scheduling
+SHP000063,Suburban,Storm,26.02,4.05,4,3.0,0,141.5,0.2601,Medium Risk,1,Monitor; consolidate or re-sequence stops; plan for storm (buffer time or alternate route)
+SHP000064,Suburban,Storm,24.17,20.24,1,2.9,0,130.0,0.1984,Medium Risk,1,Monitor; split the load or add vehicle capacity; plan for storm (buffer time or alternate route)
+SHP000065,Suburban,Rain,38.69,6.23,2,5.2,0,155.3,0.113,Low Risk,0,Standard scheduling
+SHP000066,Suburban,Clear,19.17,3.73,1,3.9,0,105.5,0.0915,Low Risk,0,Standard scheduling
+SHP000067,Suburban,Clear,33.46,7.22,3,2.0,0,134.1,0.0458,Low Risk,0,Standard scheduling
+SHP000068,Urban,Rain,18.69,9.26,1,6.2,1,136.7,0.4285,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000069,Urban,Clear,3.58,10.32,1,4.8,0,96.5,0.2607,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000070,Urban,Clear,17.91,13.07,1,7.0,1,142.7,0.4398,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000071,Urban,Clear,16.53,10.83,1,8.0,1,135.1,0.299,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000072,Urban,Clear,19.42,22.53,1,3.8,0,129.7,0.2113,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP000073,Rural,Rain,34.36,9.02,4,3.0,0,138.4,0.0314,Low Risk,0,Standard scheduling
+SHP000074,Urban,Clear,21.05,11.14,2,4.4,0,133.3,0.1397,Low Risk,0,Standard scheduling
+SHP000075,Urban,Rain,18.52,10.64,1,1.8,0,114.7,0.204,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000076,Urban,Fog,15.48,3.48,4,4.3,0,128.8,0.0573,Low Risk,0,Standard scheduling
+SHP000077,Urban,Rain,9.42,4.73,5,4.0,0,126.6,0.1843,Medium Risk,0,Monitor; consolidate or re-sequence stops; plan for rain (buffer time or alternate route)
+SHP000078,Suburban,Clear,42.54,9.69,5,6.1,1,191.6,0.1472,Low Risk,0,Standard scheduling
+SHP000079,Suburban,Clear,16.41,11.87,2,3.1,0,109.3,0.1159,Low Risk,0,Standard scheduling
+SHP000080,Suburban,Clear,56.53,2.78,4,4.5,1,202.1,0.1363,Low Risk,0,Standard scheduling
+SHP000081,Suburban,Clear,35.29,23.09,4,7.0,1,184.6,0.1751,Medium Risk,0,Monitor; consolidate or re-sequence stops; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000082,Urban,Clear,18.04,12.38,3,5.6,0,136.5,0.1238,Low Risk,0,Standard scheduling
+SHP000083,Rural,Clear,132.62,9.4,7,7.1,1,360.2,0.0194,Low Risk,0,Standard scheduling
+SHP000084,Urban,Clear,24.01,12.08,3,3.5,0,137.4,0.0904,Low Risk,0,Standard scheduling
+SHP000085,Urban,Clear,15.51,7.0,3,4.5,0,125.0,0.2194,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000086,Urban,Rain,17.28,10.38,2,7.7,1,149.2,0.4792,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000087,Suburban,Clear,50.98,11.28,4,2.4,0,180.4,0.0426,Low Risk,0,Standard scheduling
+SHP000088,Suburban,Fog,42.7,17.6,6,3.1,0,182.5,0.0161,Low Risk,0,Standard scheduling
+SHP000089,Urban,Rain,12.05,8.59,4,4.3,0,129.4,0.2138,Medium Risk,1,Monitor; consolidate or re-sequence stops; plan for rain (buffer time or alternate route)
+SHP000090,Suburban,Fog,45.5,4.11,4,2.8,1,175.0,0.0303,Low Risk,0,Standard scheduling
+SHP000091,Urban,Rain,19.39,5.72,2,4.6,0,131.6,0.2434,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000092,Suburban,Rain,45.81,8.22,3,2.6,0,168.5,0.0833,Low Risk,0,Standard scheduling
+SHP000093,Urban,Clear,24.95,4.37,1,5.6,1,139.0,0.26,Medium Risk,1,Monitor; shift departure away from peak traffic
+SHP000094,Urban,Storm,5.69,5.38,3,4.9,0,120.0,0.4115,High Risk,1,plan for storm (buffer time or alternate route)
+SHP000095,Urban,Clear,6.66,5.75,2,5.8,0,105.9,0.2183,Medium Risk,1,Monitor; assign an experienced driver and monitor progress
+SHP000096,Suburban,Clear,53.75,7.92,3,1.0,0,169.8,0.0343,Low Risk,0,Standard scheduling
+SHP000097,Urban,Rain,14.41,12.3,4,6.7,1,153.7,0.4198,High Risk,0,consolidate or re-sequence stops; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000098,Urban,Fog,13.07,7.71,1,3.7,0,109.3,0.0981,Low Risk,0,Standard scheduling
+SHP000099,Urban,Rain,15.15,12.74,2,5.0,1,135.5,0.3185,Medium Risk,1,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000100,Rural,Clear,49.58,9.4,2,3.7,1,167.4,0.0649,Low Risk,0,Standard scheduling
+SHP000101,Rural,Clear,90.87,5.48,6,4.1,1,260.3,0.0163,Low Risk,0,Standard scheduling
+SHP000102,Suburban,Clear,40.68,11.38,3,6.1,1,177.7,0.1382,Low Risk,1,Standard scheduling
+SHP000103,Urban,Rain,3.13,10.46,1,7.3,1,117.3,0.6846,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000104,Rural,Fog,80.92,12.92,6,3.2,1,247.0,0.0087,Low Risk,0,Standard scheduling
+SHP000105,Suburban,Clear,23.91,14.35,1,3.1,0,112.8,0.0819,Low Risk,0,Standard scheduling
+SHP000106,Suburban,Rain,14.98,17.9,3,3.9,0,123.4,0.1225,Low Risk,0,Standard scheduling
+SHP000107,Urban,Clear,11.3,12.52,1,6.1,1,126.9,0.4624,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000108,Urban,Clear,15.41,10.27,1,8.2,1,138.7,0.4906,High Risk,0,shift departure away from peak traffic
+SHP000109,Urban,Clear,15.46,12.95,3,4.8,0,130.6,0.1708,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP000110,Rural,Rain,31.22,7.3,2,5.3,1,146.1,0.2527,Medium Risk,0,Monitor; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000111,Suburban,Clear,40.31,7.01,1,3.4,0,144.7,0.085,Low Risk,0,Standard scheduling
+SHP000112,Urban,Clear,17.12,19.2,1,3.3,0,120.1,0.145,Low Risk,0,Standard scheduling
+SHP000113,Urban,Fog,18.56,6.89,2,7.5,1,146.6,0.2483,Medium Risk,0,Monitor; shift departure away from peak traffic; plan for fog (buffer time or alternate route)
+SHP000114,Suburban,Clear,13.32,5.83,1,5.7,1,112.3,0.2796,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000115,Urban,Clear,16.76,12.51,1,6.7,1,138.9,0.4769,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000116,Rural,Clear,139.85,7.33,12,3.5,1,389.6,0.0095,Low Risk,0,Standard scheduling
+SHP000117,Suburban,Rain,22.06,14.27,4,3.5,0,138.0,0.1006,Low Risk,0,Standard scheduling
+SHP000118,Suburban,Clear,13.04,17.2,1,3.9,1,112.2,0.1767,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000119,Urban,Fog,20.18,6.29,3,4.1,0,128.5,0.0356,Low Risk,0,Standard scheduling
+SHP000120,Suburban,Clear,37.44,13.32,4,6.0,1,178.0,0.1514,Low Risk,1,Standard scheduling
+SHP000121,Suburban,Storm,18.02,6.8,2,2.7,0,120.7,0.2701,Medium Risk,0,Monitor; plan for storm (buffer time or alternate route)
+SHP000122,Suburban,Clear,40.52,8.31,6,4.0,0,174.5,0.0367,Low Risk,0,Standard scheduling
+SHP000123,Urban,Rain,16.37,11.11,2,7.2,1,148.6,0.5263,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000124,Urban,Clear,14.36,7.02,1,4.7,0,113.9,0.2427,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000125,Urban,Clear,15.94,10.58,2,4.4,0,123.7,0.1651,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000126,Suburban,Clear,49.54,8.69,7,4.7,0,198.3,0.03,Low Risk,0,Standard scheduling
+SHP000127,Urban,Rain,4.33,14.44,1,3.8,0,102.5,0.2605,Medium Risk,1,Monitor; split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000128,Urban,Clear,8.28,14.46,2,3.0,0,105.3,0.1212,Low Risk,0,Standard scheduling
+SHP000129,Urban,Clear,14.13,7.03,1,2.1,0,101.4,0.1286,Low Risk,0,Standard scheduling
+SHP000130,Suburban,Clear,51.09,11.24,1,3.7,0,168.4,0.0779,Low Risk,0,Standard scheduling
+SHP000131,Urban,Clear,22.08,15.62,2,6.4,1,156.4,0.4177,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000132,Rural,Rain,84.59,5.33,6,5.0,1,262.7,0.0787,Low Risk,0,Standard scheduling
+SHP000133,Suburban,Clear,25.48,8.66,1,2.5,0,115.8,0.0944,Low Risk,0,Standard scheduling
+SHP000134,Urban,Clear,17.62,10.98,3,7.1,1,151.3,0.4252,High Risk,1,shift departure away from peak traffic
+SHP000135,Suburban,Clear,37.45,5.21,2,1.7,0,139.8,0.0575,Low Risk,0,Standard scheduling
+SHP000136,Urban,Rain,4.08,7.49,2,4.8,1,116.0,0.5471,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000137,Rural,Rain,144.51,21.28,6,3.5,0,364.2,0.006,Low Risk,0,Standard scheduling
+SHP000138,Suburban,Rain,38.15,6.88,2,0.9,0,144.7,0.1152,Low Risk,0,Standard scheduling
+SHP000139,Suburban,Rain,33.64,7.3,1,2.7,0,129.7,0.0722,Low Risk,0,Standard scheduling
+SHP000140,Urban,Rain,15.62,3.73,3,8.6,1,150.7,0.519,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000141,Suburban,Rain,42.76,12.44,2,5.3,1,178.6,0.2626,Medium Risk,0,Monitor; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000142,Suburban,Clear,20.5,4.86,4,5.6,1,135.9,0.1282,Low Risk,0,Standard scheduling
+SHP000143,Rural,Clear,64.41,8.76,4,3.0,0,195.7,0.0165,Low Risk,0,Standard scheduling
+SHP000144,Suburban,Clear,58.96,5.86,6,4.6,0,207.7,0.0315,Low Risk,0,Standard scheduling
+SHP000145,Suburban,Clear,14.9,10.57,1,5.0,1,117.2,0.3243,Medium Risk,1,Monitor; shift departure away from peak traffic
+SHP000146,Urban,Clear,7.1,1.8,2,2.1,0,93.5,0.2417,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000147,Urban,Clear,18.88,9.8,2,3.2,0,121.1,0.1053,Low Risk,0,Standard scheduling
+SHP000148,Suburban,Clear,51.46,,3,3.5,0,173.5,0.0361,Low Risk,0,Standard scheduling
+SHP000149,Urban,Rain,21.03,7.6,3,6.3,1,152.5,0.3564,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000150,Urban,Clear,15.65,7.86,4,5.3,1,142.5,0.2286,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic
+SHP000151,Rural,Clear,133.95,7.1,12,3.3,0,364.6,0.0036,Low Risk,0,Standard scheduling
+SHP000152,Rural,Rain,140.69,8.7,11,6.5,1,396.2,0.0102,Low Risk,0,Standard scheduling
+SHP000153,Urban,Rain,15.6,19.34,1,4.4,0,128.4,0.3695,High Risk,0,split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000154,Suburban,Clear,39.7,14.68,1,8.1,1,171.6,0.1988,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000155,Urban,Clear,9.79,8.69,1,4.0,0,104.6,0.2095,Medium Risk,1,Monitor; assign an experienced driver and monitor progress
+SHP000156,Suburban,Rain,22.24,7.49,1,4.0,0,117.3,0.1219,Low Risk,1,Standard scheduling
+SHP000157,Urban,Clear,12.26,13.96,1,4.1,0,108.2,0.1362,Low Risk,1,Standard scheduling
+SHP000158,Suburban,Clear,47.28,10.21,1,2.3,0,157.3,0.0814,Low Risk,0,Standard scheduling
+SHP000159,Suburban,Fog,14.22,5.13,2,1.4,0,89.3,0.0243,Low Risk,0,Standard scheduling
+SHP000160,Suburban,Clear,48.72,8.16,2,4.0,0,168.4,0.0658,Low Risk,0,Standard scheduling
+SHP000161,Urban,Clear,21.87,18.26,2,7.1,1,158.9,0.3661,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000162,Rural,Clear,96.82,12.18,3,2.1,0,245.2,0.0045,Low Risk,0,Standard scheduling
+SHP000163,Urban,Clear,18.64,7.54,1,2.9,0,117.8,0.2297,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000164,Urban,Clear,13.95,3.96,3,5.2,0,122.6,0.1466,Low Risk,0,Standard scheduling
+SHP000165,Suburban,Rain,39.5,10.54,2,3.3,0,155.8,0.0943,Low Risk,0,Standard scheduling
+SHP000166,Urban,Clear,10.47,9.43,3,3.2,0,108.4,0.102,Low Risk,0,Standard scheduling
+SHP000167,Rural,Clear,54.32,8.55,4,3.4,0,179.8,0.0284,Low Risk,0,Standard scheduling
+SHP000168,Rural,Rain,112.23,14.04,5,5.1,1,314.6,0.0389,Low Risk,0,Standard scheduling
+SHP000169,Urban,Rain,3.16,12.26,1,6.4,1,116.9,0.6238,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000170,Rural,Clear,95.88,4.03,11,2.8,0,286.7,0.0015,Low Risk,0,Standard scheduling
+SHP000171,Urban,Clear,5.29,9.46,2,4.0,0,102.2,0.2029,Medium Risk,1,Monitor; assign an experienced driver and monitor progress
+SHP000172,Suburban,Rain,15.54,4.59,2,4.0,0,103.0,0.0572,Low Risk,0,Standard scheduling
+SHP000173,Urban,Clear,6.44,7.16,2,5.4,0,105.9,0.2135,Medium Risk,1,Monitor; assign an experienced driver and monitor progress
+SHP000174,Rural,Clear,143.34,4.4,9,4.5,1,379.9,0.0061,Low Risk,0,Standard scheduling
+SHP000175,Urban,Clear,10.59,4.49,3,6.5,0,119.9,0.1758,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000176,Urban,Rain,23.72,11.22,2,6.6,1,159.3,0.4947,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000177,Urban,Fog,13.62,10.64,4,4.5,0,131.9,0.0665,Low Risk,0,Standard scheduling
+SHP000178,Rural,Rain,82.71,9.09,4,5.2,1,246.2,0.0487,Low Risk,0,Standard scheduling
+SHP000179,Rural,Clear,62.22,6.83,4,0.0,0,179.1,0.0136,Low Risk,0,Standard scheduling
+SHP000180,Suburban,Clear,13.98,4.23,2,1.6,0,91.7,0.0673,Low Risk,1,Standard scheduling
+SHP000181,Rural,Clear,46.59,7.18,3,2.4,0,155.0,0.037,Low Risk,0,Standard scheduling
+SHP000182,Rural,Storm,113.84,10.67,8,5.7,1,339.3,0.0838,Low Risk,0,Standard scheduling
+SHP000183,Suburban,Clear,47.54,10.54,5,3.4,0,181.8,0.0316,Low Risk,0,Standard scheduling
+SHP000184,Urban,Fog,7.4,18.06,1,6.9,1,126.9,0.2678,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic; plan for fog (buffer time or alternate route)
+SHP000185,Suburban,Rain,24.65,16.71,2,2.9,0,131.3,0.1586,Low Risk,0,Standard scheduling
+SHP000186,Suburban,Clear,54.47,9.28,7,4.1,0,206.5,0.0229,Low Risk,0,Standard scheduling
+SHP000187,Urban,Clear,4.43,7.14,1,7.3,1,114.7,0.529,High Risk,0,shift departure away from peak traffic
+SHP000188,Urban,Clear,9.78,5.94,2,4.5,0,109.9,0.1785,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000189,Suburban,Fog,48.1,3.88,2,1.9,0,154.0,0.0186,Low Risk,0,Standard scheduling
+SHP000190,Urban,Clear,20.76,4.86,1,6.3,0,129.0,0.1924,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000191,Rural,Clear,146.89,10.68,6,2.0,0,349.5,0.002,Low Risk,0,Standard scheduling
+SHP000192,Urban,Rain,10.82,12.7,1,6.5,1,131.3,0.5548,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000193,Urban,Rain,19.77,7.92,2,5.1,1,145.7,0.5524,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000194,Rural,Clear,33.4,27.97,4,1.6,0,148.4,0.0363,Low Risk,0,Standard scheduling
+SHP000195,Urban,Clear,20.46,4.89,3,6.5,1,150.7,0.4112,High Risk,1,shift departure away from peak traffic
+SHP000196,Urban,Clear,4.55,3.68,2,5.7,1,108.3,0.3007,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000197,Suburban,Clear,44.91,27.7,4,2.4,0,181.5,0.0445,Low Risk,0,Standard scheduling
+SHP000198,Rural,Rain,118.85,4.12,10,2.2,0,319.1,0.0032,Low Risk,0,Standard scheduling
+SHP000199,Urban,Clear,16.0,7.86,2,2.7,0,111.9,0.1013,Low Risk,0,Standard scheduling
+SHP000200,Urban,Clear,24.06,6.21,4,3.6,0,143.4,0.1167,Low Risk,0,Standard scheduling
+SHP000201,Suburban,Clear,23.93,11.1,5,6.1,1,158.6,0.2308,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic
+SHP000202,Rural,Clear,141.23,7.55,12,4.4,0,380.9,0.0012,Low Risk,0,Standard scheduling
+SHP000203,Suburban,Rain,45.45,12.73,2,3.2,1,173.6,0.1875,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000204,Urban,Rain,11.25,14.19,1,4.7,0,116.5,0.2483,Medium Risk,0,Monitor; split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000205,Urban,Rain,3.17,3.86,1,1.4,0,81.1,0.1993,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000206,Urban,Clear,23.24,5.84,2,5.5,1,150.0,0.4372,High Risk,1,shift departure away from peak traffic
+SHP000207,Urban,Clear,22.32,13.3,2,3.9,0,136.1,0.1522,Low Risk,0,Standard scheduling
+SHP000208,Suburban,Clear,57.41,15.68,2,6.6,1,206.7,0.1591,Low Risk,0,Standard scheduling
+SHP000209,Urban,Clear,14.01,10.07,4,2.5,0,120.5,0.0936,Low Risk,0,Standard scheduling
+SHP000210,Suburban,Rain,14.58,11.53,2,2.2,0,107.2,0.1786,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000211,Suburban,Clear,26.31,18.67,1,4.3,1,136.5,0.1592,Low Risk,0,Standard scheduling
+SHP000212,Suburban,Fog,21.73,7.6,6,3.0,0,138.9,0.0262,Low Risk,0,Standard scheduling
+SHP000213,Urban,Rain,14.7,10.01,1,2.5,0,109.2,0.1864,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000214,Rural,Clear,38.97,16.72,2,5.0,0,147.3,0.0374,Low Risk,1,Standard scheduling
+SHP000215,Suburban,Clear,29.66,17.27,5,1.5,0,143.6,0.0344,Low Risk,0,Standard scheduling
+SHP000216,Suburban,Rain,47.12,8.73,2,3.1,0,167.1,0.0783,Low Risk,0,Standard scheduling
+SHP000217,Urban,Clear,6.87,5.94,1,4.1,0,99.2,0.24,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000218,Urban,Clear,20.85,8.68,1,7.4,1,144.8,0.4626,High Risk,0,shift departure away from peak traffic
+SHP000219,Rural,Rain,43.22,9.13,2,4.2,0,154.4,0.0674,Low Risk,0,Standard scheduling
+SHP000220,Urban,Storm,13.47,5.82,1,8.7,1,143.9,0.7727,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000221,Urban,Clear,2.78,6.3,1,6.2,1,107.3,0.511,High Risk,1,shift departure away from peak traffic
+SHP000222,Suburban,Clear,33.71,17.28,1,2.9,0,132.1,0.0465,Low Risk,1,Standard scheduling
+SHP000223,Suburban,Fog,38.54,11.81,5,3.5,0,168.2,0.0162,Low Risk,0,Standard scheduling
+SHP000224,Rural,Fog,113.03,7.88,3,6.5,1,301.5,0.0132,Low Risk,0,Standard scheduling
+SHP000225,Urban,Fog,17.71,5.05,1,4.4,0,117.8,0.0984,Low Risk,0,Standard scheduling
+SHP000226,Rural,Clear,107.76,6.34,7,5.3,1,306.5,0.024,Low Risk,0,Standard scheduling
+SHP000227,Urban,Fog,23.86,3.52,3,5.4,0,140.4,0.0519,Low Risk,0,Standard scheduling
+SHP000228,Suburban,Clear,25.71,10.21,1,4.0,0,121.9,0.1108,Low Risk,0,Standard scheduling
+SHP000229,Suburban,Clear,17.06,6.15,1,4.6,0,104.1,0.1413,Low Risk,0,Standard scheduling
+SHP000230,Urban,Clear,21.07,10.63,1,7.2,1,146.0,0.4287,High Risk,1,shift departure away from peak traffic
+SHP000231,Urban,Clear,8.38,13.23,1,6.9,1,126.4,0.553,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000232,Urban,Clear,3.23,10.71,2,3.3,1,104.3,0.3736,High Risk,1,shift departure away from peak traffic
+SHP000233,Rural,Clear,38.26,7.37,4,2.7,1,154.6,0.0592,Low Risk,0,Standard scheduling
+SHP000234,Suburban,Rain,23.35,5.67,5,2.6,0,136.0,0.0824,Low Risk,0,Standard scheduling
+SHP000235,Rural,Clear,130.13,4.66,12,4.4,1,372.1,0.0063,Low Risk,0,Standard scheduling
+SHP000236,Rural,Fog,92.81,16.41,5,6.3,1,278.4,0.0109,Low Risk,0,Standard scheduling
+SHP000237,Suburban,Clear,52.98,10.47,7,3.0,1,211.0,0.0478,Low Risk,0,Standard scheduling
+SHP000238,Suburban,Clear,40.12,7.6,4,2.5,0,159.2,0.0586,Low Risk,0,Standard scheduling
+SHP000239,Urban,Clear,23.63,12.33,4,4.0,0,147.9,0.1705,Medium Risk,0,Monitor; consolidate or re-sequence stops
+SHP000240,Urban,Clear,23.55,15.05,3,4.5,0,139.4,0.0951,Low Risk,0,Standard scheduling
+SHP000241,Rural,Clear,138.86,6.22,10,3.7,1,371.4,0.0041,Low Risk,0,Standard scheduling
+SHP000242,Suburban,Clear,28.9,10.31,1,3.5,0,127.3,0.1042,Low Risk,0,Standard scheduling
+SHP000243,Urban,Clear,14.25,10.42,1,3.5,0,105.8,0.1327,Low Risk,0,Standard scheduling
+SHP000244,Suburban,Fog,49.5,18.25,4,6.4,1,203.2,0.0493,Low Risk,0,Standard scheduling
+SHP000245,Suburban,Clear,13.22,7.54,2,5.2,1,113.0,0.1713,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000246,Rural,Clear,135.36,5.56,11,3.0,0,360.5,0.0035,Low Risk,0,Standard scheduling
+SHP000247,Suburban,Rain,22.69,10.91,1,2.6,1,124.4,0.2683,Medium Risk,0,Monitor; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000248,Urban,Rain,16.77,12.86,1,4.3,0,124.5,0.2773,Medium Risk,0,Monitor; split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000249,Urban,Rain,12.64,9.87,1,7.0,1,134.5,0.6051,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000250,Urban,Rain,11.65,18.9,2,7.3,1,144.5,0.4979,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000251,Suburban,Rain,21.51,7.53,5,4.8,1,153.2,0.2556,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000252,Rural,Clear,127.5,10.0,8,4.1,0,336.4,0.0027,Low Risk,0,Standard scheduling
+SHP000253,Suburban,Clear,59.27,4.02,3,1.8,0,178.2,0.0133,Low Risk,0,Standard scheduling
+SHP000254,Urban,Clear,4.75,5.39,1,2.4,0,85.0,0.1503,Low Risk,0,Standard scheduling
+SHP000255,Urban,Clear,4.23,6.24,2,4.0,0,97.5,0.2134,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000256,Suburban,Clear,45.3,8.2,1,6.2,1,167.9,0.103,Low Risk,1,Standard scheduling
+SHP000257,Rural,Clear,91.91,4.38,7,3.7,0,259.1,0.0082,Low Risk,0,Standard scheduling
+SHP000258,Urban,Clear,7.35,12.24,1,5.5,0,106.0,0.2045,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000259,Urban,Clear,21.24,5.95,2,3.5,0,126.9,0.1583,Low Risk,0,Standard scheduling
+SHP000260,Suburban,Clear,40.89,25.33,2,2.3,0,161.3,0.0956,Low Risk,0,Standard scheduling
+SHP000261,Urban,Rain,5.35,6.06,1,2.6,0,89.8,0.1922,Medium Risk,1,Monitor; plan for rain (buffer time or alternate route)
+SHP000262,Rural,Clear,60.21,9.46,6,3.2,0,198.6,0.0259,Low Risk,0,Standard scheduling
+SHP000263,Urban,Rain,7.21,8.85,1,6.8,1,123.1,0.5429,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000264,Urban,Clear,14.62,5.15,3,4.0,0,122.2,0.1669,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000265,Rural,Clear,90.72,8.22,5,2.6,0,246.6,0.0065,Low Risk,0,Standard scheduling
+SHP000266,Urban,Clear,6.95,8.16,1,6.2,1,116.8,0.5527,High Risk,1,shift departure away from peak traffic
+SHP000267,Urban,Fog,5.75,14.2,2,3.1,0,98.5,0.0519,Low Risk,0,Standard scheduling
+SHP000268,Urban,Clear,14.96,11.12,2,8.1,1,143.9,0.4601,High Risk,1,shift departure away from peak traffic
+SHP000269,Urban,Clear,10.47,12.14,1,5.5,1,124.8,0.5272,High Risk,0,shift departure away from peak traffic
+SHP000270,Urban,Clear,16.4,14.04,1,7.3,1,142.1,0.4737,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000271,Urban,Rain,22.98,12.24,4,5.9,0,155.1,0.1427,Low Risk,0,Standard scheduling
+SHP000272,Urban,Clear,5.47,10.26,2,3.1,0,96.8,0.1225,Low Risk,0,Standard scheduling
+SHP000273,Urban,Rain,23.01,6.21,3,6.5,1,161.2,0.4862,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000274,Suburban,Clear,10.25,9.92,2,3.9,0,98.9,0.099,Low Risk,0,Standard scheduling
+SHP000275,Suburban,Fog,19.22,5.6,4,0.8,0,108.4,0.0135,Low Risk,0,Standard scheduling
+SHP000276,Urban,Storm,22.76,8.55,3,4.5,0,152.9,0.3416,High Risk,1,plan for storm (buffer time or alternate route)
+SHP000277,Urban,Clear,21.07,7.97,1,6.0,1,143.3,0.4663,High Risk,0,shift departure away from peak traffic
+SHP000278,Suburban,Clear,41.78,8.24,5,3.6,1,181.9,0.0992,Low Risk,1,Standard scheduling
+SHP000279,Rural,Rain,42.1,4.4,2,5.3,1,163.8,0.1832,Medium Risk,0,Monitor; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000280,Rural,Clear,109.06,1.81,2,0.5,0,250.4,0.0033,Low Risk,0,Standard scheduling
+SHP000281,Urban,Clear,16.52,7.21,1,7.0,1,135.5,0.4897,High Risk,0,shift departure away from peak traffic
+SHP000282,Urban,Fog,16.26,15.75,1,8.1,1,146.6,0.2953,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic; plan for fog (buffer time or alternate route)
+SHP000283,Urban,Clear,16.7,9.39,2,6.4,0,128.3,0.1634,Low Risk,0,Standard scheduling
+SHP000284,Urban,Clear,17.88,15.15,1,4.6,0,125.7,0.2187,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP000285,Suburban,Rain,28.99,5.62,6,6.5,1,173.9,0.1593,Low Risk,1,Standard scheduling
+SHP000286,Urban,Clear,2.38,7.03,1,4.9,0,91.3,0.2493,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000287,Urban,Clear,24.04,26.14,2,4.1,0,148.1,0.1272,Low Risk,0,Standard scheduling
+SHP000288,Urban,Clear,15.47,5.81,4,3.9,1,137.4,0.2319,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic
+SHP000289,Suburban,Clear,56.21,12.02,5,7.1,1,218.9,0.1036,Low Risk,0,Standard scheduling
+SHP000290,Urban,Fog,19.97,12.01,1,6.0,1,143.6,0.2487,Medium Risk,1,Monitor; shift departure away from peak traffic; plan for fog (buffer time or alternate route)
+SHP000291,Rural,Storm,46.08,11.33,2,4.4,0,170.8,0.1483,Low Risk,0,Standard scheduling
+SHP000292,Urban,Rain,10.68,12.1,1,6.3,1,124.9,0.4575,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000293,Rural,Clear,91.34,5.76,7,0.8,0,248.9,0.0046,Low Risk,0,Standard scheduling
+SHP000294,Urban,Rain,2.29,7.4,2,7.3,1,119.7,0.5352,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000295,Rural,Clear,36.53,2.04,7,5.1,0,162.3,0.0144,Low Risk,0,Standard scheduling
+SHP000296,Rural,Storm,65.94,18.57,6,7.0,1,247.8,0.1786,Medium Risk,0,Monitor; consolidate or re-sequence stops; start earlier or use a relay/hub for the long leg; split the load or add vehicle capacity; shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000297,Rural,Clear,57.85,12.06,3,1.3,0,172.4,0.0145,Low Risk,0,Standard scheduling
+SHP000298,Rural,Storm,104.4,6.25,5,2.3,0,279.1,0.0324,Low Risk,0,Standard scheduling
+SHP000299,Suburban,Clear,48.24,5.66,4,4.4,1,183.6,0.085,Low Risk,0,Standard scheduling
+SHP000300,Suburban,Fog,32.37,15.89,3,5.3,1,166.2,0.0982,Low Risk,0,Standard scheduling
+SHP000301,Suburban,Clear,47.48,6.01,2,4.2,0,164.1,0.0736,Low Risk,1,Standard scheduling
+SHP000302,Urban,Clear,13.72,6.24,1,4.0,0,105.1,0.1563,Low Risk,0,Standard scheduling
+SHP000303,Suburban,Clear,58.77,5.03,7,0.1,0,195.8,0.0162,Low Risk,0,Standard scheduling
+SHP000304,Suburban,Clear,33.05,13.24,4,2.3,0,143.0,0.0302,Low Risk,0,Standard scheduling
+SHP000305,Rural,Clear,124.41,15.04,5,4.1,1,324.5,0.0238,Low Risk,0,Standard scheduling
+SHP000306,Suburban,Clear,42.13,8.0,3,5.5,1,178.0,0.2009,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000307,Urban,Clear,13.67,15.09,3,7.2,1,147.0,0.3985,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000308,Suburban,Clear,55.93,10.84,4,4.2,0,194.4,0.0467,Low Risk,0,Standard scheduling
+SHP000309,Urban,Rain,12.05,4.87,1,8.0,1,131.4,0.6096,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000310,Urban,Rain,9.81,17.87,1,5.1,1,124.8,0.562,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000311,Suburban,Fog,22.43,5.0,1,4.2,1,120.9,0.0819,Low Risk,0,Standard scheduling
+SHP000312,Urban,Fog,7.75,8.31,1,4.1,0,101.5,0.1195,Low Risk,0,Standard scheduling
+SHP000313,Urban,Clear,14.13,8.01,1,5.3,1,127.1,0.4626,High Risk,0,shift departure away from peak traffic
+SHP000314,Urban,Clear,10.63,7.28,2,4.4,0,111.8,0.194,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000315,Urban,Clear,24.31,2.95,1,8.8,1,151.3,0.406,High Risk,1,shift departure away from peak traffic
+SHP000316,Urban,Storm,5.98,23.29,2,2.8,0,118.8,0.3912,High Risk,1,split the load or add vehicle capacity; plan for storm (buffer time or alternate route)
+SHP000317,Urban,Rain,9.35,3.16,3,3.3,0,106.6,0.1181,Low Risk,0,Standard scheduling
+SHP000318,Suburban,Clear,54.33,18.45,6,5.4,1,222.0,0.0729,Low Risk,0,Standard scheduling
+SHP000319,Urban,Clear,8.76,5.55,3,4.8,0,112.3,0.1519,Low Risk,0,Standard scheduling
+SHP000320,Rural,Clear,36.88,6.56,3,0.8,0,129.1,0.0203,Low Risk,0,Standard scheduling
+SHP000321,Rural,Rain,132.03,17.51,7,0.4,0,334.7,0.0049,Low Risk,0,Standard scheduling
+SHP000322,Suburban,Clear,14.88,11.45,1,1.6,0,97.2,0.136,Low Risk,0,Standard scheduling
+SHP000323,Urban,Clear,14.5,4.1,3,5.8,0,124.6,0.1376,Low Risk,1,Standard scheduling
+SHP000324,Suburban,Clear,42.42,4.05,2,0.8,0,140.3,0.0274,Low Risk,0,Standard scheduling
+SHP000325,Rural,Clear,133.29,10.58,9,2.5,0,348.5,0.0032,Low Risk,0,Standard scheduling
+SHP000326,Suburban,Rain,49.14,4.96,4,5.1,0,184.4,0.0526,Low Risk,0,Standard scheduling
+SHP000327,Rural,Fog,71.07,11.73,4,2.3,0,208.9,0.0071,Low Risk,0,Standard scheduling
+SHP000328,Suburban,Fog,40.73,12.36,4,5.8,1,181.4,0.0591,Low Risk,1,Standard scheduling
+SHP000329,Suburban,Rain,34.78,5.87,6,4.1,0,166.1,0.0588,Low Risk,0,Standard scheduling
+SHP000330,Urban,Clear,13.48,6.75,1,8.0,1,132.2,0.504,High Risk,1,shift departure away from peak traffic
+SHP000331,Suburban,Fog,40.87,10.77,2,4.2,1,167.9,0.1001,Low Risk,0,Standard scheduling
+SHP000332,Urban,Clear,16.81,5.74,1,3.8,0,113.7,0.1874,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000333,Suburban,Clear,17.58,9.39,2,4.6,1,120.6,0.1881,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000334,Rural,Rain,109.08,26.98,5,7.4,1,323.1,0.0296,Low Risk,0,Standard scheduling
+SHP000335,Urban,Clear,23.85,11.03,1,6.2,1,148.8,0.3977,High Risk,1,shift departure away from peak traffic
+SHP000336,Suburban,Fog,20.78,7.33,3,5.0,1,137.6,0.13,Low Risk,0,Standard scheduling
+SHP000337,Urban,Storm,8.56,24.55,2,4.9,0,132.3,0.4077,High Risk,1,split the load or add vehicle capacity; plan for storm (buffer time or alternate route)
+SHP000338,Suburban,Clear,23.49,13.74,1,3.6,0,120.0,0.1072,Low Risk,0,Standard scheduling
+SHP000339,Urban,Clear,17.93,5.02,3,6.5,1,140.4,0.2806,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000340,Rural,Clear,78.31,5.54,6,2.2,0,226.3,0.007,Low Risk,0,Standard scheduling
+SHP000341,Urban,Storm,2.58,3.36,1,2.8,0,92.2,0.3722,High Risk,0,plan for storm (buffer time or alternate route)
+SHP000342,Rural,Fog,48.5,10.66,3,5.7,1,181.2,0.0429,Low Risk,0,Standard scheduling
+SHP000343,Rural,Rain,93.44,2.68,2,5.6,1,252.0,0.0556,Low Risk,0,Standard scheduling
+SHP000344,Suburban,Fog,39.89,24.53,3,2.8,0,165.6,0.0256,Low Risk,0,Standard scheduling
+SHP000345,Suburban,Clear,32.1,7.8,2,5.5,1,152.7,0.2201,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000346,Suburban,Clear,22.22,14.18,2,4.5,1,137.6,0.2694,Medium Risk,1,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000347,Rural,Clear,40.36,7.43,4,3.7,0,145.1,0.0175,Low Risk,0,Standard scheduling
+SHP000348,Urban,Clear,8.03,10.56,1,4.7,0,104.1,0.2253,Medium Risk,1,Monitor; assign an experienced driver and monitor progress
+SHP000349,Suburban,Clear,54.14,8.37,8,2.9,0,204.2,0.0131,Low Risk,0,Standard scheduling
+SHP000350,Urban,Clear,12.67,9.25,1,7.0,1,129.3,0.4642,High Risk,0,shift departure away from peak traffic
+SHP000351,Suburban,Storm,28.7,16.51,3,3.1,0,151.0,0.1958,Medium Risk,0,Monitor; split the load or add vehicle capacity; plan for storm (buffer time or alternate route)
+SHP000352,Urban,Clear,2.71,20.72,2,5.5,1,120.8,0.4403,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000353,Suburban,Rain,32.3,19.88,2,3.3,1,161.6,0.3896,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000354,Suburban,Clear,30.49,38.11,1,4.3,0,153.1,0.1291,Low Risk,0,Standard scheduling
+SHP000355,Suburban,Clear,19.1,6.08,1,1.9,0,96.9,0.0799,Low Risk,0,Standard scheduling
+SHP000356,Suburban,Clear,46.58,11.11,1,2.0,0,151.1,0.0518,Low Risk,0,Standard scheduling
+SHP000357,Suburban,Clear,32.42,6.15,4,1.8,0,143.4,0.0807,Low Risk,0,Standard scheduling
+SHP000358,Suburban,Clear,10.81,16.15,3,4.6,1,123.3,0.3086,Medium Risk,1,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000359,Suburban,Clear,58.2,5.16,4,4.1,0,193.5,0.0405,Low Risk,0,Standard scheduling
+SHP000360,Suburban,Rain,50.79,16.66,6,7.2,1,223.8,0.1293,Low Risk,0,Standard scheduling
+SHP000361,Rural,Fog,135.42,10.04,7,2.4,0,341.6,0.0015,Low Risk,0,Standard scheduling
+SHP000362,Urban,Rain,16.21,8.62,1,6.5,1,133.0,0.4009,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000363,Urban,Clear,17.6,9.15,2,4.7,0,126.4,0.204,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000364,Urban,Fog,19.17,4.67,2,4.4,0,125.5,0.0772,Low Risk,0,Standard scheduling
+SHP000365,Suburban,Clear,46.18,4.88,5,6.2,1,189.3,0.0756,Low Risk,0,Standard scheduling
+SHP000366,Urban,Clear,13.88,10.14,1,6.5,1,131.2,0.5211,High Risk,1,shift departure away from peak traffic
+SHP000367,Suburban,Rain,53.45,10.1,6,6.7,1,224.2,0.1376,Low Risk,0,Standard scheduling
+SHP000368,Suburban,Clear,55.34,6.3,2,5.9,1,195.0,0.1622,Low Risk,0,Standard scheduling
+SHP000369,Urban,Clear,15.89,7.76,2,4.5,0,121.1,0.2082,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000370,Rural,Clear,140.91,11.6,10,4.4,0,372.4,0.0023,Low Risk,0,Standard scheduling
+SHP000371,Suburban,Storm,26.87,5.72,1,2.1,0,122.9,0.1635,Low Risk,0,Standard scheduling
+SHP000372,Urban,Clear,11.11,3.15,2,6.9,1,128.0,0.465,High Risk,0,shift departure away from peak traffic
+SHP000373,Urban,Clear,2.95,18.92,1,4.7,0,96.6,0.1608,Low Risk,0,Standard scheduling
+SHP000374,Urban,Clear,4.3,10.52,1,8.2,1,119.2,0.4998,High Risk,0,shift departure away from peak traffic
+SHP000375,Urban,Clear,17.06,6.92,2,5.7,0,125.4,0.1709,Medium Risk,1,Monitor; assign an experienced driver and monitor progress
+SHP000376,Urban,Rain,24.9,6.14,3,3.1,1,155.2,0.5014,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000377,Rural,Clear,128.59,5.69,11,3.4,0,347.9,0.0007,Low Risk,0,Standard scheduling
+SHP000378,Urban,Rain,2.36,16.12,1,4.7,0,102.1,0.336,High Risk,1,split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000379,Urban,Clear,14.82,4.25,1,4.5,0,113.7,0.1993,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000380,Suburban,Rain,40.55,11.09,1,6.1,1,170.0,0.2763,Medium Risk,1,Monitor; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000381,Suburban,Rain,40.44,11.09,6,3.3,0,177.9,0.0561,Low Risk,0,Standard scheduling
+SHP000382,Rural,Fog,97.5,,5,3.7,0,262.2,0.0022,Low Risk,0,Standard scheduling
+SHP000383,Suburban,Rain,23.36,7.29,5,2.7,0,137.5,0.0842,Low Risk,1,Standard scheduling
+SHP000384,Suburban,Clear,21.1,18.07,3,3.3,0,122.3,0.0436,Low Risk,0,Standard scheduling
+SHP000385,Urban,Clear,19.27,13.58,5,6.6,1,160.8,0.2042,Medium Risk,0,Monitor; consolidate or re-sequence stops; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000386,Rural,Clear,96.91,7.15,1,3.5,0,240.3,0.02,Low Risk,0,Standard scheduling
+SHP000387,Suburban,Clear,15.7,5.99,1,6.0,1,117.9,0.3346,High Risk,1,shift departure away from peak traffic
+SHP000388,Rural,Clear,148.15,8.38,7,4.2,0,366.6,0.0023,Low Risk,0,Standard scheduling
+SHP000389,Urban,Fog,21.02,7.02,1,5.5,0,127.6,0.0878,Low Risk,0,Standard scheduling
+SHP000390,Rural,Clear,59.75,5.46,1,1.7,0,158.2,0.0248,Low Risk,0,Standard scheduling
+SHP000391,Suburban,Clear,42.97,9.37,4,6.5,1,187.3,0.169,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic
+SHP000392,Urban,Clear,14.54,7.79,2,7.2,1,139.7,0.4487,High Risk,0,shift departure away from peak traffic
+SHP000393,Suburban,Clear,49.05,20.35,5,6.2,1,203.7,0.0566,Low Risk,0,Standard scheduling
+SHP000394,Suburban,Rain,48.05,7.02,1,6.6,1,184.8,0.2439,Medium Risk,0,Monitor; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000395,Urban,Clear,16.26,5.96,3,2.7,0,116.8,0.0959,Low Risk,0,Standard scheduling
+SHP000396,Suburban,Clear,25.81,9.05,3,5.3,0,135.5,0.0772,Low Risk,0,Standard scheduling
+SHP000397,Rural,Rain,39.11,10.34,4,0.0,0,141.5,0.0229,Low Risk,0,Standard scheduling
+SHP000398,Urban,Rain,18.02,10.76,1,6.4,1,138.8,0.4705,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000399,Suburban,Rain,20.26,10.71,1,4.8,1,131.8,0.4297,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000400,Urban,Clear,21.76,9.21,5,5.2,0,146.8,0.0599,Low Risk,0,Standard scheduling
+SHP000401,Urban,Clear,4.81,8.86,1,4.8,0,98.9,0.2487,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000402,Rural,Rain,97.43,12.39,3,4.7,1,274.1,0.1135,Low Risk,0,Standard scheduling
+SHP000403,Suburban,Clear,32.68,5.2,3,1.5,0,129.8,0.0328,Low Risk,0,Standard scheduling
+SHP000404,Urban,Rain,23.3,5.98,3,3.8,0,142.1,0.1994,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000405,Rural,Clear,69.45,3.68,9,5.2,1,245.6,0.0302,Low Risk,0,Standard scheduling
+SHP000406,Rural,Clear,68.68,5.24,10,1.5,0,223.2,0.0089,Low Risk,0,Standard scheduling
+SHP000407,Urban,Clear,2.6,15.29,1,6.2,1,114.2,0.5532,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000408,Rural,Rain,30.85,12.12,5,3.3,0,147.6,0.0588,Low Risk,0,Standard scheduling
+SHP000409,Urban,Rain,21.23,21.79,3,7.4,1,172.7,0.4108,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000410,Rural,Rain,101.55,19.07,5,2.0,0,275.6,0.0243,Low Risk,0,Standard scheduling
+SHP000411,Suburban,Clear,37.34,12.17,1,1.3,0,137.7,0.0905,Low Risk,1,Standard scheduling
+SHP000412,Suburban,Clear,55.95,9.77,4,5.8,1,209.6,0.0916,Low Risk,0,Standard scheduling
+SHP000413,Urban,Clear,3.77,9.14,3,7.5,1,125.9,0.483,High Risk,0,shift departure away from peak traffic
+SHP000414,Rural,Rain,61.68,2.59,1,3.7,0,176.7,0.0541,Low Risk,0,Standard scheduling
+SHP000415,Urban,Rain,6.48,8.61,3,7.6,1,134.2,0.5052,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000416,Urban,Rain,2.09,6.56,1,8.6,1,115.9,0.6654,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000417,Urban,Rain,12.24,5.37,3,8.0,1,145.6,0.4471,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000418,Suburban,Clear,53.74,11.16,1,8.2,1,197.6,0.1348,Low Risk,0,Standard scheduling
+SHP000419,Urban,Clear,9.69,8.06,1,8.9,1,123.5,0.3345,High Risk,0,shift departure away from peak traffic
+SHP000420,Rural,Clear,52.54,9.44,4,3.7,1,189.7,0.077,Low Risk,0,Standard scheduling
+SHP000421,Suburban,Clear,55.8,4.95,4,3.3,1,200.4,0.139,Low Risk,0,Standard scheduling
+SHP000422,Urban,Clear,5.82,13.89,1,4.5,0,102.7,0.2101,Medium Risk,1,Monitor; split the load or add vehicle capacity
+SHP000423,Urban,Clear,12.38,7.0,3,3.8,0,111.8,0.109,Low Risk,0,Standard scheduling
+SHP000424,Urban,Clear,11.25,10.85,2,6.9,1,133.1,0.4503,High Risk,0,shift departure away from peak traffic
+SHP000425,Suburban,Rain,52.51,7.32,5,3.7,0,194.1,0.0478,Low Risk,0,Standard scheduling
+SHP000426,Rural,Clear,34.85,2.36,3,5.2,1,150.0,0.1333,Low Risk,0,Standard scheduling
+SHP000427,Urban,Clear,19.66,11.4,6,6.3,1,170.2,0.2961,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic
+SHP000428,Rural,Clear,73.72,8.35,5,2.5,0,217.3,0.0152,Low Risk,0,Standard scheduling
+SHP000429,Urban,Clear,22.54,3.54,2,5.6,1,139.9,0.2707,Medium Risk,1,Monitor; shift departure away from peak traffic
+SHP000430,Rural,Fog,135.48,4.62,6,2.6,0,326.2,0.0011,Low Risk,0,Standard scheduling
+SHP000431,Rural,Clear,70.4,14.1,5,2.5,0,215.4,0.0116,Low Risk,0,Standard scheduling
+SHP000432,Suburban,Clear,58.23,3.64,5,1.5,0,187.8,0.0221,Low Risk,0,Standard scheduling
+SHP000433,Suburban,Clear,33.27,6.9,1,4.9,1,142.4,0.1348,Low Risk,0,Standard scheduling
+SHP000434,Rural,Clear,111.49,22.81,5,4.1,1,307.2,0.0141,Low Risk,0,Standard scheduling
+SHP000435,Urban,Clear,17.01,11.56,1,5.6,0,123.3,0.1935,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000436,Urban,Clear,4.86,13.09,2,3.6,0,101.9,0.2168,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP000437,Urban,Rain,8.79,7.69,1,3.4,0,104.7,0.3161,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000438,Suburban,Rain,12.37,3.38,1,3.3,0,94.6,0.1923,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000439,Suburban,Clear,14.18,9.93,1,5.9,1,117.3,0.2908,Medium Risk,1,Monitor; shift departure away from peak traffic
+SHP000440,Suburban,Clear,29.51,4.8,3,0.9,0,122.8,0.0417,Low Risk,0,Standard scheduling
+SHP000441,Rural,Rain,120.79,4.55,8,4.3,0,325.6,0.0081,Low Risk,0,Standard scheduling
+SHP000442,Urban,Clear,23.01,9.33,5,6.4,0,157.7,0.1133,Low Risk,0,Standard scheduling
+SHP000443,Suburban,Clear,22.88,4.99,5,4.9,1,150.6,0.1548,Low Risk,1,Standard scheduling
+SHP000444,Urban,Rain,4.04,8.76,1,6.0,0,101.9,0.2968,Medium Risk,0,Monitor; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000445,Urban,Rain,11.36,6.09,1,2.1,0,104.8,0.3493,High Risk,0,plan for rain (buffer time or alternate route)
+SHP000446,Suburban,Rain,18.5,8.6,2,4.1,0,118.5,0.1058,Low Risk,0,Standard scheduling
+SHP000447,Rural,Clear,69.37,6.66,4,2.1,0,201.0,0.0192,Low Risk,0,Standard scheduling
+SHP000448,Suburban,Clear,57.66,8.73,4,6.5,1,214.0,0.0745,Low Risk,0,Standard scheduling
+SHP000449,Urban,Clear,23.68,,1,2.3,0,119.5,0.1027,Low Risk,0,Standard scheduling
+SHP000450,Suburban,Fog,19.77,13.24,1,2.9,0,111.6,0.0471,Low Risk,0,Standard scheduling
+SHP000451,Urban,Clear,23.87,8.22,3,3.7,0,139.5,0.1562,Low Risk,0,Standard scheduling
+SHP000452,Rural,Clear,128.6,16.71,11,2.8,0,353.6,0.0047,Low Risk,0,Standard scheduling
+SHP000453,Suburban,Clear,57.97,10.94,3,7.3,1,212.7,0.1611,Low Risk,0,Standard scheduling
+SHP000454,Urban,Clear,11.46,16.11,2,5.7,1,128.5,0.3114,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000455,Urban,Clear,17.35,3.86,2,6.6,0,127.2,0.1307,Low Risk,0,Standard scheduling
+SHP000456,Urban,Clear,12.51,5.02,1,4.1,0,108.7,0.2078,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000457,Rural,Rain,113.03,9.87,8,5.8,1,325.8,0.0142,Low Risk,0,Standard scheduling
+SHP000458,Suburban,Rain,48.04,8.11,3,0.2,0,160.8,0.0486,Low Risk,0,Standard scheduling
+SHP000459,Suburban,Clear,42.05,8.74,5,5.2,1,188.1,0.1456,Low Risk,0,Standard scheduling
+SHP000460,Suburban,Fog,43.8,11.88,3,2.5,0,162.9,0.0214,Low Risk,0,Standard scheduling
+SHP000461,Suburban,Clear,26.57,9.92,3,7.0,1,154.6,0.1774,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000462,Urban,Rain,19.33,13.91,3,3.5,0,133.2,0.11,Low Risk,0,Standard scheduling
+SHP000463,Rural,Clear,97.11,13.71,5,0.0,0,252.6,0.0059,Low Risk,0,Standard scheduling
+SHP000464,Urban,Rain,2.73,5.15,1,3.2,0,92.4,0.3231,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000465,Suburban,Fog,42.32,2.4,2,3.3,1,157.7,0.0605,Low Risk,0,Standard scheduling
+SHP000466,Suburban,Clear,19.33,4.97,1,3.9,0,106.5,0.1196,Low Risk,0,Standard scheduling
+SHP000467,Suburban,Clear,56.89,4.8,3,5.1,1,195.9,0.1032,Low Risk,0,Standard scheduling
+SHP000468,Rural,Rain,30.12,9.1,5,2.7,0,141.4,0.0401,Low Risk,0,Standard scheduling
+SHP000469,Urban,Clear,5.32,9.03,1,6.5,1,114.8,0.5532,High Risk,1,shift departure away from peak traffic
+SHP000470,Suburban,Clear,25.09,7.85,3,3.7,0,129.4,0.0782,Low Risk,0,Standard scheduling
+SHP000471,Urban,Clear,16.13,11.16,1,3.4,0,116.9,0.1893,Medium Risk,1,Monitor; assign an experienced driver and monitor progress
+SHP000472,Suburban,Fog,22.76,28.22,1,6.0,1,145.1,0.1977,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic; plan for fog (buffer time or alternate route)
+SHP000473,Urban,Rain,7.35,7.76,2,6.2,1,122.1,0.4064,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000474,Urban,Clear,17.32,10.08,1,4.2,0,120.2,0.2379,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000475,Urban,Clear,10.08,8.74,1,4.9,0,108.7,0.2189,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000476,Urban,Clear,22.39,6.34,1,4.6,0,127.2,0.1725,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000477,Urban,Rain,20.84,11.94,1,3.8,0,125.6,0.1807,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000478,Suburban,Clear,45.56,7.55,3,1.7,0,161.6,0.042,Low Risk,0,Standard scheduling
+SHP000479,Suburban,Rain,42.82,5.63,3,6.1,1,181.2,0.2026,Medium Risk,1,Monitor; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000480,Urban,Clear,13.34,5.86,2,8.0,1,136.6,0.4816,High Risk,0,shift departure away from peak traffic
+SHP000481,Urban,Clear,19.78,14.18,1,7.3,1,147.1,0.4999,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000482,Urban,Storm,8.24,11.78,1,7.6,1,137.6,0.721,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000483,Suburban,Rain,32.56,6.73,4,5.4,1,169.4,0.2628,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000484,Urban,Clear,13.37,11.06,1,6.7,1,126.1,0.3844,High Risk,0,shift departure away from peak traffic
+SHP000485,Urban,Clear,6.54,8.8,1,3.4,0,93.4,0.155,Low Risk,0,Standard scheduling
+SHP000486,Urban,Fog,21.8,10.18,1,3.4,0,126.3,0.0811,Low Risk,0,Standard scheduling
+SHP000487,Suburban,Clear,41.62,6.25,5,5.1,1,179.4,0.0824,Low Risk,0,Standard scheduling
+SHP000488,Urban,Clear,20.93,4.88,2,5.4,1,143.7,0.4552,High Risk,0,shift departure away from peak traffic
+SHP000489,Suburban,Fog,17.97,7.53,4,3.3,0,121.1,0.0432,Low Risk,0,Standard scheduling
+SHP000490,Suburban,Fog,43.67,5.34,5,2.6,0,170.8,0.0141,Low Risk,0,Standard scheduling
+SHP000491,Suburban,Clear,23.53,5.13,3,5.1,1,140.0,0.227,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000492,Suburban,Clear,23.64,3.98,3,2.0,0,113.4,0.035,Low Risk,0,Standard scheduling
+SHP000493,Suburban,Rain,18.11,2.41,1,2.3,0,102.6,0.1716,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000494,Urban,Clear,22.75,6.79,1,3.8,0,119.5,0.0991,Low Risk,0,Standard scheduling
+SHP000495,Suburban,Clear,26.62,15.58,3,1.9,0,127.4,0.0413,Low Risk,0,Standard scheduling
+SHP000496,Suburban,Clear,26.56,13.57,2,2.4,0,126.5,0.0833,Low Risk,0,Standard scheduling
+SHP000497,Urban,Rain,22.18,19.69,1,5.8,0,143.0,0.2162,Medium Risk,1,Monitor; split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000498,Suburban,Rain,32.71,5.01,2,4.5,1,147.9,0.1732,Medium Risk,0,Monitor; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000499,Urban,Clear,24.07,12.35,3,6.4,1,156.8,0.2548,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000500,Suburban,Clear,19.52,8.2,2,3.2,0,106.6,0.0459,Low Risk,0,Standard scheduling
+SHP000501,Suburban,Fog,19.65,5.86,3,3.2,0,112.6,0.0111,Low Risk,0,Standard scheduling
+SHP000502,Rural,Clear,34.21,14.65,1,3.6,0,128.7,0.0784,Low Risk,0,Standard scheduling
+SHP000503,Rural,Clear,148.9,8.24,7,5.2,1,382.3,0.0032,Low Risk,0,Standard scheduling
+SHP000504,Suburban,Clear,37.09,3.15,4,1.6,0,148.8,0.0461,Low Risk,0,Standard scheduling
+SHP000505,Suburban,Rain,16.44,13.5,1,3.2,0,110.4,0.1331,Low Risk,0,Standard scheduling
+SHP000506,Suburban,Rain,44.44,10.66,1,4.1,0,159.7,0.0995,Low Risk,0,Standard scheduling
+SHP000507,Urban,Rain,7.25,9.37,1,3.7,0,97.9,0.1765,Medium Risk,1,Monitor; plan for rain (buffer time or alternate route)
+SHP000508,Rural,Rain,123.87,4.48,8,0.9,1,327.9,0.011,Low Risk,1,Standard scheduling
+SHP000509,Suburban,Clear,57.2,9.96,11,2.7,0,223.0,0.0057,Low Risk,0,Standard scheduling
+SHP000510,Urban,Clear,23.43,18.26,1,5.4,0,139.7,0.1733,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP000511,Urban,Clear,15.14,10.51,1,4.2,0,116.6,0.1931,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000512,Rural,Clear,142.51,3.67,8,4.0,0,356.8,0.0025,Low Risk,0,Standard scheduling
+SHP000513,Urban,Rain,11.72,10.93,5,6.4,1,148.9,0.2422,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000514,Urban,Clear,14.89,10.57,2,3.8,0,120.5,0.2061,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000515,Urban,Rain,9.88,12.88,1,8.3,1,134.3,0.5725,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000516,Urban,Clear,8.64,10.41,1,3.2,0,102.6,0.251,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000517,Urban,Clear,7.55,5.14,1,4.4,0,98.6,0.2004,Medium Risk,1,Monitor; assign an experienced driver and monitor progress
+SHP000518,Suburban,Clear,31.34,9.1,3,5.3,1,157.9,0.1906,Medium Risk,1,Monitor; shift departure away from peak traffic
+SHP000519,Urban,Storm,3.9,7.6,1,6.2,1,121.7,0.7493,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000520,Rural,Rain,138.28,9.69,7,3.3,0,351.8,0.0051,Low Risk,0,Standard scheduling
+SHP000521,Rural,Clear,32.45,14.93,3,6.8,1,159.5,0.1165,Low Risk,0,Standard scheduling
+SHP000522,Urban,Clear,13.42,6.08,1,5.7,0,113.0,0.2647,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000523,Urban,Clear,22.42,21.28,4,4.0,0,145.8,0.0751,Low Risk,0,Standard scheduling
+SHP000524,Suburban,Rain,55.06,10.89,10,3.8,1,238.7,0.0526,Low Risk,0,Standard scheduling
+SHP000525,Urban,Clear,16.49,13.54,3,5.7,1,148.4,0.4635,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000526,Urban,Clear,13.98,12.59,1,3.5,0,107.5,0.1322,Low Risk,0,Standard scheduling
+SHP000527,Rural,Clear,125.02,10.66,7,3.0,0,321.4,0.0057,Low Risk,0,Standard scheduling
+SHP000528,Rural,Clear,84.14,11.72,5,2.5,0,235.9,0.015,Low Risk,0,Standard scheduling
+SHP000529,Suburban,Clear,14.92,1.41,3,3.7,0,100.7,0.0587,Low Risk,0,Standard scheduling
+SHP000530,Urban,Rain,11.86,12.58,1,4.6,0,115.9,0.3432,High Risk,0,split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000531,Suburban,Fog,12.15,5.36,1,3.5,0,93.9,0.0477,Low Risk,0,Standard scheduling
+SHP000532,Suburban,Clear,46.07,8.51,4,6.5,1,192.6,0.1514,Low Risk,0,Standard scheduling
+SHP000533,Urban,Clear,12.68,10.62,1,5.9,1,123.1,0.364,High Risk,1,shift departure away from peak traffic
+SHP000534,Suburban,Clear,48.05,15.29,2,4.4,0,167.7,0.0316,Low Risk,0,Standard scheduling
+SHP000535,Urban,Clear,6.81,5.36,1,3.6,0,96.2,0.3037,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000536,Urban,Clear,20.93,6.88,3,3.9,0,133.8,0.1433,Low Risk,1,Standard scheduling
+SHP000537,Suburban,Clear,52.15,7.39,4,2.1,0,178.4,0.0311,Low Risk,1,Standard scheduling
+SHP000538,Urban,Clear,6.56,9.75,1,7.4,1,114.4,0.3117,Medium Risk,1,Monitor; shift departure away from peak traffic
+SHP000539,Urban,Clear,18.48,7.64,3,7.8,1,152.3,0.4428,High Risk,1,shift departure away from peak traffic
+SHP000540,Rural,Clear,124.75,11.74,9,2.5,0,333.3,0.0035,Low Risk,0,Standard scheduling
+SHP000541,Rural,Rain,30.81,3.21,3,4.6,1,146.6,0.222,Medium Risk,0,Monitor; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000542,Suburban,Fog,12.84,8.15,1,6.9,1,118.5,0.1171,Low Risk,0,Standard scheduling
+SHP000543,Rural,Clear,64.58,19.21,8,5.9,1,244.5,0.0562,Low Risk,0,Standard scheduling
+SHP000544,Rural,Rain,120.16,7.65,5,4.4,0,307.7,0.0094,Low Risk,0,Standard scheduling
+SHP000545,Urban,Clear,19.48,10.92,1,6.9,1,143.8,0.4293,High Risk,0,shift departure away from peak traffic
+SHP000546,Urban,Rain,15.22,14.06,2,6.3,1,139.4,0.3588,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000547,Urban,Storm,21.85,10.73,2,3.6,0,139.9,0.2791,Medium Risk,0,Monitor; plan for storm (buffer time or alternate route)
+SHP000548,Urban,Clear,8.69,22.29,2,6.4,1,136.0,0.4722,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000549,Suburban,Clear,48.85,9.22,5,4.2,1,192.5,0.0805,Low Risk,0,Standard scheduling
+SHP000550,Urban,Rain,22.28,12.05,2,3.3,0,136.9,0.2543,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000551,Suburban,Fog,28.83,9.97,1,2.3,0,117.6,0.0194,Low Risk,0,Standard scheduling
+SHP000552,Urban,Clear,18.78,17.19,4,4.1,0,136.4,0.0778,Low Risk,0,Standard scheduling
+SHP000553,Urban,Clear,20.37,7.06,4,8.0,1,161.2,0.4059,High Risk,0,consolidate or re-sequence stops; shift departure away from peak traffic
+SHP000554,Rural,Storm,125.16,23.25,8,3.7,0,350.4,0.0132,Low Risk,0,Standard scheduling
+SHP000555,Urban,Clear,17.29,6.16,1,5.7,1,127.3,0.3197,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000556,Urban,Storm,21.47,20.19,3,8.6,1,180.9,0.6128,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000557,Urban,Clear,24.84,5.02,4,7.9,1,168.6,0.3154,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic
+SHP000558,Suburban,Rain,25.17,12.26,4,6.9,1,162.9,0.2308,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000559,Suburban,Clear,18.65,8.8,1,7.0,1,127.4,0.3154,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000560,Suburban,Clear,59.8,13.9,2,2.9,0,189.4,0.0429,Low Risk,0,Standard scheduling
+SHP000561,Urban,Fog,11.66,11.06,1,4.9,0,110.3,0.0786,Low Risk,0,Standard scheduling
+SHP000562,Urban,Clear,20.72,13.51,2,5.3,0,135.3,0.1724,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP000563,Rural,Fog,104.37,4.93,7,1.9,0,279.4,0.0014,Low Risk,0,Standard scheduling
+SHP000564,Suburban,Clear,13.18,3.52,3,3.2,1,109.6,0.144,Low Risk,0,Standard scheduling
+SHP000565,Suburban,Rain,51.35,4.51,4,4.2,1,197.1,0.2032,Medium Risk,1,Monitor; consolidate or re-sequence stops; start earlier or use a relay/hub for the long leg; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000566,Suburban,Clear,41.97,4.45,2,2.9,0,151.2,0.0817,Low Risk,0,Standard scheduling
+SHP000567,Suburban,Storm,46.75,4.9,3,1.5,0,167.9,0.1009,Low Risk,0,Standard scheduling
+SHP000568,Urban,Clear,19.13,6.39,3,5.6,1,146.7,0.3793,High Risk,1,shift departure away from peak traffic
+SHP000569,Urban,Rain,12.42,6.35,3,3.4,0,115.9,0.1374,Low Risk,0,Standard scheduling
+SHP000570,Suburban,Rain,45.59,8.91,3,2.9,0,169.4,0.0893,Low Risk,0,Standard scheduling
+SHP000571,Urban,Rain,23.32,5.57,2,5.7,0,140.1,0.1897,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000572,Rural,Clear,66.15,5.81,2,6.3,1,201.9,0.0581,Low Risk,0,Standard scheduling
+SHP000573,Suburban,Fog,52.92,7.9,4,3.5,0,186.3,0.0137,Low Risk,0,Standard scheduling
+SHP000574,Suburban,Fog,19.19,14.91,2,2.3,0,115.8,0.0369,Low Risk,0,Standard scheduling
+SHP000575,Rural,Fog,67.24,7.0,4,3.6,0,200.6,0.0075,Low Risk,0,Standard scheduling
+SHP000576,Suburban,Clear,10.04,8.6,4,1.8,0,97.4,0.0481,Low Risk,0,Standard scheduling
+SHP000577,Rural,Rain,146.01,9.35,11,5.3,1,406.8,0.0115,Low Risk,0,Standard scheduling
+SHP000578,Suburban,Clear,39.93,5.21,4,4.6,1,174.5,0.2102,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic
+SHP000579,Rural,Clear,82.71,7.37,4,2.5,0,225.8,0.0227,Low Risk,0,Standard scheduling
+SHP000580,Urban,Rain,11.07,6.06,3,4.3,0,120.6,0.2182,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000581,Suburban,Clear,27.69,14.17,3,3.8,0,139.6,0.0775,Low Risk,0,Standard scheduling
+SHP000582,Suburban,Clear,16.19,13.56,1,3.5,0,105.6,0.1153,Low Risk,0,Standard scheduling
+SHP000583,Urban,Clear,15.01,5.73,2,6.3,0,122.7,0.1711,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000584,Urban,Clear,4.44,8.51,1,7.7,1,116.1,0.5417,High Risk,0,shift departure away from peak traffic
+SHP000585,Rural,Clear,83.66,12.06,8,2.2,0,244.9,0.002,Low Risk,0,Standard scheduling
+SHP000586,Suburban,Clear,19.31,10.43,1,2.7,0,106.2,0.1297,Low Risk,0,Standard scheduling
+SHP000587,Urban,Clear,7.19,11.02,1,6.0,1,119.3,0.5429,High Risk,0,shift departure away from peak traffic
+SHP000588,Urban,Clear,21.34,5.22,4,6.4,1,157.9,0.298,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic
+SHP000589,Urban,Clear,11.12,19.8,1,3.8,0,114.4,0.2402,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP000590,Urban,Rain,11.06,6.32,1,4.4,1,122.5,0.6198,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000591,Rural,Clear,96.28,6.22,9,2.0,0,275.2,0.0055,Low Risk,0,Standard scheduling
+SHP000592,Urban,Rain,7.66,4.22,1,6.1,0,107.8,0.2432,Medium Risk,0,Monitor; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000593,Urban,Clear,13.31,8.08,2,7.4,1,138.0,0.4755,High Risk,1,shift departure away from peak traffic
+SHP000594,Suburban,Clear,26.59,15.74,2,1.4,0,120.0,0.0494,Low Risk,0,Standard scheduling
+SHP000595,Urban,Rain,20.53,10.37,3,4.9,0,141.9,0.2177,Medium Risk,1,Monitor; plan for rain (buffer time or alternate route)
+SHP000596,Urban,Storm,22.59,8.42,2,2.5,0,139.2,0.408,High Risk,1,plan for storm (buffer time or alternate route)
+SHP000597,Suburban,Rain,13.51,13.05,1,3.3,0,103.7,0.1648,Low Risk,1,Standard scheduling
+SHP000598,Suburban,Clear,12.85,15.54,1,4.3,0,102.7,0.1059,Low Risk,0,Standard scheduling
+SHP000599,Rural,Clear,79.14,13.55,7,1.7,0,234.9,0.0035,Low Risk,0,Standard scheduling
+SHP000600,Suburban,Rain,55.8,3.0,3,2.5,1,190.1,0.0915,Low Risk,1,Standard scheduling
+SHP000601,Suburban,Clear,25.61,13.11,2,1.4,0,118.0,0.0583,Low Risk,0,Standard scheduling
+SHP000602,Suburban,Clear,59.11,11.25,4,6.8,1,219.5,0.1327,Low Risk,0,Standard scheduling
+SHP000603,Rural,Fog,96.32,5.66,8,2.1,0,264.6,0.0018,Low Risk,0,Standard scheduling
+SHP000604,Suburban,Clear,58.22,11.28,3,4.1,1,205.7,0.123,Low Risk,0,Standard scheduling
+SHP000605,Rural,Clear,81.88,15.76,5,7.9,1,263.4,0.0407,Low Risk,0,Standard scheduling
+SHP000606,Suburban,Clear,17.13,6.47,3,4.2,1,126.4,0.2501,Medium Risk,1,Monitor; shift departure away from peak traffic
+SHP000607,Rural,Clear,129.21,14.05,9,5.3,1,362.6,0.0043,Low Risk,0,Standard scheduling
+SHP000608,Urban,Clear,3.61,10.49,3,6.0,1,123.8,0.5125,High Risk,1,shift departure away from peak traffic
+SHP000609,Suburban,Clear,45.75,1.68,6,4.5,1,191.9,0.107,Low Risk,0,Standard scheduling
+SHP000610,Urban,Clear,15.22,8.75,1,4.0,0,114.6,0.2154,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000611,Suburban,Clear,40.04,10.27,4,6.1,1,180.7,0.1414,Low Risk,1,Standard scheduling
+SHP000612,Suburban,Clear,44.53,7.53,5,6.8,1,195.1,0.1381,Low Risk,0,Standard scheduling
+SHP000613,Rural,Clear,139.09,10.7,5,2.6,0,337.8,0.0019,Low Risk,0,Standard scheduling
+SHP000614,Rural,Clear,141.85,8.26,13,4.5,1,400.2,0.0035,Low Risk,0,Standard scheduling
+SHP000615,Urban,Clear,12.75,25.78,2,3.8,0,121.3,0.1451,Low Risk,0,Standard scheduling
+SHP000616,Suburban,Rain,14.81,7.24,2,3.5,0,108.2,0.1735,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000617,Suburban,Clear,19.43,5.75,2,3.2,0,109.9,0.0871,Low Risk,0,Standard scheduling
+SHP000618,Urban,Rain,16.13,13.68,1,4.8,0,124.8,0.3175,Medium Risk,1,Monitor; split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000619,Urban,Rain,12.29,7.75,5,4.4,0,134.9,0.1825,Medium Risk,0,Monitor; consolidate or re-sequence stops; plan for rain (buffer time or alternate route)
+SHP000620,Urban,Storm,11.17,8.5,3,7.1,1,149.7,0.6945,High Risk,0,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000621,Suburban,Clear,13.83,8.11,2,2.8,0,100.8,0.102,Low Risk,0,Standard scheduling
+SHP000622,Suburban,Rain,40.21,13.29,4,4.1,0,170.5,0.0777,Low Risk,0,Standard scheduling
+SHP000623,Rural,Clear,97.72,4.88,6,7.7,1,289.3,0.0454,Low Risk,0,Standard scheduling
+SHP000624,Suburban,Clear,59.33,14.04,6,3.2,0,210.3,0.0361,Low Risk,0,Standard scheduling
+SHP000625,Rural,Rain,83.06,11.74,8,4.3,1,267.0,0.0152,Low Risk,0,Standard scheduling
+SHP000626,Urban,Rain,12.85,21.32,2,6.1,1,141.5,0.2844,Medium Risk,1,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000627,Suburban,Fog,43.6,9.85,1,2.3,0,148.5,0.0313,Low Risk,0,Standard scheduling
+SHP000628,Urban,Rain,15.39,5.07,1,5.3,0,120.8,0.2903,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000629,Suburban,Clear,45.54,9.91,4,2.2,0,163.6,0.0288,Low Risk,0,Standard scheduling
+SHP000630,Rural,Clear,114.63,10.57,10,1.4,0,309.0,0.0006,Low Risk,0,Standard scheduling
+SHP000631,Rural,Rain,130.6,16.48,9,3.9,0,354.8,0.0039,Low Risk,0,Standard scheduling
+SHP000632,Rural,Storm,97.56,5.07,3,5.5,1,280.5,0.2103,Medium Risk,0,Monitor; start earlier or use a relay/hub for the long leg; shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000633,Urban,Rain,13.52,3.68,2,3.5,0,117.1,0.2563,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000634,Urban,Clear,12.86,10.02,1,7.4,1,131.2,0.4665,High Risk,0,shift departure away from peak traffic
+SHP000635,Urban,Clear,20.81,21.81,1,7.2,1,153.0,0.3832,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000636,Urban,Clear,19.15,12.65,1,5.5,0,127.6,0.1796,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP000637,Suburban,Clear,59.23,13.04,1,3.8,0,185.1,0.047,Low Risk,0,Standard scheduling
+SHP000638,Suburban,Clear,43.9,4.16,4,2.9,0,164.5,0.0552,Low Risk,0,Standard scheduling
+SHP000639,Suburban,Clear,12.01,9.16,3,5.0,1,122.9,0.3019,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000640,Rural,Clear,114.0,16.64,10,5.5,1,340.8,0.0213,Low Risk,0,Standard scheduling
+SHP000641,Suburban,Clear,53.35,10.63,5,2.2,0,183.7,0.0204,Low Risk,0,Standard scheduling
+SHP000642,Rural,Clear,119.97,3.54,9,6.0,1,339.2,0.0125,Low Risk,0,Standard scheduling
+SHP000643,Urban,Clear,9.85,9.06,1,7.3,1,127.2,0.547,High Risk,0,shift departure away from peak traffic
+SHP000644,Urban,Storm,20.41,12.19,2,3.2,0,137.1,0.277,Medium Risk,0,Monitor; plan for storm (buffer time or alternate route)
+SHP000645,Suburban,Clear,28.23,1.39,1,4.0,0,120.2,0.076,Low Risk,0,Standard scheduling
+SHP000646,Rural,Clear,111.17,8.54,7,4.8,1,313.1,0.0086,Low Risk,0,Standard scheduling
+SHP000647,Urban,Storm,21.63,5.41,2,9.5,1,164.4,0.6497,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000648,Suburban,Rain,10.22,13.9,3,5.1,1,119.3,0.2199,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000649,Suburban,Clear,35.36,7.09,2,4.4,1,156.9,0.2484,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000650,Urban,Clear,5.53,11.17,2,4.7,0,104.8,0.2158,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000651,Urban,Fog,15.4,8.93,1,4.1,0,111.0,0.051,Low Risk,0,Standard scheduling
+SHP000652,Rural,Storm,119.54,6.94,6,2.7,0,313.9,0.0195,Low Risk,0,Standard scheduling
+SHP000653,Suburban,Rain,56.85,23.12,4,1.5,0,201.7,0.0686,Low Risk,0,Standard scheduling
+SHP000654,Urban,Clear,8.56,6.53,3,2.3,0,103.7,0.1061,Low Risk,0,Standard scheduling
+SHP000655,Rural,Clear,55.04,9.33,2,3.5,0,167.8,0.027,Low Risk,1,Standard scheduling
+SHP000656,Urban,Rain,19.0,8.91,2,2.7,0,128.2,0.2318,Medium Risk,1,Monitor; plan for rain (buffer time or alternate route)
+SHP000657,Rural,Clear,89.8,9.89,3,1.6,0,233.6,0.0259,Low Risk,0,Standard scheduling
+SHP000658,Urban,Clear,7.49,22.2,1,3.8,0,104.1,0.1226,Low Risk,0,Standard scheduling
+SHP000659,Suburban,Clear,22.87,12.19,2,2.8,0,121.2,0.1009,Low Risk,1,Standard scheduling
+SHP000660,Urban,Clear,17.44,6.91,1,3.8,0,117.4,0.1939,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000661,Urban,Clear,7.87,18.58,2,6.5,1,132.6,0.5007,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000662,Rural,Clear,100.59,13.32,6,4.0,1,290.5,0.0247,Low Risk,0,Standard scheduling
+SHP000663,Urban,Clear,13.76,6.98,3,7.5,1,141.9,0.3986,High Risk,0,shift departure away from peak traffic
+SHP000664,Urban,Clear,23.82,17.08,1,5.0,1,146.5,0.3289,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000665,Urban,Rain,10.77,4.13,1,4.0,0,106.6,0.2827,Medium Risk,1,Monitor; plan for rain (buffer time or alternate route)
+SHP000666,Suburban,Clear,34.58,4.77,3,2.1,0,133.4,0.0294,Low Risk,0,Standard scheduling
+SHP000667,Rural,Rain,30.3,3.41,3,2.7,0,128.1,0.0675,Low Risk,0,Standard scheduling
+SHP000668,Rural,Rain,132.72,2.63,8,4.8,1,357.9,0.0075,Low Risk,0,Standard scheduling
+SHP000669,Urban,Fog,22.14,16.44,1,2.5,0,128.4,0.0995,Low Risk,0,Standard scheduling
+SHP000670,Urban,Clear,24.7,9.95,4,3.7,0,144.0,0.078,Low Risk,0,Standard scheduling
+SHP000671,Urban,Rain,22.12,3.59,3,7.1,1,157.7,0.4965,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000672,Suburban,Rain,18.69,8.79,1,2.5,0,109.0,0.1676,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000673,Rural,Clear,103.2,14.28,5,3.3,1,284.0,0.0104,Low Risk,0,Standard scheduling
+SHP000674,Suburban,Clear,12.88,5.9,1,3.0,0,93.3,0.1337,Low Risk,0,Standard scheduling
+SHP000675,Suburban,Clear,14.03,7.53,1,3.5,0,97.1,0.1136,Low Risk,0,Standard scheduling
+SHP000676,Urban,Clear,5.81,23.7,2,7.1,1,133.8,0.557,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000677,Rural,Clear,45.5,7.9,2,3.4,0,146.5,0.0166,Low Risk,0,Standard scheduling
+SHP000678,Suburban,Clear,46.35,3.75,2,5.0,1,170.1,0.133,Low Risk,0,Standard scheduling
+SHP000679,Urban,Clear,20.85,6.68,2,6.9,1,148.1,0.4249,High Risk,0,shift departure away from peak traffic
+SHP000680,Urban,Clear,2.74,3.45,1,7.7,1,109.2,0.5032,High Risk,0,shift departure away from peak traffic
+SHP000681,Urban,Clear,11.05,12.73,1,4.5,0,111.3,0.2179,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP000682,Urban,Clear,22.03,5.45,1,7.0,1,146.3,0.4612,High Risk,1,shift departure away from peak traffic
+SHP000683,Urban,Clear,17.84,5.35,2,7.1,1,136.6,0.2376,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000684,Suburban,Clear,53.2,24.87,2,0.9,0,174.1,0.0271,Low Risk,0,Standard scheduling
+SHP000685,Suburban,Clear,17.16,4.48,1,1.8,0,92.2,0.0631,Low Risk,0,Standard scheduling
+SHP000686,Urban,Storm,14.25,4.04,1,8.2,1,142.8,0.8067,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000687,Urban,Rain,10.92,4.91,1,6.1,1,121.1,0.4242,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000688,Rural,Clear,127.96,14.52,10,5.1,1,366.0,0.02,Low Risk,0,Standard scheduling
+SHP000689,Suburban,Clear,24.42,11.85,2,3.8,1,138.9,0.29,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000690,Suburban,Rain,19.75,6.63,2,3.2,1,128.8,0.3452,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000691,Urban,Clear,20.68,6.3,3,6.6,0,140.5,0.1418,Low Risk,0,Standard scheduling
+SHP000692,Rural,Rain,116.05,11.36,11,4.6,1,345.2,0.0036,Low Risk,0,Standard scheduling
+SHP000693,Urban,Fog,18.32,10.16,1,2.7,0,111.3,0.0436,Low Risk,0,Standard scheduling
+SHP000694,Urban,Clear,12.77,8.19,1,3.6,0,103.3,0.1115,Low Risk,0,Standard scheduling
+SHP000695,Rural,Clear,121.0,12.07,4,3.4,1,310.4,0.0208,Low Risk,0,Standard scheduling
+SHP000696,Suburban,Rain,11.34,4.72,1,2.7,0,93.8,0.2206,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000697,Suburban,Clear,37.67,5.5,5,2.1,0,158.6,0.0444,Low Risk,0,Standard scheduling
+SHP000698,Suburban,Clear,45.0,12.4,4,4.1,1,188.8,0.1584,Low Risk,0,Standard scheduling
+SHP000699,Suburban,Clear,42.39,10.61,4,0.0,0,152.4,0.0272,Low Risk,0,Standard scheduling
+SHP000700,Urban,Clear,22.53,2.52,1,2.9,0,121.6,0.183,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000701,Urban,Clear,7.29,9.13,1,8.0,1,122.0,0.5028,High Risk,1,shift departure away from peak traffic
+SHP000702,Urban,Clear,5.92,24.39,1,3.5,0,107.0,0.311,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP000703,Urban,Clear,16.78,13.5,2,7.5,1,147.0,0.4183,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000704,Rural,Fog,77.05,6.74,9,4.0,0,247.0,0.0037,Low Risk,0,Standard scheduling
+SHP000705,Urban,Clear,24.36,5.77,1,3.3,0,120.7,0.1246,Low Risk,0,Standard scheduling
+SHP000706,Suburban,Rain,29.4,10.88,1,5.2,1,148.2,0.3616,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000707,Suburban,Clear,37.75,16.41,3,5.6,1,175.8,0.1928,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000708,Suburban,Clear,14.7,3.17,8,5.1,1,149.5,0.1353,Low Risk,1,Standard scheduling
+SHP000709,Urban,Clear,7.69,10.46,4,8.2,1,140.9,0.4035,High Risk,1,consolidate or re-sequence stops; shift departure away from peak traffic
+SHP000710,Suburban,Fog,17.72,7.46,4,4.9,0,123.9,0.0352,Low Risk,0,Standard scheduling
+SHP000711,Rural,Clear,132.5,9.95,6,4.4,0,335.4,0.0074,Low Risk,0,Standard scheduling
+SHP000712,Suburban,Clear,56.59,3.88,2,3.3,1,189.7,0.1305,Low Risk,0,Standard scheduling
+SHP000713,Rural,Clear,79.68,16.41,5,2.6,0,231.4,0.0122,Low Risk,0,Standard scheduling
+SHP000714,Rural,Clear,98.46,18.79,9,1.8,0,283.9,0.002,Low Risk,0,Standard scheduling
+SHP000715,Suburban,Clear,48.08,12.84,3,6.0,1,193.2,0.1883,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000716,Urban,Rain,7.74,20.83,2,5.3,1,134.0,0.6245,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000717,Suburban,Rain,56.14,7.25,2,1.3,0,178.8,0.0977,Low Risk,0,Standard scheduling
+SHP000718,Urban,Rain,5.21,10.33,2,4.6,0,102.8,0.1999,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000719,Suburban,Clear,55.83,12.94,2,4.9,1,198.4,0.1391,Low Risk,0,Standard scheduling
+SHP000720,Rural,Clear,30.08,10.96,4,1.5,0,131.4,0.0427,Low Risk,0,Standard scheduling
+SHP000721,Suburban,Clear,42.47,7.77,1,0.7,0,135.4,0.0526,Low Risk,0,Standard scheduling
+SHP000722,Urban,Clear,21.79,8.24,3,4.9,0,138.3,0.1454,Low Risk,0,Standard scheduling
+SHP000723,Urban,Clear,7.21,,3,2.5,0,100.7,0.1135,Low Risk,0,Standard scheduling
+SHP000724,Rural,Rain,107.38,8.88,3,5.7,1,290.4,0.0548,Low Risk,0,Standard scheduling
+SHP000725,Urban,Rain,13.57,15.91,2,3.5,0,124.7,0.3142,Medium Risk,0,Monitor; split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000726,Urban,Clear,24.79,8.63,3,2.8,0,140.5,0.126,Low Risk,0,Standard scheduling
+SHP000727,Urban,Rain,2.28,15.86,1,8.4,1,122.6,0.625,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000728,Urban,Fog,14.8,9.4,1,4.9,0,114.8,0.0938,Low Risk,0,Standard scheduling
+SHP000729,Suburban,Clear,56.41,12.37,2,2.7,0,181.1,0.0528,Low Risk,0,Standard scheduling
+SHP000730,Suburban,Rain,30.84,6.17,4,5.0,1,163.3,0.2759,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000731,Urban,Rain,13.78,10.31,2,7.3,1,136.6,0.3619,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000732,Urban,Fog,20.57,6.22,1,7.6,1,145.9,0.2401,Medium Risk,0,Monitor; shift departure away from peak traffic; plan for fog (buffer time or alternate route)
+SHP000733,Urban,Clear,10.17,7.16,2,6.9,1,123.3,0.3392,High Risk,0,shift departure away from peak traffic
+SHP000734,Urban,Clear,11.44,7.48,1,6.4,1,125.0,0.5464,High Risk,0,shift departure away from peak traffic
+SHP000735,Urban,Rain,5.86,8.16,1,7.1,1,120.4,0.6951,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000736,Suburban,Fog,10.18,14.89,3,3.4,0,104.5,0.0394,Low Risk,0,Standard scheduling
+SHP000737,Urban,Storm,19.04,7.01,1,6.4,1,148.9,0.7588,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000738,Urban,Clear,20.05,9.75,2,4.4,0,130.2,0.1593,Low Risk,1,Standard scheduling
+SHP000739,Urban,Clear,5.14,15.89,2,5.2,1,115.7,0.3325,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000740,Urban,Storm,11.05,12.23,2,4.9,0,129.8,0.4689,High Risk,0,plan for storm (buffer time or alternate route)
+SHP000741,Urban,Storm,22.54,3.2,2,2.0,0,131.9,0.2338,Medium Risk,0,Monitor; plan for storm (buffer time or alternate route)
+SHP000742,Urban,Clear,2.06,3.82,1,5.1,0,89.2,0.2499,Medium Risk,1,Monitor; assign an experienced driver and monitor progress
+SHP000743,Rural,Storm,116.18,11.07,3,2.1,0,288.1,0.0301,Low Risk,0,Standard scheduling
+SHP000744,Urban,Rain,8.87,6.81,1,5.6,1,115.9,0.3833,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000745,Suburban,Clear,13.13,3.53,1,3.4,0,92.6,0.1367,Low Risk,0,Standard scheduling
+SHP000746,Suburban,Clear,15.47,6.54,3,2.6,0,107.9,0.0865,Low Risk,0,Standard scheduling
+SHP000747,Urban,Clear,14.77,11.29,2,2.6,0,110.3,0.1094,Low Risk,0,Standard scheduling
+SHP000748,Urban,Clear,9.68,7.43,1,6.3,1,116.5,0.3119,Medium Risk,1,Monitor; shift departure away from peak traffic
+SHP000749,Suburban,Clear,14.77,9.25,2,4.9,1,116.5,0.2237,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000750,Rural,Clear,98.05,7.8,3,1.3,0,241.0,0.0112,Low Risk,0,Standard scheduling
+SHP000751,Urban,Clear,8.26,6.05,1,3.9,0,99.9,0.2607,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000752,Urban,Clear,12.58,10.21,2,4.3,0,118.3,0.2137,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000753,Urban,Rain,6.18,3.33,1,3.9,0,98.2,0.3203,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000754,Suburban,Clear,27.59,5.63,3,4.5,0,133.9,0.0792,Low Risk,0,Standard scheduling
+SHP000755,Suburban,Clear,45.06,13.47,3,2.1,0,159.5,0.032,Low Risk,0,Standard scheduling
+SHP000756,Urban,Clear,14.18,3.89,1,7.0,1,129.0,0.494,High Risk,0,shift departure away from peak traffic
+SHP000757,Urban,Clear,18.25,9.0,1,3.6,0,118.7,0.2544,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000758,Rural,Clear,89.59,7.12,11,6.2,1,297.6,0.0137,Low Risk,0,Standard scheduling
+SHP000759,Urban,Storm,15.23,6.75,2,3.9,0,130.8,0.4386,High Risk,0,plan for storm (buffer time or alternate route)
+SHP000760,Suburban,Rain,49.53,14.16,2,1.1,0,164.9,0.0619,Low Risk,0,Standard scheduling
+SHP000761,Suburban,Clear,39.51,15.64,6,3.8,0,178.1,0.0389,Low Risk,0,Standard scheduling
+SHP000762,Urban,Rain,4.14,4.9,1,7.4,1,116.8,0.6551,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000763,Urban,Rain,21.42,8.2,1,2.0,0,124.0,0.2624,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000764,Urban,Clear,6.02,2.86,1,4.3,0,97.1,0.256,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000765,Rural,Clear,127.19,13.73,9,1.9,0,330.1,0.0006,Low Risk,0,Standard scheduling
+SHP000766,Urban,Rain,19.59,,3,6.7,1,156.0,0.4889,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000767,Urban,Rain,10.29,3.74,4,7.2,1,141.8,0.421,High Risk,0,consolidate or re-sequence stops; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000768,Urban,Clear,20.0,5.79,2,5.2,1,141.1,0.4091,High Risk,0,shift departure away from peak traffic
+SHP000769,Urban,Rain,6.74,4.66,1,4.2,1,113.7,0.6497,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000770,Suburban,Clear,17.32,5.6,2,0.8,0,96.2,0.0533,Low Risk,0,Standard scheduling
+SHP000771,Urban,Rain,6.29,3.01,2,4.8,0,105.2,0.2805,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000772,Suburban,Clear,47.4,17.78,3,2.3,1,185.9,0.1577,Low Risk,0,Standard scheduling
+SHP000773,Suburban,Storm,27.74,5.0,1,3.5,1,140.2,0.363,High Risk,0,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000774,Rural,Clear,111.76,8.99,4,3.6,1,295.4,0.0356,Low Risk,0,Standard scheduling
+SHP000775,Urban,Clear,13.43,11.23,2,6.8,1,137.1,0.4463,High Risk,0,shift departure away from peak traffic
+SHP000776,Rural,Storm,63.37,15.65,8,5.0,0,234.2,0.0477,Low Risk,0,Standard scheduling
+SHP000777,Suburban,Storm,10.65,9.15,5,2.8,0,120.8,0.2247,Medium Risk,0,Monitor; consolidate or re-sequence stops; plan for storm (buffer time or alternate route)
+SHP000778,Urban,Clear,2.76,7.74,1,5.7,1,101.9,0.3847,High Risk,0,shift departure away from peak traffic
+SHP000779,Suburban,Clear,24.03,9.36,3,6.3,1,146.3,0.2159,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000780,Rural,Clear,145.09,4.88,7,5.5,1,375.3,0.02,Low Risk,0,Standard scheduling
+SHP000781,Urban,Clear,7.18,5.11,1,3.1,0,88.8,0.1471,Low Risk,1,Standard scheduling
+SHP000782,Rural,Clear,114.87,7.64,3,3.9,0,283.5,0.0093,Low Risk,0,Standard scheduling
+SHP000783,Suburban,Rain,26.53,2.46,1,3.5,0,119.7,0.1413,Low Risk,0,Standard scheduling
+SHP000784,Suburban,Clear,23.71,6.12,3,3.3,0,124.9,0.0736,Low Risk,0,Standard scheduling
+SHP000785,Rural,Clear,148.55,6.88,8,2.9,0,368.0,0.0029,Low Risk,0,Standard scheduling
+SHP000786,Urban,Fog,18.65,22.52,3,5.5,1,154.4,0.1283,Low Risk,0,Standard scheduling
+SHP000787,Rural,Clear,146.55,16.73,13,6.4,1,420.5,0.0037,Low Risk,0,Standard scheduling
+SHP000788,Urban,Clear,21.26,11.21,6,4.2,0,153.9,0.0852,Low Risk,0,Standard scheduling
+SHP000789,Suburban,Clear,50.59,13.91,5,4.2,0,191.6,0.0375,Low Risk,0,Standard scheduling
+SHP000790,Suburban,Clear,48.0,,2,0.8,0,154.2,0.0396,Low Risk,0,Standard scheduling
+SHP000791,Urban,Clear,3.86,9.5,1,8.4,1,116.4,0.4958,High Risk,1,shift departure away from peak traffic
+SHP000792,Urban,Storm,22.29,13.01,3,6.3,1,163.4,0.5718,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000793,Urban,Clear,20.34,5.11,1,3.5,0,119.8,0.1726,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000794,Urban,Clear,22.0,3.83,3,5.0,0,135.7,0.1433,Low Risk,0,Standard scheduling
+SHP000795,Urban,Clear,18.06,10.59,2,2.6,0,118.7,0.1157,Low Risk,0,Standard scheduling
+SHP000796,Urban,Clear,17.51,4.07,1,4.5,0,118.4,0.2128,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000797,Urban,Clear,14.08,11.76,1,6.5,1,133.0,0.4897,High Risk,1,shift departure away from peak traffic
+SHP000798,Urban,Rain,17.01,15.51,4,6.9,1,162.6,0.3869,High Risk,0,consolidate or re-sequence stops; split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000799,Suburban,Clear,44.78,5.2,1,3.9,0,152.6,0.0792,Low Risk,0,Standard scheduling
+SHP000800,Suburban,Rain,16.95,5.42,1,3.5,0,104.9,0.1807,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000801,Suburban,Clear,50.39,15.27,6,1.9,0,194.5,0.0323,Low Risk,0,Standard scheduling
+SHP000802,Urban,Clear,23.14,9.18,1,2.2,0,117.6,0.0976,Low Risk,1,Standard scheduling
+SHP000803,Rural,Clear,140.27,14.2,6,3.3,0,349.3,0.0076,Low Risk,0,Standard scheduling
+SHP000804,Suburban,Clear,43.86,7.79,2,5.8,1,176.3,0.2285,Medium Risk,1,Monitor; shift departure away from peak traffic
+SHP000805,Urban,Clear,4.31,8.11,1,5.1,1,104.4,0.3639,High Risk,1,shift departure away from peak traffic
+SHP000806,Urban,Storm,9.26,9.05,4,8.6,1,153.7,0.6882,High Risk,1,consolidate or re-sequence stops; shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000807,Suburban,Clear,19.74,20.08,4,6.3,1,152.4,0.2177,Medium Risk,0,Monitor; consolidate or re-sequence stops; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000808,Urban,Storm,3.67,13.62,1,5.2,1,117.5,0.6813,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000809,Suburban,Rain,42.4,6.01,2,4.8,1,172.2,0.2541,Medium Risk,0,Monitor; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000810,Rural,Clear,120.64,9.87,7,2.8,0,312.7,0.0041,Low Risk,0,Standard scheduling
+SHP000811,Urban,Clear,23.73,7.5,3,4.2,0,140.6,0.1414,Low Risk,0,Standard scheduling
+SHP000812,Urban,Clear,12.24,6.75,3,5.8,0,122.8,0.1522,Low Risk,0,Standard scheduling
+SHP000813,Rural,Clear,103.13,11.59,1,4.0,0,255.6,0.0174,Low Risk,0,Standard scheduling
+SHP000814,Suburban,Clear,34.18,10.36,6,5.5,1,180.7,0.1741,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic
+SHP000815,Urban,Rain,17.53,5.23,2,5.2,0,129.5,0.2499,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000816,Rural,Clear,50.66,9.06,5,3.8,0,179.3,0.0284,Low Risk,0,Standard scheduling
+SHP000817,Rural,Rain,95.2,6.64,7,3.1,0,269.6,0.0157,Low Risk,0,Standard scheduling
+SHP000818,Suburban,Clear,31.97,11.2,3,5.9,1,161.9,0.1661,Medium Risk,1,Monitor; shift departure away from peak traffic
+SHP000819,Suburban,Clear,15.61,6.48,1,6.1,1,118.4,0.3755,High Risk,1,shift departure away from peak traffic
+SHP000820,Urban,Rain,21.35,8.14,2,3.8,0,128.6,0.1101,Low Risk,1,Standard scheduling
+SHP000821,Urban,Storm,24.79,6.85,3,5.0,1,163.7,0.529,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000822,Suburban,Clear,35.92,,4,2.3,0,153.2,0.0676,Low Risk,0,Standard scheduling
+SHP000823,Urban,Clear,5.72,19.55,2,5.5,1,119.9,0.3568,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000824,Suburban,Clear,15.0,9.01,1,1.1,0,87.4,0.0799,Low Risk,0,Standard scheduling
+SHP000825,Rural,Rain,121.85,19.91,11,1.5,0,348.0,0.0033,Low Risk,0,Standard scheduling
+SHP000826,Urban,Clear,20.39,9.23,1,7.7,1,145.8,0.4645,High Risk,1,shift departure away from peak traffic
+SHP000827,Suburban,Clear,18.21,12.7,1,5.8,1,126.4,0.3089,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000828,Urban,Clear,22.41,6.23,5,3.2,0,146.8,0.0899,Low Risk,0,Standard scheduling
+SHP000829,Rural,Rain,92.5,6.32,5,4.1,1,263.6,0.0385,Low Risk,0,Standard scheduling
+SHP000830,Urban,Clear,3.12,8.74,2,5.6,1,107.9,0.3953,High Risk,0,shift departure away from peak traffic
+SHP000831,Suburban,Rain,16.63,19.82,1,5.7,1,132.5,0.3921,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000832,Suburban,Clear,57.71,5.33,2,1.9,0,176.7,0.0566,Low Risk,0,Standard scheduling
+SHP000833,Urban,Fog,19.34,2.85,2,5.6,1,140.9,0.2507,Medium Risk,1,Monitor; shift departure away from peak traffic; plan for fog (buffer time or alternate route)
+SHP000834,Suburban,Clear,24.24,15.08,2,3.5,0,126.9,0.0823,Low Risk,0,Standard scheduling
+SHP000835,Suburban,Fog,27.76,13.11,1,1.5,0,120.1,0.0434,Low Risk,0,Standard scheduling
+SHP000836,Suburban,Clear,26.1,7.06,4,5.3,1,152.7,0.1764,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic
+SHP000837,Suburban,Fog,54.91,23.93,3,2.7,0,193.0,0.019,Low Risk,0,Standard scheduling
+SHP000838,Rural,Fog,134.19,24.48,8,2.9,0,354.2,0.0007,Low Risk,0,Standard scheduling
+SHP000839,Urban,Clear,10.16,3.14,2,4.8,0,108.5,0.1917,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000840,Suburban,Clear,38.15,6.15,1,4.6,0,143.0,0.0675,Low Risk,0,Standard scheduling
+SHP000841,Urban,Rain,16.92,8.71,1,2.9,0,119.4,0.2598,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000842,Suburban,Fog,55.96,11.04,2,3.9,0,184.5,0.0232,Low Risk,0,Standard scheduling
+SHP000843,Suburban,Rain,25.0,10.17,4,0.5,0,131.9,0.1195,Low Risk,0,Standard scheduling
+SHP000844,Urban,Rain,13.82,8.99,2,5.9,0,125.7,0.224,Medium Risk,1,Monitor; plan for rain (buffer time or alternate route)
+SHP000845,Urban,Clear,7.97,4.9,1,5.0,1,113.2,0.5439,High Risk,0,shift departure away from peak traffic
+SHP000846,Rural,Rain,43.16,11.78,1,5.4,0,151.4,0.0638,Low Risk,0,Standard scheduling
+SHP000847,Urban,Clear,5.11,12.13,1,6.6,1,117.3,0.5053,High Risk,0,shift departure away from peak traffic
+SHP000848,Suburban,Storm,15.74,14.52,2,5.6,1,135.7,0.3915,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000849,Urban,Fog,4.69,4.52,2,5.6,0,103.1,0.0659,Low Risk,0,Standard scheduling
+SHP000850,Rural,Clear,75.71,7.97,8,3.9,1,247.5,0.0181,Low Risk,0,Standard scheduling
+SHP000851,Urban,Clear,4.38,6.88,1,5.4,1,104.2,0.4015,High Risk,0,shift departure away from peak traffic
+SHP000852,Urban,Clear,16.67,4.48,1,6.2,1,132.7,0.4706,High Risk,0,shift departure away from peak traffic
+SHP000853,Rural,Clear,90.72,7.9,9,3.8,0,272.1,0.0059,Low Risk,0,Standard scheduling
+SHP000854,Rural,Clear,81.88,5.03,6,5.1,1,252.7,0.0228,Low Risk,0,Standard scheduling
+SHP000855,Urban,Storm,10.08,4.08,1,3.7,0,111.7,0.539,High Risk,0,plan for storm (buffer time or alternate route)
+SHP000856,Suburban,Clear,37.81,13.2,4,3.5,0,160.5,0.038,Low Risk,0,Standard scheduling
+SHP000857,Suburban,Clear,27.28,7.04,3,2.1,0,129.3,0.0787,Low Risk,0,Standard scheduling
+SHP000858,Rural,Fog,43.03,5.99,1,2.7,0,137.2,0.017,Low Risk,0,Standard scheduling
+SHP000859,Urban,Clear,6.98,16.41,3,4.6,0,115.9,0.1625,Low Risk,0,Standard scheduling
+SHP000860,Suburban,Clear,50.1,12.32,8,2.4,0,201.5,0.0256,Low Risk,0,Standard scheduling
+SHP000861,Suburban,Rain,53.97,2.7,4,1.3,0,175.0,0.0291,Low Risk,0,Standard scheduling
+SHP000862,Suburban,Rain,33.63,11.08,3,4.5,0,154.3,0.0904,Low Risk,0,Standard scheduling
+SHP000863,Suburban,Clear,58.57,11.05,6,1.6,0,197.3,0.009,Low Risk,0,Standard scheduling
+SHP000864,Suburban,Clear,37.65,7.73,1,2.6,0,139.6,0.0981,Low Risk,0,Standard scheduling
+SHP000865,Urban,Clear,17.91,7.57,1,3.1,0,109.5,0.1281,Low Risk,1,Standard scheduling
+SHP000866,Rural,Clear,48.42,,4,2.3,0,160.5,0.0109,Low Risk,0,Standard scheduling
+SHP000867,Rural,Clear,130.51,23.78,11,3.3,1,374.9,0.0017,Low Risk,0,Standard scheduling
+SHP000868,Suburban,Rain,23.55,7.89,1,3.4,0,119.0,0.1871,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000869,Urban,Clear,17.8,10.76,3,7.3,1,151.9,0.4192,High Risk,1,shift departure away from peak traffic
+SHP000870,Urban,Fog,14.4,8.12,1,5.2,1,128.9,0.2592,Medium Risk,0,Monitor; shift departure away from peak traffic; plan for fog (buffer time or alternate route)
+SHP000871,Suburban,Clear,34.45,6.04,2,3.6,0,134.4,0.0341,Low Risk,0,Standard scheduling
+SHP000872,Urban,Rain,23.5,13.74,4,7.3,1,168.7,0.2993,Medium Risk,0,Monitor; consolidate or re-sequence stops; split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000873,Rural,Clear,88.13,9.71,3,2.2,0,231.7,0.0171,Low Risk,0,Standard scheduling
+SHP000874,Urban,Rain,10.86,7.92,2,5.9,1,133.7,0.5083,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000875,Suburban,Clear,11.87,10.7,1,4.5,1,105.7,0.2353,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000876,Rural,Clear,35.85,8.53,2,1.6,0,127.6,0.0501,Low Risk,0,Standard scheduling
+SHP000877,Urban,Clear,21.22,20.64,2,5.9,0,144.0,0.2027,Medium Risk,1,Monitor; split the load or add vehicle capacity
+SHP000878,Urban,Clear,3.73,13.5,1,4.0,0,97.7,0.2307,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP000879,Suburban,Clear,50.2,11.63,1,7.1,1,188.3,0.2301,Medium Risk,0,Monitor; start earlier or use a relay/hub for the long leg; shift departure away from peak traffic
+SHP000880,Suburban,Clear,15.07,3.7,1,2.2,0,92.1,0.1345,Low Risk,0,Standard scheduling
+SHP000881,Urban,Clear,19.02,11.85,4,3.2,0,133.1,0.0826,Low Risk,0,Standard scheduling
+SHP000882,Suburban,Clear,25.44,11.69,6,6.8,1,167.9,0.1363,Low Risk,0,Standard scheduling
+SHP000883,Rural,Fog,31.98,5.08,7,4.0,1,161.6,0.0164,Low Risk,0,Standard scheduling
+SHP000884,Suburban,Fog,38.27,3.66,1,3.3,0,138.0,0.0303,Low Risk,0,Standard scheduling
+SHP000885,Urban,Storm,24.73,13.2,1,4.4,0,141.3,0.2911,Medium Risk,0,Monitor; split the load or add vehicle capacity; plan for storm (buffer time or alternate route)
+SHP000886,Urban,Clear,21.47,14.08,1,3.9,0,129.3,0.1852,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP000887,Urban,Fog,15.33,6.33,2,3.2,0,117.2,0.0879,Low Risk,0,Standard scheduling
+SHP000888,Urban,Clear,16.42,6.18,2,4.3,1,127.7,0.2806,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000889,Urban,Clear,10.13,9.62,2,5.1,0,114.2,0.2005,Medium Risk,1,Monitor; assign an experienced driver and monitor progress
+SHP000890,Suburban,Fog,12.15,7.03,1,2.2,0,83.9,0.0313,Low Risk,0,Standard scheduling
+SHP000891,Urban,Clear,17.63,3.61,1,8.1,1,138.2,0.4391,High Risk,0,shift departure away from peak traffic
+SHP000892,Rural,Fog,86.82,5.05,7,5.2,1,266.9,0.0144,Low Risk,0,Standard scheduling
+SHP000893,Urban,Clear,19.72,10.55,1,5.6,1,140.6,0.4829,High Risk,1,shift departure away from peak traffic
+SHP000894,Urban,Clear,24.96,5.21,2,4.6,1,148.3,0.4083,High Risk,0,shift departure away from peak traffic
+SHP000895,Suburban,Clear,13.97,14.46,1,8.4,1,125.7,0.2783,Medium Risk,1,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000896,Rural,Clear,49.73,11.59,2,2.3,0,153.4,0.0247,Low Risk,0,Standard scheduling
+SHP000897,Urban,Clear,13.33,10.78,2,4.6,0,120.3,0.1834,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000898,Urban,Clear,3.41,9.51,2,4.8,0,102.1,0.2253,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000899,Urban,Rain,15.7,5.89,3,5.6,1,143.4,0.5134,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000900,Suburban,Fog,44.81,12.44,4,2.2,0,171.4,0.0195,Low Risk,0,Standard scheduling
+SHP000901,Suburban,Rain,13.59,5.8,2,7.2,1,127.7,0.4076,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000902,Urban,Clear,4.74,14.88,2,5.2,0,108.8,0.2169,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP000903,Urban,Rain,7.63,18.93,1,3.7,0,112.3,0.3126,Medium Risk,1,Monitor; split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000904,Suburban,Clear,33.85,9.68,2,4.3,1,154.8,0.2691,Medium Risk,1,Monitor; shift departure away from peak traffic
+SHP000905,Rural,Fog,114.62,17.61,2,2.5,0,283.0,0.0037,Low Risk,0,Standard scheduling
+SHP000906,Suburban,Rain,26.93,5.09,3,2.7,0,132.3,0.1009,Low Risk,0,Standard scheduling
+SHP000907,Suburban,Clear,21.4,11.66,1,7.5,1,135.7,0.2476,Medium Risk,1,Monitor; shift departure away from peak traffic
+SHP000908,Urban,Rain,9.56,8.87,1,4.3,0,108.8,0.2987,Medium Risk,1,Monitor; plan for rain (buffer time or alternate route)
+SHP000909,Urban,Clear,18.81,13.32,3,5.8,1,151.2,0.3715,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000910,Urban,Storm,6.23,2.78,1,4.4,0,108.2,0.5973,High Risk,0,plan for storm (buffer time or alternate route)
+SHP000911,Suburban,Clear,19.44,12.91,1,5.8,1,129.2,0.3102,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000912,Rural,Clear,125.44,6.2,6,1.7,0,311.7,0.0098,Low Risk,0,Standard scheduling
+SHP000913,Rural,Fog,57.4,9.11,1,2.2,0,158.2,0.0073,Low Risk,0,Standard scheduling
+SHP000914,Rural,Clear,101.06,23.56,6,6.7,1,305.2,0.0174,Low Risk,0,Standard scheduling
+SHP000915,Rural,Clear,48.53,11.87,4,5.6,1,187.1,0.1249,Low Risk,0,Standard scheduling
+SHP000916,Rural,Clear,66.43,11.05,5,4.7,1,223.2,0.0564,Low Risk,0,Standard scheduling
+SHP000917,Urban,Rain,5.81,10.58,2,4.0,0,107.6,0.2681,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000918,Urban,Clear,3.03,15.71,1,2.8,0,93.0,0.2775,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP000919,Urban,Clear,22.08,13.57,2,6.9,1,155.5,0.4244,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000920,Suburban,Fog,48.17,10.64,8,3.3,0,197.6,0.0122,Low Risk,0,Standard scheduling
+SHP000921,Urban,Fog,17.95,9.96,1,2.4,0,111.0,0.0654,Low Risk,0,Standard scheduling
+SHP000922,Rural,Clear,136.66,9.61,2,6.2,1,329.2,0.0175,Low Risk,0,Standard scheduling
+SHP000923,Suburban,Clear,57.58,8.61,7,3.8,0,211.7,0.027,Low Risk,0,Standard scheduling
+SHP000924,Suburban,Rain,17.01,4.48,1,1.2,0,100.4,0.2041,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000925,Urban,Clear,2.92,11.73,4,4.0,1,117.0,0.2795,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic
+SHP000926,Urban,Clear,2.65,6.54,1,3.5,0,88.8,0.2499,Medium Risk,1,Monitor; assign an experienced driver and monitor progress
+SHP000927,Urban,Clear,14.85,8.06,1,6.1,0,118.9,0.1865,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000928,Rural,Clear,95.29,14.05,7,3.9,0,274.5,0.0091,Low Risk,0,Standard scheduling
+SHP000929,Suburban,Fog,57.98,8.72,4,3.4,0,188.3,0.0095,Low Risk,0,Standard scheduling
+SHP000930,Suburban,Clear,39.74,8.36,4,3.0,0,160.1,0.0379,Low Risk,0,Standard scheduling
+SHP000931,Urban,Rain,8.5,9.69,3,4.3,0,119.7,0.2554,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000932,Urban,Clear,15.72,7.52,2,5.8,1,136.9,0.4223,High Risk,1,shift departure away from peak traffic
+SHP000933,Urban,Clear,12.0,23.29,1,7.3,1,138.6,0.4659,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000934,Suburban,Clear,42.08,21.59,5,5.3,1,196.7,0.1332,Low Risk,1,Standard scheduling
+SHP000935,Suburban,Fog,45.5,21.29,6,2.8,0,187.5,0.0116,Low Risk,0,Standard scheduling
+SHP000936,Urban,Clear,23.24,10.6,3,6.1,0,147.6,0.1457,Low Risk,0,Standard scheduling
+SHP000937,Rural,Rain,136.31,6.32,5,2.9,0,334.2,0.0077,Low Risk,0,Standard scheduling
+SHP000938,Urban,Clear,8.62,14.25,2,7.1,1,127.0,0.3416,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000939,Rural,Clear,57.03,7.55,2,3.9,1,184.9,0.0997,Low Risk,0,Standard scheduling
+SHP000940,Urban,Clear,17.62,14.91,1,9.7,1,148.4,0.4811,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000941,Urban,Fog,3.24,6.16,1,4.1,0,92.0,0.1136,Low Risk,1,Standard scheduling
+SHP000942,Rural,Clear,69.6,11.01,3,3.7,0,202.2,0.0166,Low Risk,0,Standard scheduling
+SHP000943,Urban,Clear,23.98,16.03,1,7.9,1,157.8,0.4507,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000944,Urban,Rain,24.56,7.77,2,4.0,0,140.0,0.2162,Medium Risk,1,Monitor; plan for rain (buffer time or alternate route)
+SHP000945,Urban,Clear,19.0,7.76,1,5.3,0,123.0,0.2054,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000946,Urban,Clear,12.7,3.86,5,6.7,1,142.6,0.2303,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic
+SHP000947,Suburban,Rain,45.21,6.26,2,2.3,0,160.0,0.0842,Low Risk,0,Standard scheduling
+SHP000948,Rural,Clear,86.51,10.49,4,3.6,1,244.2,0.033,Low Risk,0,Standard scheduling
+SHP000949,Rural,Clear,87.61,11.34,7,3.0,0,255.5,0.0085,Low Risk,0,Standard scheduling
+SHP000950,Urban,Rain,7.06,12.22,2,6.9,1,131.3,0.6543,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000951,Suburban,Clear,50.99,3.1,3,4.4,0,174.3,0.0518,Low Risk,0,Standard scheduling
+SHP000952,Urban,Clear,20.69,7.57,1,5.2,0,127.3,0.1717,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000953,Urban,Clear,18.94,4.11,1,3.2,0,111.5,0.1074,Low Risk,0,Standard scheduling
+SHP000954,Urban,Storm,7.1,10.21,2,5.1,0,121.7,0.463,High Risk,0,plan for storm (buffer time or alternate route)
+SHP000955,Rural,Clear,149.72,3.48,11,3.5,1,398.1,0.0115,Low Risk,0,Standard scheduling
+SHP000956,Rural,Rain,43.73,4.77,4,4.9,1,176.1,0.1179,Low Risk,0,Standard scheduling
+SHP000957,Suburban,Clear,34.17,13.44,2,5.8,1,161.2,0.2005,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000958,Suburban,Clear,36.67,6.65,3,5.4,1,161.1,0.1419,Low Risk,0,Standard scheduling
+SHP000959,Suburban,Clear,26.19,17.69,3,5.7,1,156.0,0.2436,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000960,Suburban,Clear,15.26,12.39,3,3.3,0,107.4,0.0591,Low Risk,0,Standard scheduling
+SHP000961,Suburban,Clear,43.23,7.8,2,3.9,0,157.8,0.0615,Low Risk,0,Standard scheduling
+SHP000962,Urban,Rain,12.38,14.57,3,4.0,0,129.1,0.2654,Medium Risk,0,Monitor; split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000963,Urban,Rain,12.64,8.16,2,4.4,0,119.6,0.2375,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP000964,Urban,Clear,21.01,13.04,2,7.4,1,155.0,0.3947,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000965,Rural,Clear,132.24,6.09,5,5.1,1,339.8,0.0346,Low Risk,0,Standard scheduling
+SHP000966,Suburban,Clear,11.68,15.01,1,4.5,0,100.9,0.1316,Low Risk,0,Standard scheduling
+SHP000967,Rural,Rain,133.64,3.65,4,4.4,1,337.2,0.0529,Low Risk,0,Standard scheduling
+SHP000968,Urban,Clear,17.73,4.77,1,7.3,1,136.7,0.4647,High Risk,1,shift departure away from peak traffic
+SHP000969,Suburban,Clear,23.78,5.23,3,6.2,1,143.7,0.2271,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000970,Urban,Clear,16.79,6.45,2,6.7,1,140.4,0.4068,High Risk,1,shift departure away from peak traffic
+SHP000971,Urban,Clear,16.95,10.69,2,5.3,1,135.6,0.3186,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000972,Urban,Clear,8.22,8.97,1,4.4,0,102.8,0.2065,Medium Risk,1,Monitor; assign an experienced driver and monitor progress
+SHP000973,Urban,Rain,10.55,13.12,1,5.3,0,117.0,0.2882,Medium Risk,1,Monitor; split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP000974,Rural,Fog,96.38,16.15,3,5.0,1,270.5,0.0196,Low Risk,0,Standard scheduling
+SHP000975,Urban,Rain,3.05,3.44,2,5.9,1,114.5,0.603,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000976,Suburban,Rain,14.71,,3,6.7,1,135.0,0.3557,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000977,Suburban,Rain,19.54,8.06,1,3.4,0,111.2,0.1342,Low Risk,0,Standard scheduling
+SHP000978,Urban,Clear,20.1,21.07,3,8.0,1,165.5,0.3216,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000979,Suburban,Clear,41.94,5.95,5,6.3,1,187.9,0.1494,Low Risk,0,Standard scheduling
+SHP000980,Urban,Clear,11.96,2.92,1,8.0,1,121.5,0.3063,Medium Risk,1,Monitor; shift departure away from peak traffic
+SHP000981,Rural,Clear,71.28,12.46,5,6.6,1,238.0,0.0447,Low Risk,0,Standard scheduling
+SHP000982,Rural,Clear,92.31,12.06,6,2.3,0,259.3,0.0184,Low Risk,0,Standard scheduling
+SHP000983,Suburban,Clear,41.42,4.84,3,6.0,1,174.1,0.168,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP000984,Suburban,Rain,31.05,5.11,1,3.7,1,138.4,0.2369,Medium Risk,0,Monitor; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000985,Urban,Clear,12.08,13.64,3,2.8,0,115.0,0.1001,Low Risk,0,Standard scheduling
+SHP000986,Rural,Clear,65.1,10.96,2,1.6,0,185.9,0.0326,Low Risk,0,Standard scheduling
+SHP000987,Urban,Rain,7.64,7.63,1,6.7,1,122.8,0.5837,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000988,Urban,Storm,6.82,11.55,1,7.5,1,131.3,0.7594,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP000989,Urban,Clear,15.52,10.39,1,4.4,0,117.3,0.2168,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP000990,Suburban,Rain,14.51,5.41,1,4.4,1,114.9,0.4105,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP000991,Suburban,Clear,31.67,14.18,3,4.0,1,160.3,0.2203,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000992,Suburban,Rain,27.64,12.76,3,5.1,0,144.0,0.0842,Low Risk,0,Standard scheduling
+SHP000993,Suburban,Clear,46.02,9.08,2,2.1,0,154.0,0.0238,Low Risk,0,Standard scheduling
+SHP000994,Urban,Clear,7.35,13.64,1,6.2,1,121.2,0.5365,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP000995,Rural,Clear,125.89,22.47,8,2.3,0,333.0,0.0028,Low Risk,0,Standard scheduling
+SHP000996,Urban,Rain,3.48,5.08,3,5.5,0,103.5,0.1358,Low Risk,0,Standard scheduling
+SHP000997,Suburban,Clear,38.95,7.82,4,4.9,1,170.0,0.1119,Low Risk,0,Standard scheduling
+SHP000998,Urban,Fog,19.65,8.03,4,1.7,0,130.3,0.0546,Low Risk,0,Standard scheduling
+SHP000999,Rural,Clear,89.79,13.49,6,5.7,0,262.7,0.0055,Low Risk,0,Standard scheduling
+SHP001000,Urban,Clear,10.66,6.4,1,4.0,1,110.2,0.3829,High Risk,0,shift departure away from peak traffic
+SHP001001,Urban,Fog,10.75,13.09,2,3.1,0,107.8,0.0544,Low Risk,0,Standard scheduling
+SHP001002,Suburban,Clear,34.58,6.82,3,1.9,0,141.6,0.082,Low Risk,0,Standard scheduling
+SHP001003,Urban,Rain,11.92,4.76,1,3.8,0,108.7,0.2812,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP001004,Urban,Clear,20.75,,1,7.3,1,145.3,0.4743,High Risk,0,shift departure away from peak traffic
+SHP001005,Suburban,Clear,34.35,6.74,2,2.2,1,142.8,0.1421,Low Risk,1,Standard scheduling
+SHP001006,Urban,Fog,9.38,9.87,2,4.4,0,111.3,0.0878,Low Risk,0,Standard scheduling
+SHP001007,Rural,Storm,141.1,11.14,10,5.4,1,394.1,0.011,Low Risk,0,Standard scheduling
+SHP001008,Urban,Rain,19.43,3.58,2,3.7,0,126.7,0.2282,Medium Risk,1,Monitor; plan for rain (buffer time or alternate route)
+SHP001009,Suburban,Clear,58.31,7.17,2,4.1,1,197.3,0.1914,Medium Risk,0,Monitor; start earlier or use a relay/hub for the long leg; shift departure away from peak traffic
+SHP001010,Suburban,Storm,47.81,9.37,2,1.7,0,168.9,0.117,Low Risk,0,Standard scheduling
+SHP001011,Suburban,Fog,34.85,13.67,6,1.5,0,159.4,0.0077,Low Risk,0,Standard scheduling
+SHP001012,Suburban,Storm,33.96,12.8,3,1.2,0,150.2,0.1079,Low Risk,0,Standard scheduling
+SHP001013,Suburban,Clear,11.32,5.67,1,3.1,1,98.1,0.2414,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP001014,Rural,Rain,104.72,8.24,2,3.5,0,261.6,0.0227,Low Risk,0,Standard scheduling
+SHP001015,Urban,Storm,23.61,11.44,2,5.1,0,150.5,0.3836,High Risk,1,plan for storm (buffer time or alternate route)
+SHP001016,Urban,Rain,17.2,7.94,2,2.2,0,116.1,0.1421,Low Risk,1,Standard scheduling
+SHP001017,Suburban,Rain,57.13,5.97,4,4.6,1,208.7,0.1536,Low Risk,0,Standard scheduling
+SHP001018,Rural,Clear,91.72,8.79,3,1.9,0,233.3,0.0098,Low Risk,0,Standard scheduling
+SHP001019,Urban,Fog,11.93,10.88,1,3.5,0,107.4,0.0927,Low Risk,0,Standard scheduling
+SHP001020,Urban,Clear,19.2,5.37,6,7.2,1,166.7,0.2946,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic
+SHP001021,Rural,Clear,115.33,12.1,5,4.5,0,300.8,0.0079,Low Risk,0,Standard scheduling
+SHP001022,Suburban,Clear,25.96,9.67,2,2.9,0,126.2,0.0861,Low Risk,0,Standard scheduling
+SHP001023,Rural,Rain,90.47,12.33,5,4.3,1,271.1,0.0984,Low Risk,0,Standard scheduling
+SHP001024,Suburban,Clear,22.8,8.69,1,3.4,0,113.9,0.0902,Low Risk,0,Standard scheduling
+SHP001025,Suburban,Clear,59.97,20.68,4,2.8,0,204.7,0.0396,Low Risk,0,Standard scheduling
+SHP001026,Urban,Clear,12.53,10.77,1,4.3,0,113.1,0.2232,Medium Risk,1,Monitor; assign an experienced driver and monitor progress
+SHP001027,Rural,Rain,138.54,13.06,7,3.5,0,357.0,0.002,Low Risk,0,Standard scheduling
+SHP001028,Urban,Rain,11.53,12.07,1,7.7,1,135.2,0.5523,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001029,Suburban,Clear,45.93,8.18,2,4.3,1,170.9,0.133,Low Risk,0,Standard scheduling
+SHP001030,Urban,Rain,14.08,10.27,1,3.2,0,110.6,0.2024,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP001031,Suburban,Clear,12.37,6.48,4,7.6,1,131.7,0.1917,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic
+SHP001032,Suburban,Clear,13.09,19.89,1,6.7,1,125.5,0.3283,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP001033,Suburban,Clear,11.28,11.4,5,6.3,1,137.0,0.1934,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic
+SHP001034,Rural,Clear,52.13,5.78,1,4.4,1,163.7,0.0833,Low Risk,0,Standard scheduling
+SHP001035,Urban,Clear,9.31,17.53,2,3.5,0,115.5,0.173,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP001036,Suburban,Clear,39.98,8.41,3,5.4,1,168.3,0.1305,Low Risk,0,Standard scheduling
+SHP001037,Urban,Clear,4.4,14.03,2,7.1,1,123.8,0.5381,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP001038,Urban,Storm,11.54,3.52,1,3.9,0,116.7,0.4855,High Risk,0,plan for storm (buffer time or alternate route)
+SHP001039,Urban,Clear,4.85,15.87,1,4.3,0,102.8,0.2799,Medium Risk,1,Monitor; split the load or add vehicle capacity
+SHP001040,Urban,Clear,11.44,11.15,1,6.0,1,126.7,0.5465,High Risk,0,shift departure away from peak traffic
+SHP001041,Urban,Clear,14.81,5.53,1,6.9,1,125.1,0.3924,High Risk,0,shift departure away from peak traffic
+SHP001042,Suburban,Clear,13.58,11.05,4,3.7,0,115.8,0.0718,Low Risk,0,Standard scheduling
+SHP001043,Suburban,Clear,56.67,18.85,4,3.2,0,200.2,0.0552,Low Risk,0,Standard scheduling
+SHP001044,Suburban,Clear,56.85,6.59,3,1.8,0,175.4,0.0252,Low Risk,0,Standard scheduling
+SHP001045,Urban,Clear,23.41,6.54,3,3.8,0,138.4,0.1153,Low Risk,0,Standard scheduling
+SHP001046,Urban,Clear,2.83,8.12,2,2.4,0,92.3,0.2441,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP001047,Urban,Clear,16.29,9.33,3,4.4,1,137.3,0.289,Medium Risk,1,Monitor; shift departure away from peak traffic
+SHP001048,Suburban,Storm,37.3,14.51,4,2.3,0,170.3,0.181,Medium Risk,0,Monitor; consolidate or re-sequence stops; split the load or add vehicle capacity; plan for storm (buffer time or alternate route)
+SHP001049,Rural,Rain,146.8,11.48,9,3.4,1,384.5,0.0073,Low Risk,0,Standard scheduling
+SHP001050,Urban,Rain,12.53,8.11,1,7.3,1,133.5,0.5676,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001051,Suburban,Fog,40.83,10.5,6,3.8,0,178.1,0.012,Low Risk,0,Standard scheduling
+SHP001052,Urban,Clear,2.47,20.46,1,4.4,0,102.5,0.3066,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP001053,Urban,Rain,7.74,12.52,2,4.7,0,110.3,0.1489,Low Risk,0,Standard scheduling
+SHP001054,Urban,Clear,4.73,8.58,1,6.2,1,113.0,0.5131,High Risk,1,shift departure away from peak traffic
+SHP001055,Urban,Clear,6.99,7.99,1,3.2,0,92.3,0.1324,Low Risk,0,Standard scheduling
+SHP001056,Suburban,Clear,24.59,10.18,3,5.4,1,146.7,0.1971,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP001057,Rural,Rain,127.46,14.42,3,6.6,1,333.5,0.0573,Low Risk,0,Standard scheduling
+SHP001058,Urban,Clear,8.32,6.1,1,3.4,0,92.0,0.1562,Low Risk,1,Standard scheduling
+SHP001059,Suburban,Clear,13.2,13.4,1,3.1,0,98.5,0.1221,Low Risk,0,Standard scheduling
+SHP001060,Suburban,Fog,46.87,8.49,1,0.1,0,144.1,0.0154,Low Risk,0,Standard scheduling
+SHP001061,Rural,Clear,133.29,9.16,8,3.4,1,351.0,0.0106,Low Risk,0,Standard scheduling
+SHP001062,Suburban,Clear,15.09,28.95,3,4.1,0,127.2,0.0788,Low Risk,1,Standard scheduling
+SHP001063,Urban,Clear,11.23,12.7,1,4.9,1,125.4,0.4627,High Risk,1,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP001064,Suburban,Rain,14.28,6.85,2,3.1,0,100.8,0.0661,Low Risk,0,Standard scheduling
+SHP001065,Urban,Clear,14.17,11.14,2,5.0,0,123.1,0.1783,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP001066,Rural,Fog,87.95,14.79,5,4.8,1,264.3,0.016,Low Risk,0,Standard scheduling
+SHP001067,Urban,Rain,2.02,12.78,1,6.2,1,114.2,0.5957,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001068,Suburban,Rain,25.56,2.66,3,6.2,1,143.9,0.1863,Medium Risk,0,Monitor; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001069,Urban,Rain,5.72,8.96,1,8.4,1,123.2,0.6788,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001070,Urban,Clear,4.15,11.39,1,4.4,0,97.1,0.2362,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP001071,Rural,Clear,130.46,10.92,10,1.9,0,342.6,0.0004,Low Risk,0,Standard scheduling
+SHP001072,Suburban,Storm,10.62,7.15,1,4.9,1,116.3,0.65,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP001073,Urban,Clear,14.64,12.89,1,7.1,1,135.9,0.4511,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP001074,Rural,Clear,66.81,15.91,6,4.8,1,231.9,0.0531,Low Risk,0,Standard scheduling
+SHP001075,Rural,Clear,121.43,3.64,3,4.2,1,298.9,0.0224,Low Risk,0,Standard scheduling
+SHP001076,Urban,Rain,9.57,3.46,1,6.3,0,111.3,0.2766,Medium Risk,0,Monitor; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001077,Suburban,Rain,31.7,11.09,2,1.7,0,131.6,0.0633,Low Risk,0,Standard scheduling
+SHP001078,Suburban,Clear,45.38,13.44,1,0.8,0,148.4,0.0454,Low Risk,0,Standard scheduling
+SHP001079,Suburban,Clear,50.07,6.6,5,1.6,0,179.6,0.0255,Low Risk,0,Standard scheduling
+SHP001080,Urban,Clear,14.61,2.75,2,3.4,0,106.9,0.0913,Low Risk,1,Standard scheduling
+SHP001081,Urban,Clear,7.1,9.04,2,2.5,0,97.2,0.1243,Low Risk,0,Standard scheduling
+SHP001082,Rural,Clear,46.85,11.0,2,5.7,1,172.2,0.1423,Low Risk,0,Standard scheduling
+SHP001083,Rural,Clear,66.85,7.77,1,2.7,1,191.1,0.0783,Low Risk,0,Standard scheduling
+SHP001084,Rural,Clear,83.49,14.98,1,3.7,0,218.0,0.0211,Low Risk,0,Standard scheduling
+SHP001085,Rural,Rain,68.68,10.66,4,1.9,0,206.1,0.0286,Low Risk,0,Standard scheduling
+SHP001086,Suburban,Clear,40.22,6.23,1,5.5,1,162.3,0.2643,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP001087,Suburban,Clear,52.34,6.58,7,2.7,0,197.5,0.0284,Low Risk,0,Standard scheduling
+SHP001088,Suburban,Clear,30.33,9.14,1,7.2,1,148.6,0.244,Medium Risk,0,Monitor; shift departure away from peak traffic
+SHP001089,Suburban,Rain,52.44,7.5,4,3.2,0,185.5,0.0604,Low Risk,0,Standard scheduling
+SHP001090,Suburban,Rain,35.32,3.34,3,7.4,1,171.4,0.2153,Medium Risk,1,Monitor; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001091,Urban,Clear,2.56,10.19,1,3.9,0,85.0,0.1293,Low Risk,0,Standard scheduling
+SHP001092,Suburban,Fog,21.15,6.67,1,4.4,0,113.0,0.0417,Low Risk,0,Standard scheduling
+SHP001093,Urban,Clear,23.65,7.28,1,4.3,0,129.6,0.1879,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP001094,Urban,Clear,4.49,5.05,1,7.3,1,112.3,0.5511,High Risk,1,shift departure away from peak traffic
+SHP001095,Suburban,Rain,57.21,19.1,1,6.7,1,209.0,0.2721,Medium Risk,0,Monitor; start earlier or use a relay/hub for the long leg; split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001096,Urban,Clear,4.92,12.32,1,7.9,1,121.9,0.5382,High Risk,0,shift departure away from peak traffic
+SHP001097,Urban,Clear,5.37,21.56,4,5.0,0,123.9,0.1239,Low Risk,1,Standard scheduling
+SHP001098,Rural,Clear,76.44,7.75,8,2.7,0,237.9,0.0126,Low Risk,0,Standard scheduling
+SHP001099,Rural,Fog,128.41,12.68,7,5.3,1,348.7,0.0043,Low Risk,0,Standard scheduling
+SHP001100,Urban,Clear,24.57,10.28,3,4.4,0,139.1,0.0713,Low Risk,0,Standard scheduling
+SHP001101,Urban,Clear,16.21,6.36,1,8.3,1,137.5,0.506,High Risk,1,shift departure away from peak traffic
+SHP001102,Urban,Clear,16.04,7.71,2,3.9,0,119.9,0.1623,Low Risk,0,Standard scheduling
+SHP001103,Suburban,Clear,23.75,12.31,5,2.3,0,137.0,0.0661,Low Risk,0,Standard scheduling
+SHP001104,Rural,Clear,60.8,5.05,4,3.4,1,192.8,0.0442,Low Risk,0,Standard scheduling
+SHP001105,Urban,Clear,24.69,15.06,3,7.8,1,169.5,0.363,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP001106,Suburban,Clear,11.31,9.84,1,4.6,1,109.8,0.3391,High Risk,0,shift departure away from peak traffic
+SHP001107,Urban,Clear,4.03,14.04,2,4.1,0,99.2,0.1303,Low Risk,0,Standard scheduling
+SHP001108,Urban,Fog,24.41,11.03,3,5.0,0,147.9,0.0611,Low Risk,0,Standard scheduling
+SHP001109,Rural,Storm,119.43,3.65,8,5.0,1,344.6,0.0838,Low Risk,0,Standard scheduling
+SHP001110,Urban,Storm,6.69,8.96,3,6.1,0,124.8,0.4004,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP001111,Urban,Clear,16.33,15.23,2,4.3,1,133.0,0.3054,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP001112,Urban,Rain,11.66,9.77,3,8.7,1,146.5,0.5503,High Risk,1,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001113,Suburban,Clear,22.13,9.08,2,4.6,1,128.8,0.2091,Medium Risk,1,Monitor; shift departure away from peak traffic
+SHP001114,Rural,Clear,38.85,9.76,1,0.9,0,129.1,0.0646,Low Risk,0,Standard scheduling
+SHP001115,Rural,Rain,121.89,3.21,7,4.6,0,319.0,0.0053,Low Risk,0,Standard scheduling
+SHP001116,Urban,Clear,10.83,16.04,1,4.3,0,107.5,0.1434,Low Risk,0,Standard scheduling
+SHP001117,Urban,Rain,23.42,2.4,5,6.6,1,168.7,0.4152,High Risk,0,consolidate or re-sequence stops; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001118,Suburban,Clear,28.33,17.77,1,2.0,0,127.3,0.111,Low Risk,0,Standard scheduling
+SHP001119,Urban,Clear,5.43,7.46,3,2.9,0,102.9,0.185,Medium Risk,1,Monitor; assign an experienced driver and monitor progress
+SHP001120,Rural,Clear,125.04,11.43,11,7.9,1,368.7,0.0115,Low Risk,0,Standard scheduling
+SHP001121,Suburban,Clear,27.57,3.06,3,2.1,0,126.3,0.0608,Low Risk,0,Standard scheduling
+SHP001122,Urban,Clear,24.93,13.37,1,5.7,1,151.6,0.4527,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic
+SHP001123,Rural,Rain,78.2,12.21,6,3.3,0,239.1,0.0141,Low Risk,0,Standard scheduling
+SHP001124,Urban,Clear,10.72,11.83,1,2.9,0,106.2,0.2299,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP001125,Urban,Clear,16.92,2.99,2,6.0,1,136.8,0.4169,High Risk,0,shift departure away from peak traffic
+SHP001126,Suburban,Clear,36.23,5.91,3,4.0,0,148.5,0.0775,Low Risk,0,Standard scheduling
+SHP001127,Suburban,Clear,54.16,11.06,2,3.5,0,178.1,0.0527,Low Risk,0,Standard scheduling
+SHP001128,Suburban,Clear,24.62,15.82,4,3.9,1,149.3,0.1264,Low Risk,0,Standard scheduling
+SHP001129,Suburban,Clear,36.04,5.44,1,3.0,0,134.5,0.0858,Low Risk,0,Standard scheduling
+SHP001130,Rural,Fog,116.7,5.52,9,2.6,0,314.5,0.0013,Low Risk,0,Standard scheduling
+SHP001131,Rural,Clear,139.82,10.68,9,5.4,1,379.7,0.0162,Low Risk,0,Standard scheduling
+SHP001132,Suburban,Clear,27.01,27.58,1,2.2,0,132.3,0.1056,Low Risk,0,Standard scheduling
+SHP001133,Urban,Clear,24.26,6.42,1,6.4,1,147.2,0.4764,High Risk,1,shift departure away from peak traffic
+SHP001134,Suburban,Fog,51.09,7.42,3,3.7,1,184.6,0.0338,Low Risk,0,Standard scheduling
+SHP001135,Rural,Clear,126.09,6.84,3,3.6,1,310.9,0.0077,Low Risk,0,Standard scheduling
+SHP001136,Urban,Fog,3.32,8.5,1,5.5,0,94.8,0.0803,Low Risk,1,Standard scheduling
+SHP001137,Suburban,Clear,17.88,16.47,2,2.6,0,108.5,0.0519,Low Risk,0,Standard scheduling
+SHP001138,Urban,Rain,23.23,8.74,3,3.6,0,143.7,0.195,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP001139,Urban,Clear,15.06,28.99,2,2.1,0,121.6,0.0946,Low Risk,0,Standard scheduling
+SHP001140,Suburban,Clear,15.18,9.59,2,2.8,0,105.4,0.1094,Low Risk,0,Standard scheduling
+SHP001141,Urban,Rain,18.2,17.29,3,9.2,1,168.7,0.4493,High Risk,0,split the load or add vehicle capacity; shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001142,Suburban,Clear,35.15,7.71,4,2.0,0,148.9,0.0734,Low Risk,0,Standard scheduling
+SHP001143,Rural,Fog,76.85,4.49,2,1.6,0,196.6,0.0052,Low Risk,0,Standard scheduling
+SHP001144,Rural,Clear,88.11,8.73,7,3.1,0,255.3,0.0075,Low Risk,0,Standard scheduling
+SHP001145,Urban,Clear,5.43,11.92,1,6.9,1,119.8,0.5399,High Risk,1,shift departure away from peak traffic
+SHP001146,Urban,Clear,14.27,5.94,3,6.5,1,140.4,0.3929,High Risk,0,shift departure away from peak traffic
+SHP001147,Suburban,Clear,43.59,15.89,1,6.7,1,177.8,0.2595,Medium Risk,0,Monitor; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP001148,Rural,Rain,123.52,7.02,7,6.0,1,342.0,0.0331,Low Risk,0,Standard scheduling
+SHP001149,Suburban,Clear,49.78,5.05,4,6.3,1,196.3,0.1586,Low Risk,0,Standard scheduling
+SHP001150,Rural,Storm,65.11,26.1,5,3.6,0,229.3,0.0547,Low Risk,0,Standard scheduling
+SHP001151,Urban,Clear,17.49,5.77,2,5.4,0,124.3,0.1465,Low Risk,1,Standard scheduling
+SHP001152,Rural,Clear,126.47,6.91,6,7.1,1,338.1,0.0174,Low Risk,1,Standard scheduling
+SHP001153,Urban,Fog,12.49,12.95,4,8.3,1,152.2,0.1929,Medium Risk,0,Monitor; consolidate or re-sequence stops; split the load or add vehicle capacity; shift departure away from peak traffic; plan for fog (buffer time or alternate route)
+SHP001154,Urban,Rain,5.56,7.57,3,9.3,1,135.0,0.5464,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001155,Suburban,Clear,39.48,5.15,1,5.5,1,153.9,0.1063,Low Risk,0,Standard scheduling
+SHP001156,Urban,Clear,7.61,6.55,3,3.8,0,108.6,0.188,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP001157,Urban,Clear,21.65,22.31,1,5.3,0,139.2,0.2086,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP001158,Urban,Clear,2.79,12.14,1,7.7,1,115.0,0.5056,High Risk,0,shift departure away from peak traffic
+SHP001159,Urban,Clear,18.3,13.4,3,6.4,0,140.6,0.1459,Low Risk,0,Standard scheduling
+SHP001160,Suburban,Clear,48.69,10.41,3,4.5,1,189.0,0.1319,Low Risk,1,Standard scheduling
+SHP001161,Urban,Rain,24.99,11.35,5,3.9,0,153.4,0.0873,Low Risk,0,Standard scheduling
+SHP001162,Suburban,Clear,29.64,7.27,5,4.8,1,162.5,0.1801,Medium Risk,0,Monitor; consolidate or re-sequence stops; shift departure away from peak traffic
+SHP001163,Rural,Fog,69.37,9.74,3,3.5,0,200.4,0.0068,Low Risk,0,Standard scheduling
+SHP001164,Urban,Rain,2.17,2.85,1,5.6,1,100.9,0.4166,High Risk,0,shift departure away from peak traffic; plan for rain (buffer time or alternate route)
+SHP001165,Urban,Clear,5.7,14.72,1,5.0,0,102.7,0.2313,Medium Risk,0,Monitor; split the load or add vehicle capacity
+SHP001166,Rural,Fog,126.72,7.23,11,2.9,1,354.5,0.0011,Low Risk,0,Standard scheduling
+SHP001167,Rural,Clear,40.42,4.7,4,3.8,0,152.1,0.0257,Low Risk,0,Standard scheduling
+SHP001168,Suburban,Fog,11.64,10.03,3,3.2,0,106.1,0.0356,Low Risk,0,Standard scheduling
+SHP001169,Rural,Clear,35.33,8.17,5,3.2,0,146.8,0.0232,Low Risk,0,Standard scheduling
+SHP001170,Urban,Clear,17.51,14.45,2,6.5,0,132.7,0.1563,Low Risk,0,Standard scheduling
+SHP001171,Urban,Storm,3.38,8.83,1,5.4,1,112.6,0.667,High Risk,1,shift departure away from peak traffic; plan for storm (buffer time or alternate route)
+SHP001172,Suburban,Clear,15.8,6.47,3,5.8,1,129.4,0.2448,Medium Risk,1,Monitor; shift departure away from peak traffic
+SHP001173,Urban,Clear,15.57,8.94,4,7.1,1,150.7,0.3339,High Risk,1,consolidate or re-sequence stops; shift departure away from peak traffic
+SHP001174,Suburban,Rain,11.94,18.32,1,3.2,0,105.7,0.1959,Medium Risk,0,Monitor; split the load or add vehicle capacity; plan for rain (buffer time or alternate route)
+SHP001175,Suburban,Clear,26.45,14.7,3,6.5,1,149.6,0.1241,Low Risk,0,Standard scheduling
+SHP001176,Suburban,Clear,34.77,12.13,4,3.1,0,154.7,0.0563,Low Risk,0,Standard scheduling
+SHP001177,Suburban,Storm,27.82,15.03,1,1.2,0,130.7,0.1846,Medium Risk,0,Monitor; split the load or add vehicle capacity; plan for storm (buffer time or alternate route)
+SHP001178,Urban,Clear,17.73,12.62,4,7.7,1,153.2,0.2074,Medium Risk,0,Monitor; consolidate or re-sequence stops; split the load or add vehicle capacity; shift departure away from peak traffic
+SHP001179,Urban,Clear,15.53,5.55,1,4.2,0,113.0,0.1885,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP001180,Urban,Clear,10.4,13.46,1,2.9,0,107.4,0.1937,Medium Risk,1,Monitor; split the load or add vehicle capacity
+SHP001181,Suburban,Clear,38.03,15.96,6,4.8,1,191.9,0.1272,Low Risk,0,Standard scheduling
+SHP001182,Urban,Clear,18.04,16.43,4,3.3,0,141.6,0.1364,Low Risk,0,Standard scheduling
+SHP001183,Urban,Rain,15.67,4.92,2,2.7,0,119.1,0.2715,Medium Risk,0,Monitor; plan for rain (buffer time or alternate route)
+SHP001184,Urban,Clear,6.78,6.92,1,6.6,1,118.3,0.5242,High Risk,1,shift departure away from peak traffic
+SHP001185,Urban,Clear,14.95,6.38,3,6.9,1,142.7,0.4622,High Risk,1,shift departure away from peak traffic
+SHP001186,Rural,Clear,149.72,7.67,10,4.2,0,386.3,0.0014,Low Risk,0,Standard scheduling
+SHP001187,Urban,Clear,22.28,,3,3.9,0,133.0,0.0843,Low Risk,0,Standard scheduling
+SHP001188,Rural,Rain,134.33,9.9,12,3.6,0,374.7,0.0023,Low Risk,0,Standard scheduling
+SHP001189,Urban,Clear,17.34,9.9,1,6.1,1,137.2,0.4789,High Risk,1,shift departure away from peak traffic
+SHP001190,Suburban,Clear,34.03,4.23,3,2.7,0,135.8,0.0269,Low Risk,1,Standard scheduling
+SHP001191,Urban,Clear,12.85,6.78,1,8.4,1,131.6,0.4753,High Risk,1,shift departure away from peak traffic
+SHP001192,Urban,Clear,9.4,17.06,3,4.9,0,123.1,0.1814,Medium Risk,1,Monitor; split the load or add vehicle capacity
+SHP001193,Rural,Storm,135.94,15.93,7,3.4,0,358.9,0.0283,Low Risk,0,Standard scheduling
+SHP001194,Rural,Storm,144.15,8.75,8,3.0,1,382.7,0.0178,Low Risk,0,Standard scheduling
+SHP001195,Rural,Fog,82.6,13.48,8,4.1,0,258.4,0.0038,Low Risk,0,Standard scheduling
+SHP001196,Urban,Clear,3.98,10.94,4,8.8,1,137.2,0.3602,High Risk,0,consolidate or re-sequence stops; shift departure away from peak traffic
+SHP001197,Urban,Clear,7.63,14.25,1,3.6,0,99.5,0.1544,Low Risk,0,Standard scheduling
+SHP001198,Suburban,Clear,43.9,13.79,2,2.4,0,159.7,0.0624,Low Risk,0,Standard scheduling
+SHP001199,Urban,Clear,2.26,9.13,1,4.3,0,92.2,0.2478,Medium Risk,0,Monitor; assign an experienced driver and monitor progress
+SHP001200,Suburban,Clear,43.35,12.17,4,2.6,0,169.5,0.0565,Low Risk,0,Standard scheduling

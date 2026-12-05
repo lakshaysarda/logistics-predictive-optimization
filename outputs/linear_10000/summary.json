@@ -1,0 +1,264 @@
+{
+  "scenario": "linear",
+  "n_records": 10000,
+  "seed": 42,
+  "quick": false,
+  "best_model": "Ridge",
+  "best_test_metrics": {
+    "Test_MAE": 12.335745292817373,
+    "Test_RMSE": 15.652551597209031,
+    "Test_R2": 0.9432876763846162
+  },
+  "cv_table": [
+    {
+      "Model": "Ridge",
+      "CV_MAE": 12.2559,
+      "CV_MAE_std": 0.252,
+      "CV_RMSE": 15.8055,
+      "CV_RMSE_std": 0.3186,
+      "CV_R2": 0.9442,
+      "CV_R2_std": 0.002
+    },
+    {
+      "Model": "Linear Regression",
+      "CV_MAE": 12.256,
+      "CV_MAE_std": 0.2517,
+      "CV_RMSE": 15.8055,
+      "CV_RMSE_std": 0.3179,
+      "CV_R2": 0.9442,
+      "CV_R2_std": 0.002
+    },
+    {
+      "Model": "Gradient Boosting (Tuned)",
+      "CV_MAE": 12.6882,
+      "CV_MAE_std": 0.2191,
+      "CV_RMSE": 16.3391,
+      "CV_RMSE_std": 0.2732,
+      "CV_R2": 0.9404,
+      "CV_R2_std": 0.0019
+    },
+    {
+      "Model": "Gradient Boosting",
+      "CV_MAE": 12.7507,
+      "CV_MAE_std": 0.2226,
+      "CV_RMSE": 16.3961,
+      "CV_RMSE_std": 0.3067,
+      "CV_R2": 0.94,
+      "CV_R2_std": 0.0019
+    },
+    {
+      "Model": "Random Forest (Tuned)",
+      "CV_MAE": 12.9986,
+      "CV_MAE_std": 0.2553,
+      "CV_RMSE": 16.6943,
+      "CV_RMSE_std": 0.319,
+      "CV_R2": 0.9377,
+      "CV_R2_std": 0.0025
+    },
+    {
+      "Model": "Random Forest",
+      "CV_MAE": 13.2182,
+      "CV_MAE_std": 0.2748,
+      "CV_RMSE": 16.9544,
+      "CV_RMSE_std": 0.3675,
+      "CV_R2": 0.9358,
+      "CV_R2_std": 0.0029
+    },
+    {
+      "Model": "Decision Tree",
+      "CV_MAE": 14.4703,
+      "CV_MAE_std": 0.1438,
+      "CV_RMSE": 18.48,
+      "CV_RMSE_std": 0.1729,
+      "CV_R2": 0.9237,
+      "CV_R2_std": 0.0016
+    }
+  ],
+  "leakage": [
+    {
+      "Model": "Linear Regression",
+      "Test_MAE": 12.3357,
+      "Test_RMSE": 15.6522,
+      "Test_R2": 0.9433,
+      "feature_set": "dispatch"
+    },
+    {
+      "Model": "Ridge",
+      "Test_MAE": 12.3357,
+      "Test_RMSE": 15.6526,
+      "Test_R2": 0.9433,
+      "feature_set": "dispatch"
+    },
+    {
+      "Model": "Decision Tree",
+      "Test_MAE": 14.5439,
+      "Test_RMSE": 18.2861,
+      "Test_R2": 0.9226,
+      "feature_set": "dispatch"
+    },
+    {
+      "Model": "Random Forest",
+      "Test_MAE": 13.365,
+      "Test_RMSE": 16.9131,
+      "Test_R2": 0.9338,
+      "feature_set": "dispatch"
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Test_MAE": 12.854,
+      "Test_RMSE": 16.3436,
+      "Test_R2": 0.9382,
+      "feature_set": "dispatch"
+    },
+    {
+      "Model": "Linear Regression",
+      "Test_MAE": 8.1921,
+      "Test_RMSE": 10.2796,
+      "Test_R2": 0.9755,
+      "feature_set": "full_leaky"
+    },
+    {
+      "Model": "Ridge",
+      "Test_MAE": 8.1935,
+      "Test_RMSE": 10.2782,
+      "Test_R2": 0.9755,
+      "feature_set": "full_leaky"
+    },
+    {
+      "Model": "Decision Tree",
+      "Test_MAE": 12.1468,
+      "Test_RMSE": 15.3133,
+      "Test_R2": 0.9457,
+      "feature_set": "full_leaky"
+    },
+    {
+      "Model": "Random Forest",
+      "Test_MAE": 9.3775,
+      "Test_RMSE": 11.7268,
+      "Test_R2": 0.9682,
+      "feature_set": "full_leaky"
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Test_MAE": 8.8516,
+      "Test_RMSE": 11.1356,
+      "Test_R2": 0.9713,
+      "feature_set": "full_leaky"
+    }
+  ],
+  "interval": {
+    "half_width_min": 25.27753899676332,
+    "test_coverage": 0.9005
+  },
+  "top_features": [
+    {
+      "feature": "distance_km",
+      "mae_increase_minutes": 50.402,
+      "std": 0.422
+    },
+    {
+      "feature": "number_of_stops",
+      "mae_increase_minutes": 6.619,
+      "std": 0.175
+    },
+    {
+      "feature": "route_type",
+      "mae_increase_minutes": 3.221,
+      "std": 0.172
+    },
+    {
+      "feature": "is_peak_hour",
+      "mae_increase_minutes": 1.805,
+      "std": 0.081
+    },
+    {
+      "feature": "shipment_volume",
+      "mae_increase_minutes": 0.807,
+      "std": 0.123
+    },
+    {
+      "feature": "traffic_index",
+      "mae_increase_minutes": 0.449,
+      "std": 0.061
+    }
+  ],
+  "classifier": {
+    "name": "Logistic Regression",
+    "cv_auc": {
+      "Logistic Regression": 0.7782207372780023,
+      "Gradient Boosting": 0.7509377656884815
+    },
+    "ROC_AUC": 0.7952678222436032,
+    "PR_AUC": 0.3799631154624397,
+    "late_rate": 0.158
+  },
+  "risk_threshold": 0.35,
+  "costs_assumed": {
+    "cost_late": 100.0,
+    "cost_intervention": 15.0,
+    "success_rate": 0.5
+  },
+  "tier_validation": [
+    {
+      "tier": "High Risk",
+      "shipments": 231,
+      "late_rate": 0.4632
+    },
+    {
+      "tier": "Medium Risk",
+      "shipments": 415,
+      "late_rate": 0.2578
+    },
+    {
+      "tier": "Low Risk",
+      "shipments": 1354,
+      "late_rate": 0.0753
+    },
+    {
+      "tier": "All shipments",
+      "shipments": 2000,
+      "late_rate": 0.158
+    }
+  ],
+  "impact": [
+    {
+      "strategy": "Do nothing",
+      "shipments_flagged": 0,
+      "late_caught": 0,
+      "late_total": 316,
+      "net_benefit": 0.0
+    },
+    {
+      "strategy": "Act on every shipment",
+      "shipments_flagged": 2000,
+      "late_caught": 316,
+      "late_total": 316,
+      "net_benefit": -14200.0
+    },
+    {
+      "strategy": "Act on a random sample (same size as model)",
+      "shipments_flagged": 231,
+      "late_caught": 30,
+      "late_total": 316,
+      "net_benefit": -1965.0
+    },
+    {
+      "strategy": "Act on model's High Risk shipments",
+      "shipments_flagged": 231,
+      "late_caught": 107,
+      "late_total": 316,
+      "net_benefit": 1885.0
+    }
+  ],
+  "kpis": {
+    "total_shipments": 10000,
+    "avg_delivery_time_min": 159.85426,
+    "median_delivery_time_min": 140.5,
+    "avg_distance_km": 36.095263,
+    "avg_transportation_cost": 346.56183,
+    "avg_delay_min": 15.732729999999998,
+    "on_time_rate_pct": 84.89999999999999,
+    "high_risk_shipments": 1121
+  },
+  "runtime_seconds": 74.8
+}

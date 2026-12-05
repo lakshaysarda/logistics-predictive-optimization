@@ -1,0 +1,264 @@
+{
+  "scenario": "nonlinear",
+  "n_records": 10000,
+  "seed": 42,
+  "quick": false,
+  "best_model": "Gradient Boosting",
+  "best_test_metrics": {
+    "Test_MAE": 14.339718138346168,
+    "Test_RMSE": 18.427972330292967,
+    "Test_R2": 0.961372894671885
+  },
+  "cv_table": [
+    {
+      "Model": "Gradient Boosting",
+      "CV_MAE": 14.0836,
+      "CV_MAE_std": 0.2186,
+      "CV_RMSE": 18.4238,
+      "CV_RMSE_std": 0.1328,
+      "CV_R2": 0.964,
+      "CV_R2_std": 0.0006
+    },
+    {
+      "Model": "Gradient Boosting (Tuned)",
+      "CV_MAE": 14.0974,
+      "CV_MAE_std": 0.203,
+      "CV_RMSE": 18.3775,
+      "CV_RMSE_std": 0.1548,
+      "CV_R2": 0.9641,
+      "CV_R2_std": 0.0006
+    },
+    {
+      "Model": "Random Forest (Tuned)",
+      "CV_MAE": 15.0617,
+      "CV_MAE_std": 0.3102,
+      "CV_RMSE": 19.6045,
+      "CV_RMSE_std": 0.3183,
+      "CV_R2": 0.9592,
+      "CV_R2_std": 0.0018
+    },
+    {
+      "Model": "Random Forest",
+      "CV_MAE": 15.4906,
+      "CV_MAE_std": 0.2727,
+      "CV_RMSE": 20.174,
+      "CV_RMSE_std": 0.3631,
+      "CV_R2": 0.9568,
+      "CV_R2_std": 0.002
+    },
+    {
+      "Model": "Ridge",
+      "CV_MAE": 17.056,
+      "CV_MAE_std": 0.2268,
+      "CV_RMSE": 21.9242,
+      "CV_RMSE_std": 0.2167,
+      "CV_R2": 0.949,
+      "CV_R2_std": 0.0012
+    },
+    {
+      "Model": "Linear Regression",
+      "CV_MAE": 17.0574,
+      "CV_MAE_std": 0.2254,
+      "CV_RMSE": 21.9242,
+      "CV_RMSE_std": 0.2165,
+      "CV_R2": 0.949,
+      "CV_R2_std": 0.0012
+    },
+    {
+      "Model": "Decision Tree",
+      "CV_MAE": 19.8386,
+      "CV_MAE_std": 0.2273,
+      "CV_RMSE": 25.7756,
+      "CV_RMSE_std": 0.3057,
+      "CV_R2": 0.9295,
+      "CV_R2_std": 0.0022
+    }
+  ],
+  "leakage": [
+    {
+      "Model": "Linear Regression",
+      "Test_MAE": 17.2215,
+      "Test_RMSE": 21.8504,
+      "Test_R2": 0.9457,
+      "feature_set": "dispatch"
+    },
+    {
+      "Model": "Ridge",
+      "Test_MAE": 17.22,
+      "Test_RMSE": 21.851,
+      "Test_R2": 0.9457,
+      "feature_set": "dispatch"
+    },
+    {
+      "Model": "Decision Tree",
+      "Test_MAE": 19.3227,
+      "Test_RMSE": 24.8521,
+      "Test_R2": 0.9297,
+      "feature_set": "dispatch"
+    },
+    {
+      "Model": "Random Forest",
+      "Test_MAE": 15.6316,
+      "Test_RMSE": 20.2175,
+      "Test_R2": 0.9535,
+      "feature_set": "dispatch"
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Test_MAE": 14.3397,
+      "Test_RMSE": 18.428,
+      "Test_R2": 0.9614,
+      "feature_set": "dispatch"
+    },
+    {
+      "Model": "Linear Regression",
+      "Test_MAE": 14.2533,
+      "Test_RMSE": 18.2013,
+      "Test_R2": 0.9623,
+      "feature_set": "full_leaky"
+    },
+    {
+      "Model": "Ridge",
+      "Test_MAE": 14.2485,
+      "Test_RMSE": 18.1942,
+      "Test_R2": 0.9623,
+      "feature_set": "full_leaky"
+    },
+    {
+      "Model": "Decision Tree",
+      "Test_MAE": 19.1091,
+      "Test_RMSE": 25.0962,
+      "Test_R2": 0.9284,
+      "feature_set": "full_leaky"
+    },
+    {
+      "Model": "Random Forest",
+      "Test_MAE": 12.5802,
+      "Test_RMSE": 16.8009,
+      "Test_R2": 0.9679,
+      "feature_set": "full_leaky"
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Test_MAE": 10.5315,
+      "Test_RMSE": 13.9964,
+      "Test_R2": 0.9777,
+      "feature_set": "full_leaky"
+    }
+  ],
+  "interval": {
+    "half_width_min": 28.894794536285197,
+    "test_coverage": 0.8945
+  },
+  "top_features": [
+    {
+      "feature": "distance_km",
+      "mae_increase_minutes": 45.546,
+      "std": 0.58
+    },
+    {
+      "feature": "number_of_stops",
+      "mae_increase_minutes": 30.909,
+      "std": 0.479
+    },
+    {
+      "feature": "traffic_index",
+      "mae_increase_minutes": 6.366,
+      "std": 0.078
+    },
+    {
+      "feature": "is_peak_hour",
+      "mae_increase_minutes": 6.306,
+      "std": 0.175
+    },
+    {
+      "feature": "route_type",
+      "mae_increase_minutes": 5.957,
+      "std": 0.369
+    },
+    {
+      "feature": "shipment_volume",
+      "mae_increase_minutes": 4.04,
+      "std": 0.212
+    }
+  ],
+  "classifier": {
+    "name": "Logistic Regression",
+    "cv_auc": {
+      "Logistic Regression": 0.9563964129521585,
+      "Gradient Boosting": 0.9536743684179845
+    },
+    "ROC_AUC": 0.9580328143224004,
+    "PR_AUC": 0.8412521797095702,
+    "late_rate": 0.1735
+  },
+  "risk_threshold": 0.34,
+  "costs_assumed": {
+    "cost_late": 100.0,
+    "cost_intervention": 15.0,
+    "success_rate": 0.5
+  },
+  "tier_validation": [
+    {
+      "tier": "High Risk",
+      "shipments": 406,
+      "late_rate": 0.7266
+    },
+    {
+      "tier": "Medium Risk",
+      "shipments": 113,
+      "late_rate": 0.1858
+    },
+    {
+      "tier": "Low Risk",
+      "shipments": 1481,
+      "late_rate": 0.0209
+    },
+    {
+      "tier": "All shipments",
+      "shipments": 2000,
+      "late_rate": 0.1735
+    }
+  ],
+  "impact": [
+    {
+      "strategy": "Do nothing",
+      "shipments_flagged": 0,
+      "late_caught": 0,
+      "late_total": 347,
+      "net_benefit": 0.0
+    },
+    {
+      "strategy": "Act on every shipment",
+      "shipments_flagged": 2000,
+      "late_caught": 347,
+      "late_total": 347,
+      "net_benefit": -12650.0
+    },
+    {
+      "strategy": "Act on a random sample (same size as model)",
+      "shipments_flagged": 406,
+      "late_caught": 84,
+      "late_total": 347,
+      "net_benefit": -1890.0
+    },
+    {
+      "strategy": "Act on model's High Risk shipments",
+      "shipments_flagged": 406,
+      "late_caught": 295,
+      "late_total": 347,
+      "net_benefit": 8660.0
+    }
+  ],
+  "kpis": {
+    "total_shipments": 10000,
+    "avg_delivery_time_min": 204.56202000000002,
+    "median_delivery_time_min": 180.1,
+    "avg_distance_km": 36.095263,
+    "avg_transportation_cost": 346.56183,
+    "avg_delay_min": 15.732729999999998,
+    "on_time_rate_pct": 84.35000000000001,
+    "high_risk_shipments": 1872
+  },
+  "runtime_seconds": 77.6
+}

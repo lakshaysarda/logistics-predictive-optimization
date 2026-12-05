@@ -1,0 +1,5 @@
+strategy,shipments_flagged,late_caught,late_total,net_benefit
+Do nothing,0,0,47,0.0
+Act on every shipment,240,47,47,-1250.0
+Act on a random sample (same size as model),46,11,47,-140.0
+Act on model's High Risk shipments,46,20,47,310.0
