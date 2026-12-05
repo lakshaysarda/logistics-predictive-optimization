@@ -26,8 +26,20 @@ from predict import DEFAULT_BUNDLE, WEATHER_TYPES, load_bundle, predict_shipment
 st.set_page_config(page_title="Logistics Delivery Predictor", page_icon="🚚", layout="wide")
 
 
-@st.cache_resource
+@st.cache_resource(show_spinner="Preparing the model (first launch only, about a minute)...")
 def get_bundle():
+    """Load the saved model. A pickled model is only safe under the SAME scikit-learn
+    version that saved it, so if the file is missing or was saved by a different
+    version, quickly retrain instead of crashing (this matters on cloud hosting)."""
+    import sklearn
+    try:
+        bundle = load_bundle(DEFAULT_BUNDLE)
+        if bundle.get("metadata", {}).get("sklearn_version") == sklearn.__version__:
+            return bundle
+    except Exception:
+        pass
+    from main import run
+    run("nonlinear", 10000, quick=True)
     return load_bundle(DEFAULT_BUNDLE)
 
 
@@ -41,10 +53,6 @@ st.title("🚚 Logistics Delivery Performance Predictor")
 st.caption("Predicts delivery time and the chance of a late delivery from information "
            "available at dispatch. Trained on SYNTHETIC data - a portfolio project, "
            "not a production system.")
-
-if not DEFAULT_BUNDLE.exists():
-    st.error("No trained model found. Run `python main.py` first, then reload this page.")
-    st.stop()
 
 bundle, summary = get_bundle(), get_summary()
 tab_predict, tab_results, tab_about = st.tabs(["🔮 Predict", "📊 Results", "ℹ️ About"])
