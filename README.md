@@ -2,6 +2,8 @@
 
 # 🚚 Predicting Delivery Time & Late-Delivery Risk in Logistics
 
+**🔗 Live demo:** (https://logistics-predictive-optimization-9bew3dlekt2phjdmumrfg6.streamlit.app/)
+
 An end-to-end machine-learning project that predicts **how long a shipment will take** and
 **how likely it is to arrive late**, using only information a dispatcher has *before the truck
 leaves*, then turns those predictions into **cause-aware operational actions**.
